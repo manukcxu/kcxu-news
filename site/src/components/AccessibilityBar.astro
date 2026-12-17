@@ -1,0 +1,114 @@
+---
+import { localizePath, type Lang } from '../lib/i18n';
+import { A11Y_COPY } from '../lib/accessibility-i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const a11y = A11Y_COPY[lang];
+---
+
+<div
+  role="region"
+  aria-label={a11y.toolbarLabel}
+  class="a11y-toolbar border-b border-rule bg-card"
+>
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-1.5 sm:px-6">
+    <div class="flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+      <!-- Text size controls (A / A+ / A++) -->
+      <div
+        role="group"
+        aria-label={a11y.textSizeGroupLabel}
+        class="inline-flex items-center rounded-sm border border-rule bg-subtle/60 p-0.5"
+      >
+        <span class="hidden sm:inline px-2 text-[10px] font-semibold uppercase tracking-wider text-muted">
+          {a11y.textSizeGroupLabel}
+        </span>
+        <button
+          type="button"
+          data-text-size-btn="normal"
+          data-label={a11y.textNormalLabel}
+          aria-pressed="true"
+          aria-label={a11y.textNormalLabel}
+          class="a11y-btn inline-flex min-h-[28px] min-w-[30px] items-center justify-center rounded-sm px-2 font-semibold text-ink transition-colors hover:bg-card"
+        >
+          {a11y.textNormal}
+        </button>
+        <button
+          type="button"
+          data-text-size-btn="large"
+          data-label={a11y.textLargeLabel}
+          aria-pressed="false"
+          aria-label={a11y.textLargeLabel}
+          class="a11y-btn inline-flex min-h-[28px] min-w-[32px] items-center justify-center rounded-sm px-2 font-semibold text-ink transition-colors hover:bg-card"
+        >
+          {a11y.textLarge}
+        </button>
+        <button
+          type="button"
+          data-text-size-btn="xlarge"
+          data-label={a11y.textXLargeLabel}
+          aria-pressed="false"
+          aria-label={a11y.textXLargeLabel}
+          class="a11y-btn inline-flex min-h-[28px] min-w-[36px] items-center justify-center rounded-sm px-2 font-semibold text-ink transition-colors hover:bg-card"
+        >
+          {a11y.textXLarge}
+        </button>
+      </div>
+
+      <!-- High-contrast toggle -->
+      <button
+        type="button"
+        data-contrast-toggle
+        data-msg-on={a11y.statusContrast(true)}
+        data-msg-off={a11y.statusContrast(false)}
+        aria-pressed="false"
+        class="a11y-btn inline-flex min-h-[30px] items-center gap-1.5 rounded-sm border border-rule bg-card px-2.5 py-0.5 font-semibold text-ink transition-colors hover:border-ink"
+      >
+        <span aria-hidden="true">◐</span>
+        <span>{a11y.highContrast}</span>
+      </button>
+
+      <!-- Plain-language toggle -->
+      <button
+        type="button"
+        data-plain-toggle
+        data-msg-on={a11y.statusPlain(true)}
+        data-msg-off={a11y.statusPlain(false)}
+        aria-pressed="false"
+        class="a11y-btn inline-flex min-h-[30px] items-center gap-1.5 rounded-sm border border-rule bg-card px-2.5 py-0.5 font-semibold text-ink transition-colors hover:border-ink"
+      >
+        <span aria-hidden="true">Aa</span>
+        <span>{a11y.plainLanguage}</span>
+      </button>
+    </div>
+
+    <!-- Quick links to Low-Bandwidth Text-Only Edition & Accessibility Statement -->
+    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px]">
+      <a
+        href={localizePath(lang, '/text/')}
+        class="inline-flex min-h-[28px] items-center font-semibold text-ink underline decoration-rule underline-offset-4 hover:text-signal hover:decoration-signal"
+      >
+        {a11y.textOnlyShort}
+      </a>
+      <span class="text-rule" aria-hidden="true">·</span>
+      <a
+        href={localizePath(lang, '/accessibility/')}
+        class="inline-flex min-h-[28px] items-center font-semibold text-ink underline decoration-rule underline-offset-4 hover:text-signal hover:decoration-signal"
+      >
+        {a11y.accessibilityShort}
+      </a>
+    </div>
+  </div>
+
+  <!-- Screen reader & braille live region for announcing preference changes -->
+  <p
+    data-a11y-status
+    data-size-template={a11y.statusTextSize('{label}')}
+    aria-live="polite"
+    aria-atomic="true"
+    class="sr-only"
+  ></p>
+</div>

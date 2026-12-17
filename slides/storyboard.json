@@ -1,0 +1,50 @@
+[
+  {
+    "slide_number": 1,
+    "tier": "National",
+    "headline": "G20 declaration omits Ukraine war",
+    "bullets": [
+      "NPR and PBS NewsHour: Trump said he was there to make peace",
+      "PBS NewsHour: declaration covered areas of agreement but omitted Russia's war",
+      "NPR: Putin appeared by video; Zelenskyy was not included"
+    ],
+    "citation": "NPR, PBS NewsHour, December 15, 2026",
+    "narration_text": "NPR and PBS NewsHour report Trump said he was there to make peace. PBS NewsHour says the G20 wrapped up in Florida and the declaration omitted Russia's war; NPR says Putin appeared by video; Zelenskyy was not included.",
+    "source_urls": [
+      "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
+    ]
+  },
+  {
+    "slide_number": 2,
+    "tier": "Global",
+    "headline": "Russia, Ukraine begin mass prisoner swap",
+    "bullets": [
+      "Russia and Ukraine each exchanged 500 prisoners on Tuesday",
+      "BBC News: total exchange expected to exceed 3,000 prisoners",
+      "NPR: swap expected to be completed Wednesday"
+    ],
+    "citation": "BBC News, NPR, December 15–16, 2026",
+    "narration_text": "BBC News and NPR report Russia and Ukraine each exchanged 500 prisoners Tuesday in a swap BBC News says is expected to total more than 3,000. NPR says the swap is expected to be completed Wednesday.",
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    ]
+  },
+  {
+    "slide_number": 3,
+    "tier": "Local",
+    "headline": "Willow Glen wins state football title",
+    "bullets": [
+      "NBC Bay Area and SI: Willow Glen beat Artesia for state title",
+      "SI: final score Willow Glen 55, Artesia 36",
+      "NBC Bay Area: first state football title for a San Jose school"
+    ],
+    "citation": "NBC Bay Area, SI, December 13–15, 2026",
+    "narration_text": "NBC Bay Area and SI report Willow Glen beat Artesia in the Division 6-A final. SI reports the score 55 to 36; NBC Bay Area says it is the first state football title for a San Jose school.",
+    "source_urls": [
+      "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+      "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf"
+    ]
+  }
+]

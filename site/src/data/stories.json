@@ -1,0 +1,515 @@
+{
+  "generated_at": "2026-12-16T14:44:22.528Z",
+  "updated_at": "2026-12-17T02:55:14.213Z",
+  "is_sample": false,
+  "proof_gate_passed": true,
+  "gate_status": {
+    "verify_passed": true,
+    "review_passed": true,
+    "checked_at": "2026-12-17T02:55:12.534Z",
+    "errors": []
+  },
+  "source_feed": "../feeds/latest.json",
+  "story_count": 3,
+  "translations_meta": {
+    "available": true,
+    "generated_at": null,
+    "matched_stories": 3,
+    "plain_stories": 3
+  },
+  "sections": [
+    {
+      "slug": "local",
+      "name": "Local",
+      "subtitle": "San Jose / Santa Clara County & Mendocino",
+      "description": "Proven local reporting from San Jose, Santa Clara County, Ukiah, and Mendocino County.",
+      "tier": "Local",
+      "count": 1
+    },
+    {
+      "slug": "regional",
+      "name": "Regional",
+      "subtitle": "San Francisco Bay Area & Northern California",
+      "description": "Proven regional coverage across the San Francisco Bay Area and Northern California.",
+      "tier": "Regional",
+      "count": 0
+    },
+    {
+      "slug": "state",
+      "name": "State",
+      "subtitle": "California",
+      "description": "Statewide California legislation, energy, water, housing, and public-affairs reporting.",
+      "tier": "State",
+      "count": 0
+    },
+    {
+      "slug": "national",
+      "name": "National",
+      "subtitle": "United States",
+      "description": "Major U.S. national reporting backed by two or more independent publishers.",
+      "tier": "National",
+      "count": 1
+    },
+    {
+      "slug": "global",
+      "name": "Global",
+      "subtitle": "World",
+      "description": "International reporting and diplomatic developments verified across independent world desks.",
+      "tier": "Global",
+      "count": 1
+    }
+  ],
+  "stories": [
+    {
+      "slug": "local-willow-glen-wins-state-football-title-4a987a",
+      "tier": "Local",
+      "section_slug": "local",
+      "headline": "Willow Glen wins state football title",
+      "summary": "Willow Glen High School won a state football championship, beating Artesia. NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship.",
+      "facts": [
+        "Willow Glen High School won a state football championship, beating Artesia.",
+        "NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship.",
+        "SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36."
+      ],
+      "proof": [
+        {
+          "fact": 0,
+          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+          "outlet": "NBC Bay Area",
+          "published": "2026-12-15T17:32:36.000Z",
+          "quote": "becoming the first San Jose high school to win a state football championship"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+          "outlet": "NBC Bay Area",
+          "published": "2026-12-15T17:32:36.000Z",
+          "quote": "The Willow Glen Rams beat Artesia High School in Southern California"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
+          "outlet": "SI",
+          "published": "2026-12-13T00:00:00.000Z",
+          "quote": "Willow Glen captured the first state championship in program history"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+          "outlet": "NBC Bay Area",
+          "published": "2026-12-15T17:32:36.000Z",
+          "quote": "becoming the first San Jose high school to win a state football championship"
+        },
+        {
+          "fact": 2,
+          "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
+          "outlet": "SI",
+          "published": "2026-12-13T00:00:00.000Z",
+          "quote": "Division 6-A: Willow Glen-San Jose 55, Artesia-Lakewood 36"
+        }
+      ],
+      "fact_items": [
+        {
+          "index": 0,
+          "text": "Willow Glen High School won a state football championship, beating Artesia.",
+          "proofs": [
+            {
+              "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+              "outlet": "NBC Bay Area",
+              "published": "2026-12-15T17:32:36.000Z",
+              "quote": "becoming the first San Jose high school to win a state football championship"
+            },
+            {
+              "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+              "outlet": "NBC Bay Area",
+              "published": "2026-12-15T17:32:36.000Z",
+              "quote": "The Willow Glen Rams beat Artesia High School in Southern California"
+            },
+            {
+              "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
+              "outlet": "SI",
+              "published": "2026-12-13T00:00:00.000Z",
+              "quote": "Willow Glen captured the first state championship in program history"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship.",
+          "proofs": [
+            {
+              "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+              "outlet": "NBC Bay Area",
+              "published": "2026-12-15T17:32:36.000Z",
+              "quote": "becoming the first San Jose high school to win a state football championship"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36.",
+          "proofs": [
+            {
+              "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
+              "outlet": "SI",
+              "published": "2026-12-13T00:00:00.000Z",
+              "quote": "Division 6-A: Willow Glen-San Jose 55, Artesia-Lakewood 36"
+            }
+          ]
+        }
+      ],
+      "corroborated": true,
+      "publisher_count": 2,
+      "published_at": "2026-12-15T17:32:36.000Z",
+      "primary_source_url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
+      "sources": [
+        {
+          "outlet": "NBC Bay Area",
+          "published": "2026-12-15T17:32:36.000Z",
+          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/"
+        },
+        {
+          "outlet": "SI",
+          "published": "2026-12-13T00:00:00.000Z",
+          "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf"
+        }
+      ],
+      "translations": {
+        "es": {
+          "headline": "Willow Glen gana el título estatal de fútbol americano",
+          "summary": "NBC Bay Area y SI informan que Willow Glen venció a Artesia en la final de División 6-A. SI informa que el marcador fue 55 a 36; NBC Bay Area dice que es el primer título estatal de fútbol americano para una escuela de San José."
+        },
+        "vi": {
+          "headline": "Willow Glen giành chức vô địch bóng đá tiểu bang",
+          "summary": "NBC Bay Area và SI đưa tin Willow Glen đánh bại Artesia trong trận chung kết Division 6-A. SI cho biết tỷ số là 55-36; NBC Bay Area cho biết đây là chức vô địch bóng đá tiểu bang đầu tiên cho một trường trung học ở San Jose."
+        },
+        "zh": {
+          "headline": "Willow Glen夺得州级橄榄球冠军",
+          "summary": "NBC Bay Area和SI报道，Willow Glen在Division 6-A决赛中击败Artesia。SI报道比分为55比36；NBC Bay Area称这是San Jose一所高中首次夺得州级橄榄球冠军。"
+        },
+        "tl": {
+          "headline": "Willow Glen nanalo ng state football title",
+          "summary": "Ayon sa NBC Bay Area at SI, tinalo ng Willow Glen ang Artesia sa Division 6-A final. Iniulat ng SI na ang iskor ay 55 laban sa 36; sinabi ng NBC Bay Area na ito ang unang state football title para sa isang high school sa San Jose."
+        }
+      },
+      "plain": {
+        "headline": "Willow Glen wins state football title",
+        "summary": "NBC Bay Area and SI report Willow Glen beat Artesia in the Division 6-A final. SI reports the score was 55 to 36. NBC Bay Area says it is the first state football title for a San Jose high school.",
+        "facts": []
+      },
+      "is_sample": false
+    },
+    {
+      "slug": "national-g20-declaration-omits-ukraine-war-9d583a",
+      "tier": "National",
+      "section_slug": "national",
+      "headline": "G20 declaration omits Ukraine war",
+      "summary": "World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour. PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine.",
+      "facts": [
+        "World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour.",
+        "PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine.",
+        "NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included.",
+        "Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry."
+      ],
+      "proof": [
+        {
+          "fact": 0,
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "outlet": "NPR",
+          "published": "2026-12-15T17:01:00.000Z",
+          "quote": "President Trump was front and center at the G20 summit in Florida this week, which he hosted at his own Miami Doral golf club"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-15T23:55:24.000Z",
+          "quote": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-15T23:55:24.000Z",
+          "quote": "releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia’s war in Ukraine"
+        },
+        {
+          "fact": 2,
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "outlet": "NPR",
+          "published": "2026-12-15T17:01:00.000Z",
+          "quote": "Putin - who appeared via videoconference - in the summit but not Ukrainian leader Zelenskyy"
+        },
+        {
+          "fact": 3,
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "outlet": "NPR",
+          "published": "2026-12-15T17:01:00.000Z",
+          "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is as bad as you think it is. And it's terrible,\" Trump said."
+        },
+        {
+          "fact": 3,
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-15T23:55:24.000Z",
+          "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is."
+        }
+      ],
+      "fact_items": [
+        {
+          "index": 0,
+          "text": "World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour.",
+          "proofs": [
+            {
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+              "outlet": "NPR",
+              "published": "2026-12-15T17:01:00.000Z",
+              "quote": "President Trump was front and center at the G20 summit in Florida this week, which he hosted at his own Miami Doral golf club"
+            },
+            {
+              "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-15T23:55:24.000Z",
+              "quote": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine.",
+          "proofs": [
+            {
+              "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-15T23:55:24.000Z",
+              "quote": "releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia’s war in Ukraine"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included.",
+          "proofs": [
+            {
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+              "outlet": "NPR",
+              "published": "2026-12-15T17:01:00.000Z",
+              "quote": "Putin - who appeared via videoconference - in the summit but not Ukrainian leader Zelenskyy"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry.",
+          "proofs": [
+            {
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+              "outlet": "NPR",
+              "published": "2026-12-15T17:01:00.000Z",
+              "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is as bad as you think it is. And it's terrible,\" Trump said."
+            },
+            {
+              "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-15T23:55:24.000Z",
+              "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is."
+            }
+          ]
+        }
+      ],
+      "corroborated": true,
+      "publisher_count": 2,
+      "published_at": "2026-12-15T23:55:24.000Z",
+      "primary_source_url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-15T23:55:24.000Z",
+          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
+        },
+        {
+          "outlet": "NPR",
+          "published": "2026-12-15T17:01:00.000Z",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        }
+      ],
+      "translations": {
+        "es": {
+          "headline": "La declaración del G20 omite la guerra en Ucrania",
+          "summary": "NPR y PBS NewsHour informan que Trump dijo que estaba allí para hacer la paz. PBS NewsHour dice que el G20 concluyó en Florida y que la declaración no mencionó la guerra de Rusia; NPR dice que Putin apareció por video mientras Zelenskyy no fue incluido."
+        },
+        "vi": {
+          "headline": "Tuyên bố G20 bỏ qua chiến tranh Ukraine",
+          "summary": "NPR và PBS NewsHour đưa tin Trump nói rằng ông đến đây để lập hòa bình. PBS NewsHour cho biết G20 kết thúc tại Florida và tuyên bố không đề cập đến chiến tranh của Nga; NPR cho biết Putin xuất hiện qua video trong khi Zelenskyy không được tham dự."
+        },
+        "zh": {
+          "headline": "G20宣言未提乌克兰战争",
+          "summary": "NPR和PBS新闻时刻报道特朗普表示他来此是为了实现和平。PBS新闻时刻称G20在佛罗里达州结束，宣言未提及俄罗斯的战争；NPR称普京通过视频出席，而泽连斯基未被纳入。"
+        },
+        "tl": {
+          "headline": "Deklarasyon ng G20 ay hindi binanggit ang digmaan sa Ukraine",
+          "summary": "Iniulat ng NPR at PBS NewsHour na sinabi ni Trump na narito siya para gumawa ng kapayapaan. Sinabi ng PBS NewsHour na natapos ang G20 sa Florida at hindi binanggit ng deklarasyon ang digmaan ng Russia; sinabi ng NPR na lumitaw si Putin sa pamamagitan ng video habang si Zelenskyy ay hindi kasama."
+        }
+      },
+      "plain": {
+        "headline": "G20 declaration omits Ukraine war",
+        "summary": "NPR and PBS NewsHour report Trump said he was at the G20 to make peace. PBS NewsHour says the G20 ended in Florida and the declaration did not mention Russia's war. NPR says Putin appeared by video while Ukraine's leader Zelenskyy was not included.",
+        "facts": []
+      },
+      "is_sample": false
+    },
+    {
+      "slug": "global-russia-ukraine-begin-mass-prisoner-exchange-106d6f",
+      "tier": "Global",
+      "section_slug": "global",
+      "headline": "Russia, Ukraine begin mass prisoner exchange",
+      "summary": "Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News. An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News.",
+      "facts": [
+        "Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News.",
+        "An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News.",
+        "NPR reports the swap is expected to be completed Wednesday."
+      ],
+      "proof": [
+        {
+          "fact": 0,
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "outlet": "BBC News",
+          "published": "2026-12-15T21:32:38.000Z",
+          "quote": "Five hundred people on each side were exchanged on Tuesday"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "outlet": "NPR",
+          "published": "2026-12-16T06:48:18.000Z",
+          "quote": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "outlet": "BBC News",
+          "published": "2026-12-15T21:32:38.000Z",
+          "quote": "with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000"
+        },
+        {
+          "fact": 2,
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "outlet": "NPR",
+          "published": "2026-12-16T06:48:18.000Z",
+          "quote": "The swap is expected to be completed Wednesday"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "outlet": "BBC News",
+          "published": "2026-12-15T21:32:38.000Z",
+          "quote": "The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "outlet": "BBC News",
+          "published": "2026-12-15T21:32:38.000Z",
+          "quote": "Russia and Ukraine begin largest prisoner exchange of the war"
+        }
+      ],
+      "fact_items": [
+        {
+          "index": 0,
+          "text": "Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News.",
+          "proofs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+              "outlet": "BBC News",
+              "published": "2026-12-15T21:32:38.000Z",
+              "quote": "Five hundred people on each side were exchanged on Tuesday"
+            },
+            {
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+              "outlet": "NPR",
+              "published": "2026-12-16T06:48:18.000Z",
+              "quote": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+              "outlet": "BBC News",
+              "published": "2026-12-15T21:32:38.000Z",
+              "quote": "The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+              "outlet": "BBC News",
+              "published": "2026-12-15T21:32:38.000Z",
+              "quote": "Russia and Ukraine begin largest prisoner exchange of the war"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News.",
+          "proofs": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+              "outlet": "BBC News",
+              "published": "2026-12-15T21:32:38.000Z",
+              "quote": "with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "NPR reports the swap is expected to be completed Wednesday.",
+          "proofs": [
+            {
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+              "outlet": "NPR",
+              "published": "2026-12-16T06:48:18.000Z",
+              "quote": "The swap is expected to be completed Wednesday"
+            }
+          ]
+        }
+      ],
+      "corroborated": true,
+      "publisher_count": 2,
+      "published_at": "2026-12-16T06:48:18.000Z",
+      "primary_source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "published": "2026-12-16T06:48:18.000Z",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "outlet": "BBC News",
+          "published": "2026-12-15T21:32:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+        }
+      ],
+      "translations": {
+        "es": {
+          "headline": "Rusia y Ucrania realizan intercambio de prisioneros",
+          "summary": "BBC News y NPR informan que Rusia y Ucrania intercambiaron 500 prisioneros cada uno el martes en un canje que, según BBC News, se espera que supere los 3,000. NPR indica que se espera que el canje se complete el miércoles."
+        },
+        "vi": {
+          "headline": "Nga và Ukraine tiến hành đợt trao đổi tù nhân",
+          "summary": "BBC News và NPR đưa tin Nga và Ukraine mỗi bên trao đổi 500 tù nhân hôm thứ Ba trong một đợt hoán đổi mà BBC News cho biết dự kiến vượt 3.000 người. NPR cho biết đợt trao đổi dự kiến hoàn tất vào thứ Tư."
+        },
+        "zh": {
+          "headline": "俄乌进行战俘交换",
+          "summary": "据BBC新闻和NPR报道，俄罗斯与乌克兰周二各自交换500名战俘，据BBC新闻称，此次交换预计总人数将超过3,000人。NPR表示，交换预计将于周三完成。"
+        },
+        "tl": {
+          "headline": "Russia at Ukraine nagsimula ng palitan ng bilanggo",
+          "summary": "Ayon sa BBC News at NPR, bawat isa sa Russia at Ukraine ay nagpalitan ng 500 bilanggo noong Martes sa isang palitan na, ayon sa BBC News, inaasahang maaabot ang mahigit 3,000. Sinabi ng NPR na ang palitan ay inaasahang matatapos sa Miyerkules."
+        }
+      },
+      "plain": {
+        "headline": "Russia and Ukraine each swap 500 prisoners",
+        "summary": "BBC News and NPR report Russia and Ukraine each released 500 prisoners on Tuesday, as part of a larger swap that BBC News says is expected to include more than 3,000 people total, and NPR reports it should finish Wednesday.",
+        "facts": []
+      },
+      "is_sample": false
+    }
+  ],
+  "rejected": []
+}

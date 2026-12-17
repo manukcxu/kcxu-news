@@ -1,0 +1,35 @@
+---
+import StoryPageView from '../../../../views/StoryPageView.astro';
+import { storiesData, type Story } from '../../../../lib/news';
+import { NON_ENGLISH_LANGS, type NonEnglishLang } from '../../../../lib/i18n';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of NON_ENGLISH_LANGS) {
+    for (let index = 0; index < storiesData.stories.length; index += 1) {
+      const story = storiesData.stories[index];
+      paths.push({
+        params: { lang, slug: story.slug },
+        props: {
+          story,
+          prevStory: index > 0 ? storiesData.stories[index - 1] : null,
+          nextStory:
+            index < storiesData.stories.length - 1 ? storiesData.stories[index + 1] : null,
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+interface Props {
+  story: Story;
+  prevStory: Story | null;
+  nextStory: Story | null;
+}
+
+const { lang } = Astro.params as { lang: NonEnglishLang };
+const { story, prevStory, nextStory } = Astro.props;
+---
+
+<StoryPageView story={story} prevStory={prevStory} nextStory={nextStory} lang={lang} />

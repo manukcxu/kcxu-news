@@ -1,0 +1,76 @@
+---
+import { stationData } from '../lib/news';
+import { UI_COPY, type Lang } from '../lib/i18n';
+import { NETWORK_LABELS } from '../lib/network';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const net = NETWORK_LABELS[lang];
+---
+
+<div class="border-b border-rule bg-subtle/85">
+  <div class="mx-auto max-w-6xl px-4 py-2 sm:px-6">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <!-- One-tap mobile & desktop actions: Listen Live + Call In -->
+      <div class="flex flex-wrap items-center gap-2">
+        <a
+          href={stationData.links.listen}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex min-h-[36px] items-center gap-1.5 rounded-sm bg-signal px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-paper hover:bg-signal-dark transition-colors"
+        >
+          <span class="h-1.5 w-1.5 rounded-full bg-paper" aria-hidden="true"></span>
+          <span>{copy.listenLive}</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a
+          href={stationData.phoneTel}
+          class="inline-flex min-h-[36px] items-center gap-1.5 rounded-sm border border-ink bg-card px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-ink hover:bg-ink hover:text-paper transition-colors"
+        >
+          <span aria-hidden="true">☎</span>
+          <span>{copy.callIn}: {stationData.phoneDisplay}</span>
+        </a>
+      </div>
+
+      <!-- Radio.co Live Now-Playing Line (hidden unless status API succeeds; strictly textContent) -->
+      <div
+        data-radio-status-url={stationData.radioCo.statusUrl}
+        hidden
+        class="flex items-center gap-2 rounded-sm border border-rule bg-card px-2.5 py-1 font-mono text-[11px] text-ink max-w-full"
+        aria-live="polite"
+      >
+        <span class="signal-dot shrink-0" aria-hidden="true"></span>
+        <span class="font-semibold uppercase tracking-wider text-signal" data-radio-status-text></span>
+        <span class="text-rule" aria-hidden="true">·</span>
+        <span class="truncate max-w-[240px] sm:max-w-[340px] text-muted" data-radio-track-text></span>
+      </div>
+
+      <!-- Zero-JS expandable Radio.co Live Broadcast Player -->
+      <details class="live-radio-details w-full sm:w-auto">
+        <summary class="inline-flex min-h-[36px] cursor-pointer list-none items-center gap-2 rounded-sm border border-rule bg-card px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-ink hover:border-ink transition-colors">
+          <span class="signal-dot" aria-hidden="true"></span>
+          <span>{net.liveRadioPlayer}</span>
+          <span class="text-muted text-[10px]" aria-hidden="true">▾</span>
+        </summary>
+        <div class="mt-2.5 rounded-sm border border-ink bg-broadcast p-3 text-paper shadow-sm">
+          <div class="mb-2 flex items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-wider text-paper/75">
+            <span>{stationData.stationName} · {net.closePlayer}</span>
+            <span>{stationData.showTimes[lang]}</span>
+          </div>
+          <iframe
+            src={stationData.radioCo.embedUrl}
+            title={`${stationData.stationName} Live Broadcast Player`}
+            loading="lazy"
+            class="block h-[112px] w-full rounded-sm border border-paper/15 bg-broadcast"
+            allow="encrypted-media"
+          ></iframe>
+        </div>
+      </details>
+    </div>
+  </div>
+</div>

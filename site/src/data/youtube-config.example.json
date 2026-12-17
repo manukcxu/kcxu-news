@@ -1,0 +1,16 @@
+{
+  "privacyStatus": "unlisted",
+  "categoryId": "25",
+  "channelUrl": "",
+  "playlistId": "PLxxxxxxxxxxxxxxxx",
+  "playlists": {
+    "full": "PLxxxxxxxxxxxxxxxx",
+    "local": "",
+    "regional": "",
+    "state": "",
+    "national": "",
+    "global": ""
+  },
+  "clientSecretsPath": "/home/ubuntu/kcxu-newsroom/.secrets/youtube/client_secrets.json",
+  "tokenPath": "/home/ubuntu/kcxu-newsroom/.secrets/youtube/token.json"
+}

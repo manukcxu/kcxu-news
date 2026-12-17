@@ -1,0 +1,9 @@
+# KCXU 92.7 FM short addresses for Cloudflare Pages
+/listen https://kcxu.live/ 302
+/listen/ https://kcxu.live/ 302
+/issues https://live-line-radio.base44.app/community-pulse 302
+/issues/ https://live-line-radio.base44.app/community-pulse 302
+/schedule https://live-line-radio.base44.app/schedule 302
+/schedule/ https://live-line-radio.base44.app/schedule 302
+/events https://live-line-radio.base44.app/event-posts 302
+/events/ https://live-line-radio.base44.app/event-posts 302

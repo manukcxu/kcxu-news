@@ -1,0 +1,46 @@
+{
+  "stationName": "KCXU 92.7 FM",
+  "licensee": "KCXU, Inc.",
+  "stationManager": "Manu Martinez",
+  "fccFacilityId": "192235",
+  "slogan": "Diverse · Community · Voices",
+  "logoPath": "/brand/kcxu-logo-256.png",
+  "logoIconPath": "/brand/kcxu-logo-64.png",
+  "logoFullPath": "/brand/kcxu-logo.png",
+  "callSign": "KCXU",
+  "frequency": "92.7 FM",
+  "siteName": "Kcxu.news",
+  "email": "dj@kcxu.live",
+  "phoneDisplay": "(408) 506-1772",
+  "phoneTel": "tel:+14085061772",
+  "mailingAddress": "749 Story Road, Suite 10, San Jose, CA 95122",
+  "radioCo": {
+    "stationId": "s5af3914a4",
+    "embedUrl": "https://embed.radio.co/player/s5af3914a4.html",
+    "statusUrl": "https://public.radio.co/stations/s5af3914a4/status"
+  },
+  "showTimes": {
+    "en": "Monday and Friday, 9:00–9:30 AM and 5:00–5:30 PM Pacific",
+    "es": "Lunes y viernes, 9:00–9:30 a. m. y 5:00–5:30 p. m. (hora del Pacífico)",
+    "vi": "Thứ Hai và Thứ Sáu, 9:00–9:30 sáng và 5:00–5:30 chiều (giờ Thái Bình Dương)",
+    "zh": "周一和周五，太平洋时间上午 9:00–9:30 及下午 5:00–5:30",
+    "tl": "Lunes at Biyernes, 9:00–9:30 AM at 5:00–5:30 PM oras ng Pasipiko"
+  },
+  "links": {
+    "station": "https://kcxu.fm/",
+    "listen": "https://kcxu.live/",
+    "news": "https://kcxu.news/",
+    "podcast": "https://kcxu.news/podcast/",
+    "podcastRss": "https://kcxu.news/podcast.xml",
+    "issues": "https://live-line-radio.base44.app/community-pulse",
+    "schedule": "https://live-line-radio.base44.app/schedule",
+    "events": "https://live-line-radio.base44.app/event-posts",
+    "facebook": "https://www.facebook.com/profile.php?id=100063510369168",
+    "instagram": "https://www.instagram.com/kcxu92.7fm/",
+    "x": "https://x.com/kcxumanu",
+    "fccLms": "https://enterpriseefiling.fcc.gov/dataentry/public/tv/publicFacilityDetails.html?facId=192235",
+    "youtube": "",
+    "applePodcasts": "",
+    "spotify": ""
+  }
+}

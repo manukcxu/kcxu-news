@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KCXU 92.7 FM">
+  <rect width="64" height="64" rx="10" fill="#141413"/>
+  <rect x="4" y="4" width="56" height="56" rx="7" fill="none" stroke="#B8321A" stroke-width="2.5"/>
+  <circle cx="19" cy="20" r="4.5" fill="#B8321A"/>
+  <path d="M29 14c6 4 6 8 0 12M36 10c9 6 9 14 0 20" fill="none" stroke="#FAF8F4" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="32" y="50" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="14" fill="#FAF8F4" letter-spacing="0.5">92.7</text>
+</svg>

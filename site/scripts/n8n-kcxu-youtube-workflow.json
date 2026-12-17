@@ -1,0 +1,143 @@
+{
+  "name": "KCXU 92.7 FM — Podcastfy 1080p MP4 to YouTube Podcast",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger",
+      "name": "Manual Trigger (After Human Sign-Off)",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [160, 300]
+    },
+    {
+      "parameters": {
+        "command": "cd /home/ubuntu/kcxu-newsroom/site && npm run podcast:youtube"
+      },
+      "id": "render-youtube-mp4s",
+      "name": "Render Verified 1080p Podcast MP4s",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [400, 300],
+      "notes": "Enforces scripts/verify.mjs + scripts/review.mjs check before encoding 1920x1080 still-image MP4s into /home/ubuntu/kcxu-newsroom/output/youtube/."
+    },
+    {
+      "parameters": {
+        "filePath": "/home/ubuntu/kcxu-newsroom/site/src/data/youtube-queue.json"
+      },
+      "id": "read-queue-file",
+      "name": "Read youtube-queue.json",
+      "type": "n8n-nodes-base.readBinaryFile",
+      "typeVersion": 1,
+      "position": [640, 300]
+    },
+    {
+      "parameters": {
+        "mode": "binaryToJson",
+        "destinationKey": "queue",
+        "options": {}
+      },
+      "id": "parse-queue",
+      "name": "Parse Queue JSON",
+      "type": "n8n-nodes-base.moveBinaryData",
+      "typeVersion": 1.1,
+      "position": [860, 300]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "queue.items",
+        "options": {}
+      },
+      "id": "split-episodes",
+      "name": "Split Episode Queue",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [1080, 300]
+    },
+    {
+      "parameters": {
+        "filePath": "={{ $json.youtubeVideoFile }}",
+        "dataPropertyName": "data"
+      },
+      "id": "read-mp4-binary",
+      "name": "Read Episode MP4 Binary",
+      "type": "n8n-nodes-base.readBinaryFile",
+      "typeVersion": 1,
+      "position": [1300, 300]
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "upload",
+        "title": "={{ $json.title }}",
+        "regionCode": "US",
+        "categoryId": "25",
+        "binaryProperty": "data",
+        "options": {
+          "description": "={{ $json.description }}",
+          "privacyStatus": "unlisted",
+          "selfDeclaredMadeForKids": false
+        }
+      },
+      "id": "youtube-upload",
+      "name": "YouTube Upload (Unlisted by Default)",
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [1540, 300],
+      "notes": "Uses verified sources-first title & description from youtube-queue.json. Switch privacyStatus to 'public' only after Google OAuth app verification is complete."
+    },
+    {
+      "parameters": {
+        "resource": "playlistItem",
+        "operation": "add",
+        "playlistId": "REPLACE_WITH_PL_PODCAST_PLAYLIST_ID",
+        "videoId": "={{ $json.id }}"
+      },
+      "id": "youtube-add-playlist",
+      "name": "Add to KCXU Podcast Playlist",
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [1780, 300]
+    },
+    {
+      "parameters": {
+        "command": "={{ `cd /home/ubuntu/kcxu-newsroom/site && node scripts/record-youtube-upload.mjs --id ${$('Split Episode Queue').item.json.id} --video-id ${$('YouTube Upload (Unlisted by Default)').item.json.id}` }}"
+      },
+      "id": "record-to-site",
+      "name": "Record YouTube URL into kcxu.news",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [2020, 300],
+      "notes": "Writes https://www.youtube.com/watch?v=<id> into site/src/data/youtube-uploads.json so the next `npm run build` surfaces Watch on YouTube buttons on kcxu.news/podcast/."
+    }
+  ],
+  "connections": {
+    "Manual Trigger (After Human Sign-Off)": {
+      "main": [[{ "node": "Render Verified 1080p Podcast MP4s", "type": "main", "index": 0 }]]
+    },
+    "Render Verified 1080p Podcast MP4s": {
+      "main": [[{ "node": "Read youtube-queue.json", "type": "main", "index": 0 }]]
+    },
+    "Read youtube-queue.json": {
+      "main": [[{ "node": "Parse Queue JSON", "type": "main", "index": 0 }]]
+    },
+    "Parse Queue JSON": {
+      "main": [[{ "node": "Split Episode Queue", "type": "main", "index": 0 }]]
+    },
+    "Split Episode Queue": {
+      "main": [[{ "node": "Read Episode MP4 Binary", "type": "main", "index": 0 }]]
+    },
+    "Read Episode MP4 Binary": {
+      "main": [[{ "node": "YouTube Upload (Unlisted by Default)", "type": "main", "index": 0 }]]
+    },
+    "YouTube Upload (Unlisted by Default)": {
+      "main": [[{ "node": "Add to KCXU Podcast Playlist", "type": "main", "index": 0 }]]
+    },
+    "Add to KCXU Podcast Playlist": {
+      "main": [[{ "node": "Record YouTube URL into kcxu.news", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

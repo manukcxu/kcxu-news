@@ -1,0 +1,27 @@
+---
+import SectionPageView from '../../../views/SectionPageView.astro';
+import { storiesData, type SectionInfo } from '../../../lib/news';
+import { NON_ENGLISH_LANGS, type NonEnglishLang } from '../../../lib/i18n';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of NON_ENGLISH_LANGS) {
+    for (const section of storiesData.sections) {
+      paths.push({
+        params: { lang, section: section.slug },
+        props: { section },
+      });
+    }
+  }
+  return paths;
+}
+
+interface Props {
+  section: SectionInfo;
+}
+
+const { lang } = Astro.params as { lang: NonEnglishLang };
+const { section } = Astro.props;
+---
+
+<SectionPageView section={section} lang={lang} />

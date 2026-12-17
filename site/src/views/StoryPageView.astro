@@ -1,0 +1,330 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SourceBadge from '../components/SourceBadge.astro';
+import {
+  storiesData,
+  getLocalizedStory,
+  formatPacificDate,
+  formatPacificDateTime,
+  type Story,
+} from '../lib/news';
+import { UI_COPY, localizePath, type Lang } from '../lib/i18n';
+import { A11Y_COPY } from '../lib/accessibility-i18n';
+
+interface Props {
+  story: Story;
+  prevStory: Story | null;
+  nextStory: Story | null;
+  lang?: Lang;
+}
+
+const { story, prevStory, nextStory, lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const a11y = A11Y_COPY[lang];
+const secCopy = copy.sections[story.section_slug];
+const localized = getLocalizedStory(story, lang);
+const plain = story.plain || null;
+const factItems =
+  Array.isArray(story.fact_items) && story.fact_items.length > 0
+    ? story.fact_items
+    : story.facts.map((text, index) => ({
+        index,
+        text,
+        proofs: (story.proof || []).filter((p) => p.fact === index),
+      }));
+---
+
+<BaseLayout
+  title={localized.headline}
+  description={localized.summary}
+  activeNav={story.section_slug}
+  pathSuffix={`/story/${story.slug}/`}
+  lang={lang}
+>
+  <article class="mx-auto max-w-3xl">
+    <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-muted">
+      <ol class="flex flex-wrap items-center gap-2" role="list">
+        <li>
+          <a href={localizePath(lang, '/')} class="hover:text-signal hover:underline">
+            {copy.nav.front}
+          </a>
+        </li>
+        <li aria-hidden="true">/</li>
+        <li>
+          <a
+            href={localizePath(lang, `/${story.section_slug}/`)}
+            class="hover:text-signal hover:underline"
+          >
+            {secCopy.name}
+          </a>
+        </li>
+        <li aria-hidden="true">/</li>
+        <li class="text-ink truncate max-w-[260px] sm:max-w-none" aria-current="page">
+          {copy.storyPage.briefCrumb}
+        </li>
+      </ol>
+    </nav>
+
+    <header class="double-rule-top pt-5 pb-6 border-b border-rule">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+        <a
+          href={localizePath(lang, `/${story.section_slug}/`)}
+          class="font-mono text-xs font-semibold uppercase tracking-widest text-signal hover:underline"
+        >
+          {secCopy.name} · {secCopy.subtitle}
+        </a>
+        <SourceBadge
+          publisherCount={story.publisher_count || story.sources.length}
+          lang={lang}
+        />
+      </div>
+
+      <h1 class="mt-4 font-serif text-3xl sm:text-[2.6rem] font-semibold leading-[1.13] tracking-tight text-ink">
+        {localized.headline}
+      </h1>
+
+      <!-- PRIMARY SOURCES FIRST (immediately above summary on every story page) -->
+      <section
+        aria-labelledby="primary-sources-heading"
+        class="mt-5 rounded-sm border-2 border-ink bg-subtle/75 p-4 sm:p-5"
+      >
+        <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-rule pb-2">
+          <h2
+            id="primary-sources-heading"
+            class="font-mono text-xs font-semibold uppercase tracking-widest text-signal"
+          >
+            {copy.storyPage.primarySourcesTitle(story.sources.length)}
+          </h2>
+          <span class="font-mono text-[11px] text-muted">
+            {copy.storyPage.primarySourcesNote}
+          </span>
+        </div>
+
+        <ul class="mt-3 space-y-2.5" role="list">
+          {story.sources.map((src) => (
+            <li class="rounded-sm border border-rule bg-card px-3.5 py-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <div class="font-serif text-base font-semibold text-ink">{src.outlet}</div>
+                <div class="font-mono text-[11px] text-muted">
+                  {copy.storyPage.publishedLabel}{' '}
+                  <time datetime={src.published}>{formatPacificDateTime(src.published, lang)}</time>
+                </div>
+              </div>
+              <a
+                href={src.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 rounded-sm bg-ink px-3.5 py-2 font-mono text-xs font-medium text-paper hover:bg-signal transition-colors shrink-0"
+              >
+                <span>{copy.storyPage.readAt(src.outlet)}</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {localized.missingTranslation && (
+        <p class="mt-4 font-mono text-xs text-caution-ink bg-caution-bg border border-caution-border rounded-sm px-3 py-2">
+          {copy.missingStoryTranslation}
+        </p>
+      )}
+
+      <!-- Newsroom Summary (always AFTER primary source links) + Plain Language View -->
+      {plain ? (
+        <>
+          <p data-reading-standard class="mt-5 text-lg leading-relaxed text-ink/90 font-serif">
+            {localized.summary}
+          </p>
+
+          <section
+            data-reading-plain
+            aria-label={a11y.plainBadge}
+            class="mt-5 rounded-sm border-2 border-verified-border bg-verified-bg/60 p-4 sm:p-5"
+          >
+            <span class="font-mono text-xs font-semibold uppercase tracking-widest text-verified-ink">
+              {a11y.plainBadge}
+            </span>
+            {plain.headline && plain.headline !== story.headline && (
+              <p class="mt-2 font-serif text-xl font-semibold text-ink">{plain.headline}</p>
+            )}
+            <p class="mt-2 text-base sm:text-lg leading-relaxed text-ink">{plain.summary}</p>
+            {plain.facts && plain.facts.length > 0 && (
+              <ul class="mt-3 list-disc pl-5 space-y-1.5 text-base leading-relaxed text-ink">
+                {plain.facts.map((pf) => (
+                  <li>{pf}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+
+          <!-- Zero-JS expandable fallback so Plain Language is always reachable without JavaScript -->
+          <details class="plain-fallback-details mt-4 rounded-sm border border-verified-border bg-verified-bg/40 p-3.5">
+            <summary class="cursor-pointer font-mono text-xs font-semibold uppercase tracking-wider text-verified-ink">
+              {a11y.plainToggleSummary}
+            </summary>
+            <div class="mt-2.5 text-base leading-relaxed text-ink">
+              {plain.headline && plain.headline !== story.headline && (
+                <p class="font-serif text-lg font-semibold text-ink">{plain.headline}</p>
+              )}
+              <p class="mt-1">{plain.summary}</p>
+              {plain.facts && plain.facts.length > 0 && (
+                <ul class="mt-2 list-disc pl-5 space-y-1">
+                  {plain.facts.map((pf) => (
+                    <li>{pf}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          </details>
+        </>
+      ) : (
+        <>
+          <p class="mt-5 text-lg leading-relaxed text-ink/90 font-serif">
+            {localized.summary}
+          </p>
+          <p data-plain-empty-notice class="mt-3 font-mono text-xs text-muted">
+            {a11y.plainNotAvailableStory}
+          </p>
+        </>
+      )}
+
+      <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-xs text-muted">
+        <span>
+          {copy.storyPage.sourcePublished}{' '}
+          <time datetime={story.published_at} class="text-ink font-medium">
+            {formatPacificDateTime(story.published_at, lang)}
+          </time>
+        </span>
+        <span aria-hidden="true" class="text-rule">·</span>
+        <span>
+          {copy.storyPage.editionLabel}{' '}
+          <time datetime={storiesData.generated_at}>
+            {formatPacificDate(storiesData.generated_at, lang)}
+          </time>
+        </span>
+      </div>
+    </header>
+
+    <!-- Proven Facts & Direct Attributed Proof Quotes -->
+    <section aria-labelledby="facts-heading" class="mt-8">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-ink pb-2">
+        <h2
+          id="facts-heading"
+          class="font-mono text-xs font-semibold uppercase tracking-widest text-ink"
+        >
+          {copy.verifiedFactsHeading(factItems.length)}
+        </h2>
+        <span class="font-mono text-[11px] text-muted">{copy.factsSummaryNote}</span>
+      </div>
+
+      {lang !== 'en' && (
+        <p class="mt-3 font-mono text-[11px] text-muted">
+          {copy.factsInEnglishNote}
+        </p>
+      )}
+
+      <ol class="mt-4 space-y-5">
+        {factItems.map((item, idx) => (
+          <li class="rounded-sm border border-rule bg-card p-4 sm:p-5">
+            <div class="flex gap-3.5">
+              <span
+                class="font-mono text-xs font-semibold text-signal shrink-0 pt-0.5"
+                aria-hidden="true"
+              >
+                {String(idx + 1).padStart(2, '0')}
+              </span>
+              <div class="min-w-0 flex-1">
+                <p class="text-[0.98rem] leading-relaxed font-medium text-ink">{item.text}</p>
+
+                {item.proofs && item.proofs.length > 0 && (
+                  <div class="mt-3 space-y-2.5 border-t border-rule/70 pt-3">
+                    {item.proofs.map((proof) => (
+                      <blockquote class="rounded-sm border-l-2 border-l-signal bg-subtle/60 px-3.5 py-2.5 text-sm">
+                        <p class="font-serif italic leading-relaxed text-ink/90">
+                          “{proof.quote}”
+                        </p>
+                        <footer class="mt-1.5 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] text-muted">
+                          <span>
+                            {copy.proofQuoteLabel} ·{' '}
+                            <strong class="font-semibold text-ink">{proof.outlet}</strong>
+                            {proof.published ? ` (${formatPacificDate(proof.published, lang)})` : ''}
+                          </span>
+                          <a
+                            href={proof.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="font-semibold text-signal underline decoration-signal/50 underline-offset-2 hover:text-signal-dark"
+                          >
+                            {copy.storyPage.viewProofAt(proof.outlet)} ↗
+                          </a>
+                        </footer>
+                      </blockquote>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+
+      <p class="mt-6 text-xs leading-relaxed text-muted">
+        {copy.storyPage.correctionsPrompt}{' '}
+        <a
+          href={localizePath(lang, '/corrections/')}
+          class="underline text-ink hover:text-signal"
+        >
+          {copy.storyPage.correctionsLink}
+        </a>{' '}
+        ·{' '}
+        <a
+          href={localizePath(lang, '/standards/')}
+          class="underline text-ink hover:text-signal"
+        >
+          {copy.storyPage.standardsLink}
+        </a>
+        .
+      </p>
+    </section>
+
+    <!-- Edition Prev / Next Navigation -->
+    {(prevStory || nextStory) && (
+      <nav
+        aria-label="Adjacent stories in this edition"
+        class="mt-12 grid gap-4 border-t border-rule pt-6 sm:grid-cols-2"
+      >
+        <div>
+          {prevStory && (
+            <a
+              href={localizePath(lang, `/story/${prevStory.slug}/`)}
+              class="editorial-card block h-full rounded-sm p-4"
+            >
+              <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-muted">
+                ← {copy.storyPage.previous} · {copy.sections[prevStory.section_slug].name}
+              </span>
+              <span class="mt-1.5 block font-serif text-base font-semibold leading-snug text-ink">
+                {getLocalizedStory(prevStory, lang).headline}
+              </span>
+            </a>
+          )}
+        </div>
+        <div>
+          {nextStory && (
+            <a
+              href={localizePath(lang, `/story/${nextStory.slug}/`)}
+              class="editorial-card block h-full rounded-sm p-4 sm:text-right"
+            >
+              <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-muted">
+                {copy.storyPage.next} · {copy.sections[nextStory.section_slug].name} →
+              </span>
+              <span class="mt-1.5 block font-serif text-base font-semibold leading-snug text-ink">
+                {getLocalizedStory(nextStory, lang).headline}
+              </span>
+            </a>
+          )}
+        </div>
+      </nav>
+    )}
+  </article>
+</BaseLayout>

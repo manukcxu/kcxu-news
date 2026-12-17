@@ -1,0 +1,28 @@
+{
+  "name": "kcxu-news",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kcxu.news — Astro digital newsroom for KCXU 92.7 FM",
+  "scripts": {
+    "update:stories": "node scripts/update-stories.mjs",
+    "update:weather": "node scripts/update-weather.mjs",
+    "podcast:generate": "node scripts/generate-podcastfy.mjs",
+    "podcast:youtube": "node scripts/render-podcast-youtube.mjs",
+    "podcast:all": "node scripts/generate-podcastfy.mjs && node scripts/render-podcast-youtube.mjs",
+    "notebook:sync": "node scripts/push-open-notebook.mjs",
+    "dev": "node scripts/update-stories.mjs --allow-empty-build && astro dev",
+    "build": "node scripts/update-stories.mjs --allow-empty-build && node scripts/update-weather.mjs --allow-cached && astro build",
+    "preview": "astro preview",
+    "test": "node scripts/health-check.mjs",
+    "screenshots": "node scripts/capture-screenshots.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "@fontsource/newsreader": "^5.2.5",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^5.7.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

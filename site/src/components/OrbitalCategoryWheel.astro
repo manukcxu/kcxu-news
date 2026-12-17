@@ -1,0 +1,616 @@
+---
+import {
+  storiesData,
+  briefingData,
+  stationData,
+  type SectionSlug,
+} from '../lib/news';
+import {
+  ALL_LANGS,
+  LANG_META,
+  UI_COPY,
+  localizePath,
+  type Lang,
+} from '../lib/i18n';
+import {
+  weatherData,
+  getPrimaryLocalWeather,
+  WEATHER_COPY,
+} from '../lib/weather';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const wxCopy = WEATHER_COPY[lang];
+const primaryLocal = getPrimaryLocalWeather();
+const alertCount = (weatherData.alerts || []).length;
+
+type OrbitCatSlug = SectionSlug | 'weather';
+
+interface TopicOption {
+  id: string;
+  name: string;
+  hash: string;
+  iconPath: string;
+}
+
+interface OrbitCategory {
+  slug: OrbitCatSlug;
+  accent: string;
+  glow: string;
+  gradient: string;
+  sub: string;
+  labels: Record<Lang, string>;
+  orbit: {
+    rx: number;
+    ry: number;
+    speed: number;
+    phase: number;
+    wobbleR: number;
+    wobbleFreq: number;
+    zoomSpeed: number;
+    zoomPhase: number;
+  };
+  topics: TopicOption[];
+}
+
+const ICONS = {
+  pin: 'M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z',
+  school: 'M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18V16l7 3.82L19 16v-3.82L12 16l-7-3.82z',
+  civic: 'M3 21h18v-2H3v2zm2-4h2v-7H5v7zm4 0h2v-7H9v7zm4 0h2v-7h-2v7zm4 0h2v-7h-2v7zM12 2 2 7v2h20V7L12 2z',
+  transit: 'M12 2c-4 0-8 .5-8 4v9.5A3.5 3.5 0 0 0 7.5 19L6 20.5v.5h12v-.5L16.5 19a3.5 3.5 0 0 0 3.5-3.5V6c0-3.5-4-4-8-4zM7.5 17a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM18 11H6V6h12v5z',
+  trees: 'M17 12h2L12 2 5 12h2l-3 6h6v4h4v-4h6l-3-6z',
+  compass: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm2.6 12.6-6.2 2.2 2.2-6.2 6.2-2.2-2.2 6.2z',
+  building: 'M3 21h18v-2h-2V5l-6-3-6 3v14H3v2zm6-13h2v2H9V8zm4 0h2v2h-2V8zm-4 4h2v2H9v-2zm4 0h2v2h-2v-2z',
+  waves: 'M2 16c2.2 0 2.8-1.5 5-1.5s2.8 1.5 5 1.5 2.8-1.5 5-1.5 2.8 1.5 5 1.5v2c-2.2 0-2.8-1.5-5-1.5s-2.8 1.5-5 1.5-2.8-1.5-5-1.5-2.8 1.5-5 1.5v-2zm0-5c2.2 0 2.8-1.5 5-1.5s2.8 1.5 5 1.5 2.8-1.5 5-1.5 2.8 1.5 5 1.5v2c-2.2 0-2.8-1.5-5-1.5s-2.8 1.5-5 1.5-2.8-1.5-5-1.5-2.8 1.5-5 1.5v-2z',
+  water: 'M12 2.69 5.66 11.1a7 7 0 1 0 12.68 0L12 2.69z',
+  bolt: 'M13 2 3 14h7l-1 8 10-12h-7l1-8z',
+  flag: 'M4 21V4h11l-1.5 4L15 12H6v9H4z',
+  search: 'M10 2a8 8 0 1 0 4.9 14.32l4.39 4.39 1.41-1.41-4.39-4.39A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z',
+  shield: 'M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z',
+  globe: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 9h-3.1a15.6 15.6 0 0 0-1.4-5.2A8 8 0 0 1 19.9 11zM12 4.1c1 1.3 1.8 3.6 2.1 6.9H9.9c.3-3.3 1.1-5.6 2.1-6.9zM4.1 13h3.1c.2 1.9.7 3.7 1.4 5.2A8 8 0 0 1 4.1 13zm3.1-2H4.1a8 8 0 0 1 4.5-5.2A15.6 15.6 0 0 0 7.2 11zm4.8 8.9c-1-1.3-1.8-3.6-2.1-6.9h4.2c-.3 3.3-1.1 5.6-2.1 6.9zm3.4-1.7c.7-1.5 1.2-3.3 1.4-5.2h3.1a8 8 0 0 1-4.5 5.2z',
+  radio: 'M3.24 6.15C2.51 6.43 2 7.17 2 8v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H8.3l8.26-3.34L15.88 1 3.24 6.15zM7 20a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm13-8h-2v-2h-2v2H4V8h16v4z',
+  sun: 'M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5h2v3h-2V2zm0 17h2v3h-2v-3zM2 11h3v2H2v-2zm17 0h3v2h-3v-2z',
+  cloud: 'M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.8 8.5 4.5 4.5 0 0 0 6.5 19z',
+  alert: 'M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z',
+};
+
+const orbitCategories: OrbitCategory[] = [
+  {
+    slug: 'local',
+    accent: '#FF5A36',
+    glow: 'rgba(255, 90, 54, 0.52)',
+    gradient: 'linear-gradient(135deg, #F97316, #F43F5E, #FBBF24)',
+    sub: 'San Jose · Mendocino',
+    labels: {
+      en: UI_COPY.en.sections.local.name,
+      es: UI_COPY.es.sections.local.name,
+      vi: UI_COPY.vi.sections.local.name,
+      zh: UI_COPY.zh.sections.local.name,
+      tl: UI_COPY.tl.sections.local.name,
+    },
+    orbit: { rx: 215, ry: 185, speed: 0.24, phase: 0.0, wobbleR: 26, wobbleFreq: 0.71, zoomSpeed: 0.88, zoomPhase: 0.3 },
+    topics: [
+      { id: 'schools', name: 'Schools & Sports', hash: '#section-stories', iconPath: ICONS.school },
+      { id: 'civic', name: 'City Hall & Civic', hash: '#section-stories', iconPath: ICONS.civic },
+      { id: 'transit', name: 'VTA & Roads', hash: '#section-stories', iconPath: ICONS.transit },
+      { id: 'mendocino', name: 'Mendocino & Coast', hash: '#section-weather-heading', iconPath: ICONS.trees },
+    ],
+  },
+  {
+    slug: 'regional',
+    accent: '#38BDF8',
+    glow: 'rgba(56, 189, 248, 0.52)',
+    gradient: 'linear-gradient(135deg, #38BDF8, #06B6D4, #6366F1)',
+    sub: 'Bay Area · NorCal',
+    labels: {
+      en: UI_COPY.en.sections.regional.name,
+      es: UI_COPY.es.sections.regional.name,
+      vi: UI_COPY.vi.sections.regional.name,
+      zh: UI_COPY.zh.sections.regional.name,
+      tl: UI_COPY.tl.sections.regional.name,
+    },
+    orbit: { rx: 232, ry: 196, speed: 0.19, phase: 1.05, wobbleR: 32, wobbleFreq: 0.53, zoomSpeed: 0.74, zoomPhase: 1.4 },
+    topics: [
+      { id: 'bay', name: 'Bay Area Housing', hash: '#section-stories', iconPath: ICONS.building },
+      { id: 'coast', name: 'Coast & High Surf', hash: '#section-weather-heading', iconPath: ICONS.waves },
+      { id: 'norcal', name: 'NorCal Mobility', hash: '#section-stories', iconPath: ICONS.compass },
+    ],
+  },
+  {
+    slug: 'state',
+    accent: '#A855F7',
+    glow: 'rgba(168, 85, 247, 0.52)',
+    gradient: 'linear-gradient(135deg, #A855F7, #D946EF, #EC4899)',
+    sub: 'California',
+    labels: {
+      en: UI_COPY.en.sections.state.name,
+      es: UI_COPY.es.sections.state.name,
+      vi: UI_COPY.vi.sections.state.name,
+      zh: UI_COPY.zh.sections.state.name,
+      tl: UI_COPY.tl.sections.state.name,
+    },
+    orbit: { rx: 205, ry: 208, speed: 0.27, phase: 2.09, wobbleR: 25, wobbleFreq: 0.67, zoomSpeed: 0.96, zoomPhase: 2.5 },
+    topics: [
+      { id: 'capitol', name: 'Capitol & Policy', hash: '#section-stories', iconPath: ICONS.civic },
+      { id: 'water', name: 'Water & Climate', hash: '#section-weather-heading', iconPath: ICONS.water },
+      { id: 'energy', name: 'Energy & Grid', hash: '#section-stories', iconPath: ICONS.bolt },
+    ],
+  },
+  {
+    slug: 'national',
+    accent: '#10B981',
+    glow: 'rgba(16, 185, 129, 0.52)',
+    gradient: 'linear-gradient(135deg, #34D399, #14B8A6, #06B6D4)',
+    sub: 'United States',
+    labels: {
+      en: UI_COPY.en.sections.national.name,
+      es: UI_COPY.es.sections.national.name,
+      vi: UI_COPY.vi.sections.national.name,
+      zh: UI_COPY.zh.sections.national.name,
+      tl: UI_COPY.tl.sections.national.name,
+    },
+    orbit: { rx: 236, ry: 192, speed: 0.21, phase: 3.14, wobbleR: 30, wobbleFreq: 0.61, zoomSpeed: 0.81, zoomPhase: 3.6 },
+    topics: [
+      { id: 'investigative', name: 'Independent Watch', hash: '#section-stories', iconPath: ICONS.search },
+      { id: 'rights', name: 'Policy & Courts', hash: '#section-stories', iconPath: ICONS.shield },
+      { id: 'audio', name: 'National Briefing', hash: '#section-podcast-heading', iconPath: ICONS.flag },
+    ],
+  },
+  {
+    slug: 'global',
+    accent: '#F59E0B',
+    glow: 'rgba(245, 158, 11, 0.52)',
+    gradient: 'linear-gradient(135deg, #FBBF24, #F97316, #FDE047)',
+    sub: 'World Desk',
+    labels: {
+      en: UI_COPY.en.sections.global.name,
+      es: UI_COPY.es.sections.global.name,
+      vi: UI_COPY.vi.sections.global.name,
+      zh: UI_COPY.zh.sections.global.name,
+      tl: UI_COPY.tl.sections.global.name,
+    },
+    orbit: { rx: 212, ry: 202, speed: 0.25, phase: 4.19, wobbleR: 28, wobbleFreq: 0.79, zoomSpeed: 0.91, zoomPhase: 4.7 },
+    topics: [
+      { id: 'world', name: 'World Diplomacy', hash: '#section-stories', iconPath: ICONS.globe },
+      { id: 'homelands', name: 'MX · VN · PH · CN', hash: '#section-weather-heading', iconPath: ICONS.radio },
+      { id: 'audio', name: 'Global Briefing', hash: '#section-podcast-heading', iconPath: ICONS.globe },
+    ],
+  },
+  {
+    slug: 'weather',
+    accent: '#60A5FA',
+    glow: 'rgba(96, 165, 250, 0.56)',
+    gradient: 'linear-gradient(135deg, #60A5FA, #38BDF8, #5EEAD4)',
+    sub: primaryLocal ? `${primaryLocal.current.tempF}°F · ${alertCount} NWS` : 'NOAA · WMO',
+    labels: {
+      en: WEATHER_COPY.en.navLabel,
+      es: WEATHER_COPY.es.navLabel,
+      vi: WEATHER_COPY.vi.navLabel,
+      zh: WEATHER_COPY.zh.navLabel,
+      tl: WEATHER_COPY.tl.navLabel,
+    },
+    orbit: { rx: 224, ry: 186, speed: 0.22, phase: 5.24, wobbleR: 29, wobbleFreq: 0.59, zoomSpeed: 0.77, zoomPhase: 5.8 },
+    topics: [
+      { id: 'alerts', name: `${alertCount} NWS Advisories`, hash: '#alerts', iconPath: ICONS.alert },
+      { id: 'local', name: 'Local 5-Day Sky', hash: '#tier-local', iconPath: ICONS.sun },
+      { id: 'global', name: 'Global Radar & Cities', hash: '#tier-global', iconPath: ICONS.cloud },
+    ],
+  },
+];
+
+const outerPetals = Array.from({ length: 24 }, (_, i) => i * 15);
+const midPetals = Array.from({ length: 12 }, (_, i) => i * 30);
+const innerPetals = Array.from({ length: 8 }, (_, i) => i * 45);
+const totalStories = storiesData.story_count;
+const leadHeadline = storiesData.stories[0]?.headline || copy.topDispatch;
+---
+
+<section
+  aria-labelledby="orbital-wheel-heading"
+  class="kcxu-mandala-stage relative w-full text-paper"
+  data-orbital-stage
+>
+  <!-- FRAMELESS FULL-BLEED BACKGROUND LAYERS (Clipped horizontally so zero overflow on mobile/zoom) -->
+  <div class="kcxu-mandala-backdrop" aria-hidden="true">
+    <!-- Layer 0: Top News Video Background (muted ambient loop controlled by Pause button & reduced motion) -->
+    {briefingData.available && briefingData.videoPath && (
+      <video
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        data-mandala-bg-video
+        class="kcxu-mandala-bg-video"
+      >
+        <source src={briefingData.videoPath} type="video/mp4" />
+      </video>
+    )}
+    <div class="kcxu-mandala-scrim"></div>
+
+    <!-- Layer 1: Full-Bleed Sacred-Geometry Neon Mandala -->
+    <svg
+      viewBox="0 0 800 800"
+      class="kcxu-mandala-svg"
+      aria-hidden="true"
+    >
+      <defs>
+        <radialGradient id={`kcxuMandalaGlow-${lang}`} cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FF5A36" stop-opacity="0.34" />
+          <stop offset="46%" stop-color="#38BDF8" stop-opacity="0.14" />
+          <stop offset="100%" stop-color="#02050F" stop-opacity="0" />
+        </radialGradient>
+        <path
+          id={`kcxu-domain-path-${lang}`}
+          d="M 400, 400 m -124, 0 a 124,124 0 1,1 248,0 a 124,124 0 1,1 -248,0"
+        />
+      </defs>
+
+      <circle cx="400" cy="400" r="385" fill={`url(#kcxuMandalaGlow-${lang})`} />
+
+      <!-- Outer 24-Petal Sacred Lotus -->
+      <g class="kcxu-mandala-cw-slow" style="transform-origin: 400px 400px;">
+        <circle cx="400" cy="400" r="370" fill="none" stroke="#FF5A36" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="5 7" />
+        <circle cx="400" cy="400" r="300" fill="none" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="1.2" />
+        {outerPetals.map((deg) => (
+          <g transform={`rotate(${deg} 400 400)`}>
+            <path
+              d="M 400 26 C 422 88, 430 142, 400 186 C 370 142, 378 88, 400 26 Z"
+              fill="none"
+              stroke="#FF5A36"
+              stroke-opacity="0.22"
+              stroke-width="1.1"
+            />
+            <circle cx="400" cy="42" r="2.2" fill="#FDE68A" opacity="0.6" />
+          </g>
+        ))}
+      </g>
+
+      <!-- Mid 12-Point Neon Starburst & Counter-Rotating Domain Ring -->
+      <g class="kcxu-orbit-domain-ring" style="transform-origin: 400px 400px;">
+        <circle cx="400" cy="400" r="236" fill="none" stroke="#7DD3FC" stroke-opacity="0.34" stroke-width="1.3" stroke-dasharray="8 6" />
+        {midPetals.map((deg) => (
+          <g transform={`rotate(${deg} 400 400)`}>
+            <path
+              d="M 400 140 Q 426 200 400 260 Q 374 200 400 140 Z"
+              fill="#FF5A36"
+              fill-opacity="0.06"
+              stroke="#7DD3FC"
+              stroke-opacity="0.3"
+              stroke-width="1.1"
+            />
+          </g>
+        ))}
+        <circle cx="400" cy="400" r="124" fill="none" stroke="#FF5A36" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="7 5" />
+        <text
+          fill="#FDE68A"
+          font-size="12.5"
+          font-weight="700"
+          letter-spacing="5.5"
+          font-family="IBM Plex Mono, ui-monospace, monospace"
+        >
+          <textPath href={`#kcxu-domain-path-${lang}`} startOffset="0%">
+            ✦ KCXU.NEWS • KCXU.LIVE • KCXU.FM • 92.7 FM •
+          </textPath>
+        </text>
+      </g>
+
+      <!-- Inner 8-Petal Lotus Heart -->
+      <g class="kcxu-mandala-cw-fast" style="transform-origin: 400px 400px;">
+        {innerPetals.map((deg) => (
+          <path
+            transform={`rotate(${deg} 400 400)`}
+            d="M 400 286 C 416 322, 416 364, 400 396 C 384 364, 384 322, 400 286 Z"
+            fill="#FF5A36"
+            fill-opacity="0.14"
+            stroke="#FF5A36"
+            stroke-opacity="0.55"
+            stroke-width="1.2"
+          />
+        ))}
+      </g>
+    </svg>
+  </div>
+
+  <!-- FRAMELESS FOREGROUND OVERLAY -->
+  <div class="relative z-10 mx-auto max-w-6xl px-4 py-5 sm:px-6 sm:py-6">
+    <!-- Minimal Floating Top Bar (No Box!) -->
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2">
+        <h2
+          id="orbital-wheel-heading"
+          class="sr-only"
+        >
+          {copy.topDispatch} — {wxCopy.navLabel} &amp; 5-Language News Mandala
+        </h2>
+        <span class="inline-flex items-center gap-1.5 rounded-full bg-black/50 px-3 py-1 font-mono text-[11px] text-sky-200 backdrop-blur-sm">
+          <span class="h-1.5 w-1.5 rounded-full bg-signal-bright" aria-hidden="true"></span>
+          <span>Top News Video · {leadHeadline}</span>
+        </span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 font-mono text-[11px]">
+        <button
+          type="button"
+          data-orbit-pause-btn
+          aria-pressed="false"
+          class="inline-flex min-h-[34px] items-center gap-1.5 rounded-full bg-black/55 px-3.5 py-1 text-paper backdrop-blur-sm hover:bg-paper hover:text-ink transition-colors"
+        >
+          <span data-orbit-pause-label>Pause video &amp; mandala</span>
+        </button>
+        <a
+          href={localizePath(lang, '/standards/')}
+          class="inline-flex min-h-[34px] items-center rounded-full bg-emerald-950/70 px-3 py-1 text-emerald-200 backdrop-blur-sm hover:bg-emerald-900/80 transition-colors"
+        >
+          {copy.proofPercentBadge}
+        </a>
+      </div>
+    </div>
+
+    <!-- DESKTOP ORGANIC ZOOMING CIRCULAR-MOTION ARENA (md and up — ZERO FRAME BOX!) -->
+    <div
+      class="hidden md:flex relative mx-auto my-2 h-[570px] w-[640px] items-center justify-center"
+      data-orbit-arena
+    >
+      <!-- Central Living Hub (Pure Floating Circle) -->
+      <div class="kcxu-orbit-core relative z-10 flex h-44 w-44 flex-col items-center justify-center rounded-full bg-[#060B18]/80 p-3 text-center backdrop-blur-md">
+        <img
+          src={stationData.logoIconPath}
+          alt={`${stationData.stationName} emblem`}
+          width="38"
+          height="38"
+          class="h-9 w-9 rounded-full border border-paper/30 object-cover"
+        />
+        <span class="mt-1.5 font-serif text-xl font-semibold tracking-tight text-paper leading-none">
+          Kcxu<span class="text-signal-bright">.</span>news
+        </span>
+        <span
+          class="mt-1 font-mono text-[10px] font-semibold text-amber-200 truncate max-w-[144px]"
+          data-orbit-center-topic
+        >
+          {orbitCategories[0].topics[0].name}
+        </span>
+        <span
+          class="mt-1 rounded-full bg-paper/10 px-2.5 py-0.5 font-mono text-[10px] font-semibold text-sky-200"
+          data-orbit-active-lang
+        >
+          {LANG_META[lang].shortLabel} · {LANG_META[lang].nativeName}
+        </span>
+        <span class="mt-0.5 font-mono text-[9px] text-paper/75">
+          {totalStories} {copy.verifiedStoriesWord}
+        </span>
+      </div>
+
+      <!-- 6 Floating Circular Category Medallions (Zooming In & Out in Organic Circular Orbits) -->
+      {orbitCategories.map((cat, idx) => {
+        const angleDeg = idx * 60 - 90;
+        const rad = (angleDeg * Math.PI) / 180;
+        const initX = Math.round(320 + Math.cos(rad) * cat.orbit.rx);
+        const initY = Math.round(285 + Math.sin(rad) * cat.orbit.ry);
+        return (
+          <div
+            class="kcxu-mandala-node absolute"
+            style={`left:${initX}px; top:${initY}px;`}
+            data-orbit-node
+            data-rx={cat.orbit.rx}
+            data-ry={cat.orbit.ry}
+            data-speed={cat.orbit.speed}
+            data-phase={cat.orbit.phase}
+            data-wobble-r={cat.orbit.wobbleR}
+            data-wobble-freq={cat.orbit.wobbleFreq}
+            data-zoom-speed={cat.orbit.zoomSpeed}
+            data-zoom-phase={cat.orbit.zoomPhase}
+            data-accent={cat.accent}
+            data-topics={JSON.stringify(cat.topics)}
+          >
+            <details class="kcxu-cat-dropdown relative" data-orbit-dropdown>
+              <summary class="kcxu-medallion-btn list-none cursor-pointer flex flex-col items-center rounded-full p-1">
+                <div
+                  class="relative flex h-[88px] w-[88px] items-center justify-center rounded-full bg-[#060B18]/75 backdrop-blur-sm"
+                  style={`box-shadow: 0 0 28px ${cat.glow};`}
+                >
+                  <svg
+                    viewBox="0 0 100 100"
+                    class="kcxu-icon-ring absolute inset-0 h-full w-full"
+                    aria-hidden="true"
+                  >
+                    <defs>
+                      <path
+                        id={`kcxu-cat-ring-${lang}-${cat.slug}`}
+                        d="M 50, 50 m -40, 0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0"
+                      />
+                    </defs>
+                    {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+                      <circle
+                        cx={Math.round(50 + Math.cos((a * Math.PI) / 180) * 46)}
+                        cy={Math.round(50 + Math.sin((a * Math.PI) / 180) * 46)}
+                        r="2.2"
+                        fill={cat.accent}
+                      />
+                    ))}
+                    <circle
+                      cx="50"
+                      cy="50"
+                      r="44"
+                      fill="none"
+                      stroke={cat.accent}
+                      stroke-width="1.5"
+                      stroke-dasharray="6 4"
+                    />
+                    <text
+                      fill="#FAF8F4"
+                      font-size="8.2"
+                      font-weight="700"
+                      letter-spacing="2.8"
+                      font-family="IBM Plex Mono, ui-monospace, monospace"
+                    >
+                      <textPath href={`#kcxu-cat-ring-${lang}-${cat.slug}`}>
+                        EN · ES · VI · 中文 · TL ·
+                      </textPath>
+                    </text>
+                  </svg>
+
+                  <span
+                    class="relative z-10 flex h-12 w-12 flex-col items-center justify-center rounded-full text-ink shadow-lg"
+                    style={`background:${cat.gradient};`}
+                  >
+                    <svg viewBox="0 0 24 24" class="h-5 w-5 fill-current" aria-hidden="true">
+                      <path data-orbit-topic-icon d={cat.topics[0].iconPath} />
+                    </svg>
+                    <span
+                      class="mt-0.5 rounded bg-ink px-1 font-mono text-[8px] font-bold text-paper leading-tight"
+                      data-orbit-lang-chip
+                    >
+                      {LANG_META[lang].shortLabel}
+                    </span>
+                  </span>
+                </div>
+
+                <span
+                  class="mt-1 inline-flex items-center gap-1 rounded-full bg-black/60 px-2.5 py-0.5 font-mono text-[11px] font-bold text-paper whitespace-nowrap backdrop-blur-sm"
+                  data-orbit-cat-label
+                  data-labels={JSON.stringify(cat.labels)}
+                >
+                  <span data-orbit-cat-word>{cat.labels[lang]}</span>
+                  <span aria-hidden="true" class="text-[9px] text-amber-300">▾</span>
+                </span>
+                <span
+                  class="mt-0.5 font-mono text-[9px] text-amber-200 drop-shadow max-w-[110px] truncate"
+                  data-orbit-topic-name
+                >
+                  {cat.topics[0].name}
+                </span>
+              </summary>
+
+              <!-- Floating Topic + 5-Language Dropdown → Static Specific Page -->
+              <div
+                class="kcxu-cat-menu absolute left-1/2 top-full z-50 mt-2 w-64 -translate-x-1/2 rounded-xl border border-paper/25 bg-[#070D1D]/95 p-3 text-left shadow-2xl backdrop-blur-xl"
+                style={`box-shadow: 0 22px 50px rgba(0,0,0,0.9), 0 0 28px ${cat.glow};`}
+              >
+                <div class="flex items-center justify-between border-b border-paper/15 pb-1.5 font-mono text-[10px]">
+                  <span class="font-semibold uppercase tracking-wider text-amber-300">
+                    {cat.labels[lang]}
+                  </span>
+                  <span class="text-paper/70">{cat.sub}</span>
+                </div>
+
+                <ul class="mt-1.5 space-y-1" role="list">
+                  {ALL_LANGS.map((code) => (
+                    <li>
+                      <a
+                        href={localizePath(code, `/${cat.slug}/`)}
+                        hreflang={LANG_META[code].hreflang}
+                        class="flex items-center justify-between rounded-sm px-2 py-1.5 text-xs text-paper hover:bg-paper/15 transition-colors"
+                      >
+                        <span class="flex items-center gap-2">
+                          <span class="inline-block w-7 rounded-sm bg-paper/15 py-0.5 text-center font-mono text-[10px] font-bold text-sky-200">
+                            {LANG_META[code].shortLabel}
+                          </span>
+                          <span class="font-medium">{LANG_META[code].nativeName}</span>
+                        </span>
+                        <span class="font-mono text-[10px] text-amber-200">
+                          {cat.labels[code]} →
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+
+                <div class="mt-2 border-t border-paper/15 pt-2">
+                  <div class="flex flex-wrap gap-1">
+                    {cat.topics.map((t) => (
+                      <a
+                        href={`${localizePath(lang, `/${cat.slug}/`)}${t.hash}`}
+                        class="rounded-sm border border-paper/20 bg-paper/10 px-2 py-1 font-mono text-[10px] text-sky-200 hover:bg-paper/20"
+                      >
+                        {t.name} →
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </details>
+          </div>
+        );
+      })}
+    </div>
+
+    <!-- MOBILE / 200%-ZOOM FRAMELESS MANDALA GRID (zero horizontal overflow) -->
+    <div class="md:hidden mt-5 pb-3">
+      <div class="mb-4 text-center font-mono text-[11px] text-amber-200">
+        ✦ KCXU.NEWS · KCXU.LIVE · KCXU.FM · 92.7 FM ✦
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+        {orbitCategories.map((cat) => (
+          <details class="kcxu-cat-dropdown flex flex-col items-center" data-orbit-dropdown>
+            <summary class="list-none cursor-pointer flex flex-col items-center text-center">
+              <span
+                class="flex h-16 w-16 flex-col items-center justify-center rounded-full text-ink shadow-lg"
+                style={`background:${cat.gradient}; box-shadow: 0 0 24px ${cat.glow};`}
+              >
+                <svg viewBox="0 0 24 24" class="h-6 w-6 fill-current" aria-hidden="true">
+                  <path d={cat.topics[0].iconPath} />
+                </svg>
+                <span class="mt-0.5 rounded bg-ink px-1 font-mono text-[8px] font-bold text-paper leading-tight" data-orbit-lang-chip>
+                  {LANG_META[lang].shortLabel}
+                </span>
+              </span>
+              <span
+                class="mt-1.5 rounded-full bg-black/55 px-2.5 py-0.5 font-mono text-xs font-bold text-paper"
+                data-orbit-cat-label
+                data-labels={JSON.stringify(cat.labels)}
+              >
+                <span data-orbit-cat-word>{cat.labels[lang]}</span> ▾
+              </span>
+              <span class="mt-0.5 font-mono text-[10px] text-amber-200">{cat.topics[0].name}</span>
+            </summary>
+
+            <ul class="mt-2 w-full rounded-lg border border-paper/25 bg-[#070D1D]/95 p-2 space-y-1 text-left" role="list">
+              {ALL_LANGS.map((code) => (
+                <li>
+                  <a
+                    href={localizePath(code, `/${cat.slug}/`)}
+                    hreflang={LANG_META[code].hreflang}
+                    class="flex items-center justify-between rounded-sm px-2 py-1 text-xs text-paper hover:bg-paper/15"
+                  >
+                    <span>{LANG_META[code].shortLabel} · {LANG_META[code].nativeName}</span>
+                    <span class="font-mono text-[10px] text-sky-200">→</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+    </div>
+
+    <!-- Floating Network Domain Pills (No Box!) -->
+    <div class="mt-2 flex flex-wrap items-center justify-center gap-2 font-mono text-[11px]">
+      <a
+        href={localizePath(lang, '/')}
+        class="rounded-full bg-signal/80 px-3 py-1 font-semibold text-paper backdrop-blur-sm hover:bg-signal"
+      >
+        kcxu.news · News Hub
+      </a>
+      <a
+        href={stationData.links.listen}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="rounded-full bg-black/45 px-3 py-1 text-paper/90 backdrop-blur-sm hover:bg-black/70"
+      >
+        kcxu.live · Listen &amp; Community ↗
+      </a>
+      <a
+        href={stationData.links.station}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="rounded-full bg-black/45 px-3 py-1 text-paper/90 backdrop-blur-sm hover:bg-black/70"
+      >
+        kcxu.fm · Station Home ↗
+      </a>
+    </div>
+  </div>
+</section>

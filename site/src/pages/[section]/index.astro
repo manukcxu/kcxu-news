@@ -1,0 +1,19 @@
+---
+import SectionPageView from '../../views/SectionPageView.astro';
+import { storiesData, type SectionInfo } from '../../lib/news';
+
+export function getStaticPaths() {
+  return storiesData.sections.map((section) => ({
+    params: { section: section.slug },
+    props: { section },
+  }));
+}
+
+interface Props {
+  section: SectionInfo;
+}
+
+const { section } = Astro.props;
+---
+
+<SectionPageView section={section} lang="en" />

@@ -1,0 +1,229 @@
+---
+import type { WeatherConditionKey } from '../lib/weather';
+
+interface Props {
+  conditionKey: WeatherConditionKey;
+  size?: 'sm' | 'md' | 'lg' | 'xl';
+  label?: string;
+  class?: string;
+}
+
+const {
+  conditionKey,
+  size = 'md',
+  label,
+  class: extraClass = '',
+} = Astro.props;
+
+const sizeClass = {
+  sm: 'h-8 w-8',
+  md: 'h-12 w-12',
+  lg: 'h-16 w-16',
+  xl: 'h-24 w-24',
+}[size];
+---
+
+<svg
+  viewBox="0 0 64 64"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  class:list={['wx-icon shrink-0 overflow-visible', sizeClass, extraClass]}
+  role={label ? 'img' : undefined}
+  aria-label={label || undefined}
+  aria-hidden={label ? undefined : 'true'}
+>
+  {conditionKey === 'sunny' && (
+    <g>
+      <circle cx="32" cy="32" r="18" fill="#F59E0B" opacity="0.22" class="wx-sun-glow" />
+      <g class="wx-sun-spin" stroke="#F59E0B" stroke-width="3" stroke-linecap="round">
+        <line x1="32" y1="6" x2="32" y2="12" />
+        <line x1="32" y1="52" x2="32" y2="58" />
+        <line x1="6" y1="32" x2="12" y2="32" />
+        <line x1="52" y1="32" x2="58" y2="32" />
+        <line x1="13.6" y1="13.6" x2="17.9" y2="17.9" />
+        <line x1="46.1" y1="46.1" x2="50.4" y2="50.4" />
+        <line x1="50.4" y1="13.6" x2="46.1" y2="17.9" />
+        <line x1="17.9" y1="46.1" x2="13.6" y2="50.4" />
+      </g>
+      <circle cx="32" cy="32" r="12.5" fill="#FBBF24" stroke="#D97706" stroke-width="1.5" />
+    </g>
+  )}
+
+  {conditionKey === 'clear-night' && (
+    <g>
+      <circle cx="30" cy="34" r="18" fill="#93C5FD" opacity="0.14" class="wx-sun-glow" />
+      <path
+        d="M36 16C26.5 17 20 25.5 21.5 35C23 44.5 31.8 50.5 41.2 48.2C43.2 47.7 45 46.8 46.5 45.6C38.5 46.2 31.6 40.5 30.8 32.5C30.1 25.6 33.9 19.3 39.8 16.4C38.5 16 37.3 15.9 36 16Z"
+        fill="#FDE68A"
+        stroke="#F59E0B"
+        stroke-width="1.4"
+        stroke-linejoin="round"
+        class="wx-moon-float"
+      />
+      <circle cx="48" cy="18" r="2.2" fill="#FEF3C7" class="wx-star-twinkle" />
+      <circle cx="53" cy="29" r="1.6" fill="#E0F2FE" class="wx-star-twinkle-delay" />
+      <circle cx="17" cy="20" r="1.5" fill="#FEF3C7" class="wx-star-twinkle-slow" />
+    </g>
+  )}
+
+  {conditionKey === 'partly-cloudy' && (
+    <g>
+      <g transform="translate(-5,-5)">
+        <g class="wx-sun-spin" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round">
+          <line x1="28" y1="10" x2="28" y2="14.5" />
+          <line x1="10" y1="28" x2="14.5" y2="28" />
+          <line x1="15.3" y1="15.3" x2="18.5" y2="18.5" />
+          <line x1="40.7" y1="15.3" x2="37.5" y2="18.5" />
+          <line x1="15.3" y1="40.7" x2="18.5" y2="37.5" />
+        </g>
+        <circle cx="28" cy="28" r="9.5" fill="#FBBF24" stroke="#D97706" stroke-width="1.4" />
+      </g>
+      <g class="wx-cloud-drift">
+        <path
+          d="M21 48H47C51.4 48 55 44.6 55 40.3C55 36.4 52 33.1 48.1 32.7C46.9 26.8 41.7 22.5 35.4 22.5C29.4 22.5 24.4 26.5 22.9 32.1C18.4 32.6 15 36.3 15 40.8C15 44.8 17.7 48 21 48Z"
+          fill="#F8FAFC"
+          stroke="#94A3B8"
+          stroke-width="1.6"
+          stroke-linejoin="round"
+        />
+      </g>
+    </g>
+  )}
+
+  {conditionKey === 'partly-cloudy-night' && (
+    <g>
+      <path
+        d="M27 12C20.2 13.3 15.8 19.8 17 26.6C18.1 32.8 23.6 37 29.9 36.2C24.8 34.4 21.8 29.1 22.8 23.6C23.5 19.2 26.6 15.6 30.8 14C29.5 13.1 28.2 12.4 27 12Z"
+        fill="#FDE68A"
+        stroke="#F59E0B"
+        stroke-width="1.3"
+        class="wx-moon-float"
+      />
+      <circle cx="46" cy="14" r="1.9" fill="#FEF3C7" class="wx-star-twinkle" />
+      <circle cx="53" cy="22" r="1.4" fill="#E0F2FE" class="wx-star-twinkle-delay" />
+      <g class="wx-cloud-drift">
+        <path
+          d="M20 49H46C50.4 49 54 45.6 54 41.3C54 37.4 51 34.1 47.1 33.7C45.9 27.8 40.7 23.5 34.4 23.5C28.4 23.5 23.4 27.5 21.9 33.1C17.4 33.6 14 37.3 14 41.8C14 45.8 16.7 49 20 49Z"
+          fill="#E2E8F0"
+          stroke="#64748B"
+          stroke-width="1.6"
+          stroke-linejoin="round"
+        />
+      </g>
+    </g>
+  )}
+
+  {conditionKey === 'cloudy' && (
+    <g>
+      <g class="wx-cloud-drift-slow" opacity="0.82">
+        <path
+          d="M24 34H48C51.5 34 54.5 31.3 54.5 27.9C54.5 24.8 52.1 22.2 49 21.8C48 17.2 43.9 13.8 38.9 13.8C34.2 13.8 30.2 17 29 21.4C25.5 21.8 22.8 24.7 22.8 28.3C22.8 31.5 23.2 34 24 34Z"
+          fill="#CBD5E1"
+          stroke="#64748B"
+          stroke-width="1.4"
+        />
+      </g>
+      <g class="wx-cloud-drift">
+        <path
+          d="M16 49H44C48.7 49 52.5 45.3 52.5 40.8C52.5 36.6 49.3 33.2 45.2 32.7C43.9 26.5 38.4 22 31.8 22C25.5 22 20.2 26.2 18.7 32.1C14 32.6 10.5 36.5 10.5 41.3C10.5 45.5 13 49 16 49Z"
+          fill="#F1F5F9"
+          stroke="#64748B"
+          stroke-width="1.7"
+          stroke-linejoin="round"
+        />
+      </g>
+    </g>
+  )}
+
+  {conditionKey === 'fog' && (
+    <g>
+      <g class="wx-cloud-drift-slow">
+        <path
+          d="M17 34H45C49 34 52 31 52 27.2C52 23.7 49.3 20.8 45.8 20.4C44.7 15.2 40 11.5 34.4 11.5C29 11.5 24.5 15 23.2 20C19.2 20.5 16.2 23.8 16.2 27.8C16.2 31.2 16.5 34 17 34Z"
+          fill="#E2E8F0"
+          stroke="#64748B"
+          stroke-width="1.6"
+        />
+      </g>
+      <g stroke="#94A3B8" stroke-width="3" stroke-linecap="round">
+        <line x1="12" y1="41" x2="48" y2="41" class="wx-fog-glide" />
+        <line x1="18" y1="48" x2="53" y2="48" class="wx-fog-glide-reverse" />
+        <line x1="14" y1="55" x2="44" y2="55" class="wx-fog-glide" />
+      </g>
+    </g>
+  )}
+
+  {(conditionKey === 'drizzle' || conditionKey === 'rain') && (
+    <g>
+      <g class="wx-cloud-drift">
+        <path
+          d="M16 37H45C49.5 37 53 33.6 53 29.3C53 25.3 49.9 22 46 21.5C44.7 15.6 39.4 11.5 33 11.5C26.9 11.5 21.8 15.5 20.3 21.1C15.8 21.6 12.5 25.3 12.5 29.8C12.5 33.8 14 37 16 37Z"
+          fill="#CBD5E1"
+          stroke="#475569"
+          stroke-width="1.7"
+          stroke-linejoin="round"
+        />
+      </g>
+      <g stroke="#38BDF8" stroke-width={conditionKey === 'rain' ? '2.8' : '2.2'} stroke-linecap="round">
+        <line x1="22" y1="42" x2="19" y2={conditionKey === 'rain' ? '52' : '48'} class="wx-rain-drop wx-rain-1" />
+        <line x1="32" y1="42" x2="29" y2={conditionKey === 'rain' ? '54' : '49'} class="wx-rain-drop wx-rain-2" />
+        <line x1="42" y1="42" x2="39" y2={conditionKey === 'rain' ? '52' : '48'} class="wx-rain-drop wx-rain-3" />
+        {conditionKey === 'rain' && (
+          <line x1="27" y1="46" x2="24" y2="56" class="wx-rain-drop wx-rain-4" />
+        )}
+      </g>
+    </g>
+  )}
+
+  {conditionKey === 'storm' && (
+    <g>
+      <g class="wx-cloud-drift">
+        <path
+          d="M15 36H46C50.4 36 54 32.6 54 28.3C54 24.3 50.9 21 47 20.5C45.7 14.6 40.4 10.5 34 10.5C27.9 10.5 22.8 14.5 21.3 20.1C16.8 20.6 13.5 24.3 13.5 28.8C13.5 32.8 14 36 15 36Z"
+          fill="#64748B"
+          stroke="#334155"
+          stroke-width="1.7"
+          stroke-linejoin="round"
+        />
+      </g>
+      <polygon
+        points="33,35 25,48 32,48 29,59 41,44 34,44 37,35"
+        fill="#FACC15"
+        stroke="#CA8A04"
+        stroke-width="1"
+        stroke-linejoin="round"
+        class="wx-lightning-flash"
+      />
+      <g stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round">
+        <line x1="20" y1="41" x2="17" y2="51" class="wx-rain-drop wx-rain-1" />
+        <line x1="45" y1="41" x2="42" y2="51" class="wx-rain-drop wx-rain-3" />
+      </g>
+    </g>
+  )}
+
+  {conditionKey === 'snow' && (
+    <g>
+      <g class="wx-cloud-drift-slow">
+        <path
+          d="M16 36H45C49.5 36 53 32.6 53 28.3C53 24.3 49.9 21 46 20.5C44.7 14.6 39.4 10.5 33 10.5C26.9 10.5 21.8 14.5 20.3 20.1C15.8 20.6 12.5 24.3 12.5 28.8C12.5 32.8 14 36 16 36Z"
+          fill="#E2E8F0"
+          stroke="#64748B"
+          stroke-width="1.6"
+        />
+      </g>
+      <g fill="#E0F2FE" stroke="#7DD3FC" stroke-width="0.9">
+        <circle cx="22" cy="45" r="2.6" class="wx-snow-flake wx-snow-1" />
+        <circle cx="33" cy="48" r="2.9" class="wx-snow-flake wx-snow-2" />
+        <circle cx="43" cy="44" r="2.5" class="wx-snow-flake wx-snow-3" />
+      </g>
+    </g>
+  )}
+
+  {conditionKey === 'wind' && (
+    <g stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M10 24H39C43 24 46 21 46 17.5C46 14.2 43.3 12 40.2 12C37.5 12 35.4 13.8 35 16" class="wx-wind-flow" />
+      <path d="M8 34H47C51.2 34 54.5 37 54.5 40.8C54.5 44.3 51.6 47 48 47C44.9 47 42.5 44.9 42.1 42" class="wx-wind-flow-delay" />
+      <path d="M14 44H34" class="wx-wind-flow" opacity="0.85" />
+    </g>
+  )}
+</svg>

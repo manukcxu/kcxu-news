@@ -1,0 +1,68 @@
+{
+  "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways": {
+    "plain": {
+      "headline": "G20 declaration omits Ukraine war",
+      "summary": "NPR and PBS NewsHour report Trump said he was at the G20 to make peace. PBS NewsHour says the G20 ended in Florida and the declaration did not mention Russia's war. NPR says Putin appeared by video while Ukraine's leader Zelenskyy was not included."
+    },
+    "es": {
+      "headline": "La declaración del G20 omite la guerra en Ucrania",
+      "summary": "NPR y PBS NewsHour informan que Trump dijo que estaba allí para hacer la paz. PBS NewsHour dice que el G20 concluyó en Florida y que la declaración no mencionó la guerra de Rusia; NPR dice que Putin apareció por video mientras Zelenskyy no fue incluido."
+    },
+    "vi": {
+      "headline": "Tuyên bố G20 bỏ qua chiến tranh Ukraine",
+      "summary": "NPR và PBS NewsHour đưa tin Trump nói rằng ông đến đây để lập hòa bình. PBS NewsHour cho biết G20 kết thúc tại Florida và tuyên bố không đề cập đến chiến tranh của Nga; NPR cho biết Putin xuất hiện qua video trong khi Zelenskyy không được tham dự."
+    },
+    "zh": {
+      "headline": "G20宣言未提乌克兰战争",
+      "summary": "NPR和PBS新闻时刻报道特朗普表示他来此是为了实现和平。PBS新闻时刻称G20在佛罗里达州结束，宣言未提及俄罗斯的战争；NPR称普京通过视频出席，而泽连斯基未被纳入。"
+    },
+    "tl": {
+      "headline": "Deklarasyon ng G20 ay hindi binanggit ang digmaan sa Ukraine",
+      "summary": "Iniulat ng NPR at PBS NewsHour na sinabi ni Trump na narito siya para gumawa ng kapayapaan. Sinabi ng PBS NewsHour na natapos ang G20 sa Florida at hindi binanggit ng deklarasyon ang digmaan ng Russia; sinabi ng NPR na lumitaw si Putin sa pamamagitan ng video habang si Zelenskyy ay hindi kasama."
+    }
+  },
+  "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo": {
+    "plain": {
+      "headline": "Russia and Ukraine each swap 500 prisoners",
+      "summary": "BBC News and NPR report Russia and Ukraine each released 500 prisoners on Tuesday, as part of a larger swap that BBC News says is expected to include more than 3,000 people total, and NPR reports it should finish Wednesday."
+    },
+    "es": {
+      "headline": "Rusia y Ucrania realizan intercambio de prisioneros",
+      "summary": "BBC News y NPR informan que Rusia y Ucrania intercambiaron 500 prisioneros cada uno el martes en un canje que, según BBC News, se espera que supere los 3,000. NPR indica que se espera que el canje se complete el miércoles."
+    },
+    "vi": {
+      "headline": "Nga và Ukraine tiến hành đợt trao đổi tù nhân",
+      "summary": "BBC News và NPR đưa tin Nga và Ukraine mỗi bên trao đổi 500 tù nhân hôm thứ Ba trong một đợt hoán đổi mà BBC News cho biết dự kiến vượt 3.000 người. NPR cho biết đợt trao đổi dự kiến hoàn tất vào thứ Tư."
+    },
+    "zh": {
+      "headline": "俄乌进行战俘交换",
+      "summary": "据BBC新闻和NPR报道，俄罗斯与乌克兰周二各自交换500名战俘，据BBC新闻称，此次交换预计总人数将超过3,000人。NPR表示，交换预计将于周三完成。"
+    },
+    "tl": {
+      "headline": "Russia at Ukraine nagsimula ng palitan ng bilanggo",
+      "summary": "Ayon sa BBC News at NPR, bawat isa sa Russia at Ukraine ay nagpalitan ng 500 bilanggo noong Martes sa isang palitan na, ayon sa BBC News, inaasahang maaabot ang mahigit 3,000. Sinabi ng NPR na ang palitan ay inaasahang matatapos sa Miyerkules."
+    }
+  },
+  "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/": {
+    "plain": {
+      "headline": "Willow Glen wins state football title",
+      "summary": "NBC Bay Area and SI report Willow Glen beat Artesia in the Division 6-A final. SI reports the score was 55 to 36. NBC Bay Area says it is the first state football title for a San Jose high school."
+    },
+    "es": {
+      "headline": "Willow Glen gana el título estatal de fútbol americano",
+      "summary": "NBC Bay Area y SI informan que Willow Glen venció a Artesia en la final de División 6-A. SI informa que el marcador fue 55 a 36; NBC Bay Area dice que es el primer título estatal de fútbol americano para una escuela de San José."
+    },
+    "vi": {
+      "headline": "Willow Glen giành chức vô địch bóng đá tiểu bang",
+      "summary": "NBC Bay Area và SI đưa tin Willow Glen đánh bại Artesia trong trận chung kết Division 6-A. SI cho biết tỷ số là 55-36; NBC Bay Area cho biết đây là chức vô địch bóng đá tiểu bang đầu tiên cho một trường trung học ở San Jose."
+    },
+    "zh": {
+      "headline": "Willow Glen夺得州级橄榄球冠军",
+      "summary": "NBC Bay Area和SI报道，Willow Glen在Division 6-A决赛中击败Artesia。SI报道比分为55比36；NBC Bay Area称这是San Jose一所高中首次夺得州级橄榄球冠军。"
+    },
+    "tl": {
+      "headline": "Willow Glen nanalo ng state football title",
+      "summary": "Ayon sa NBC Bay Area at SI, tinalo ng Willow Glen ang Artesia sa Division 6-A final. Iniulat ng SI na ang iskor ay 55 laban sa 36; sinabi ng NBC Bay Area na ito ang unang state football title para sa isang high school sa San Jose."
+    }
+  }
+}

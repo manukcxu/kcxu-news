@@ -1,0 +1,133 @@
+---
+import '../styles/global.css';
+import {
+  storiesData,
+  stationData,
+  getLocalizedStory,
+  formatPacificDate,
+} from '../lib/news';
+import { LANG_META, UI_COPY, localizePath, type Lang } from '../lib/i18n';
+import { NETWORK_LABELS } from '../lib/network';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const langMeta = LANG_META[lang];
+const copy = UI_COPY[lang];
+const net = NETWORK_LABELS[lang];
+const siteOrigin = stationData.links.news.replace(/\/+$/, '');
+const newsHomeUrl = `${siteOrigin}${localizePath(lang, '/')}`;
+const standardsUrl = `${siteOrigin}${localizePath(lang, '/standards/')}`;
+const stories = storiesData.stories.slice(0, 8);
+---
+
+<!doctype html>
+<html lang={langMeta.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{net.embedHeading} · {stationData.stationName}</title>
+    <meta name="robots" content="noindex" />
+  </head>
+  <body class="bg-paper text-ink antialiased p-3 sm:p-4">
+    <section
+      aria-labelledby="embed-news-heading"
+      class="mx-auto max-w-2xl overflow-hidden rounded-sm border border-ink bg-card shadow-xs"
+    >
+      <!-- Cohesive KCXU 92.7 FM Header -->
+      <header class="flex flex-wrap items-center justify-between gap-2 bg-broadcast px-4 py-3 text-paper border-b-2 border-signal">
+        <div class="flex items-center gap-2.5">
+          <a
+            href={newsHomeUrl}
+            target="_top"
+            class="inline-flex items-center gap-2 rounded-sm font-mono text-[10px] font-semibold uppercase tracking-wider text-paper"
+          >
+            <img
+              src={stationData.logoIconPath}
+              alt={`${stationData.stationName} logo`}
+              width="28"
+              height="28"
+              class="h-7 w-7 rounded-sm border border-paper/20 object-cover bg-[#2b2b2b]"
+            />
+            <span class="inline-flex items-center gap-1.5 rounded-sm bg-signal px-2 py-0.5 text-paper">
+              <span class="h-1.5 w-1.5 rounded-full bg-paper" aria-hidden="true"></span>
+              <span>{stationData.stationName}</span>
+            </span>
+          </a>
+          <h1 id="embed-news-heading" class="font-serif text-base sm:text-lg font-semibold text-paper">
+            Kcxu<span class="text-signal-bright">.</span>news · {net.embedHeading}
+          </h1>
+        </div>
+        <a
+          href={standardsUrl}
+          target="_top"
+          class="font-mono text-[10px] uppercase tracking-wider text-paper/80 hover:text-paper underline"
+        >
+          {net.embedReadStandards}
+        </a>
+      </header>
+
+      {lang !== 'en' && (
+        <div class="border-b border-caution-border bg-caution-bg px-4 py-1.5 text-[11px] text-caution-ink">
+          {copy.machineTranslationNotice}
+        </div>
+      )}
+
+      {stories.length > 0 ? (
+        <ol class="divide-y divide-rule">
+          {stories.map((story) => {
+            const loc = getLocalizedStory(story, lang);
+            const storyUrl = `${siteOrigin}${localizePath(lang, `/story/${story.slug}/`)}`;
+            return (
+              <li class="px-4 py-3.5">
+                <!-- Category + Primary Sources FIRST -->
+                <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-[10px]">
+                  <span class="font-semibold uppercase tracking-wider text-signal">
+                    {copy.sections[story.section_slug].name}
+                  </span>
+                  <span class="text-rule" aria-hidden="true">·</span>
+                  {story.sources.map((src) => (
+                    <a
+                      href={src.url}
+                      target="_top"
+                      rel="noopener noreferrer"
+                      class="font-semibold text-ink underline decoration-signal/60 hover:text-signal"
+                    >
+                      {src.outlet} ({formatPacificDate(src.published, lang)}) ↗
+                    </a>
+                  ))}
+                </div>
+
+                <!-- Headline linking to Kcxu.news in top window -->
+                <h2 class="mt-1.5 font-serif text-base sm:text-lg font-semibold leading-snug text-ink">
+                  <a href={storyUrl} target="_top" class="hover:text-signal hover:underline">
+                    {loc.headline}
+                  </a>
+                </h2>
+              </li>
+            );
+          })}
+        </ol>
+      ) : (
+        <div class="px-4 py-6 text-sm text-muted">
+          <p>{net.embedEmpty}</p>
+        </div>
+      )}
+
+      <footer class="flex flex-wrap items-center justify-between gap-2 border-t border-rule bg-subtle/75 px-4 py-2.5 font-mono text-[11px]">
+        <a href={newsHomeUrl} target="_top" class="font-semibold text-signal hover:underline">
+          {net.embedMoreLink}
+        </a>
+        <a
+          href={stationData.links.listen}
+          target="_top"
+          class="text-muted hover:text-ink underline"
+        >
+          {net.listenLive} ({stationData.frequency})
+        </a>
+      </footer>
+    </section>
+  </body>
+</html>

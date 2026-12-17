@@ -1,0 +1,619 @@
+{
+  "generated_at": "2026-12-17T02:51:19.443Z",
+  "date": "2026-12-16",
+  "engine": "podcastfy (EdgeTTS free two-host neural voices across EN/ES/VI/ZH/TL)",
+  "radioCoLatestUrl": "https://kcxu.news/podcast/latest.mp3",
+  "radioCoLanguageUrls": {
+    "en": "https://kcxu.news/podcast/latest.mp3",
+    "es": "https://kcxu.news/podcast/latest-es.mp3",
+    "vi": "https://kcxu.news/podcast/latest-vi.mp3",
+    "zh": "https://kcxu.news/podcast/latest-zh.mp3",
+    "tl": "https://kcxu.news/podcast/latest-tl.mp3"
+  },
+  "fullEpisode": {
+    "guid": "kcxu-podcastfy-2026-12-16-en",
+    "lang": "en",
+    "nativeName": "English",
+    "date": "2026-12-16",
+    "engine": "podcastfy-edge",
+    "title": "KCXU 92.7 FM News — December 16, 2026",
+    "pubDateIso": "2026-12-17T02:51:19.443Z",
+    "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+    "filename": "kcxu-news-2026-12-16-podcast.mp3",
+    "audioPath": "/podcast/kcxu-news-2026-12-16-podcast.mp3",
+    "latestAudioPath": "/podcast/latest.mp3",
+    "rssPath": "/podcast.xml",
+    "fileSizeBytes": 2085242,
+    "durationSeconds": 130,
+    "durationLabel": "2:10",
+    "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (Local: Willow Glen wins state football title; National: G20 declaration omits Ukraine war; Global: Russia, Ukraine begin mass prisoner exchange). Source links come first at kcxu.news.",
+    "cuesCount": 8,
+    "transcript": [
+      {
+        "index": 1,
+        "speaker": "Host 1",
+        "startSec": 0,
+        "endSec": 17.88,
+        "timestamp": "0:00",
+        "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 16, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+      },
+      {
+        "index": 2,
+        "speaker": "Host 2",
+        "startSec": 18.23,
+        "endSec": 30.47,
+        "timestamp": "0:18",
+        "text": "Host 2: Local news: Willow Glen wins state football title. According to NBC Bay Area & SI, Willow Glen High School won a state football championship, beating Artesia."
+      },
+      {
+        "index": 3,
+        "speaker": "Host 1",
+        "startSec": 30.82,
+        "endSec": 44.88,
+        "timestamp": "0:30",
+        "text": "Host 1: NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship. SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36."
+      },
+      {
+        "index": 4,
+        "speaker": "Host 1",
+        "startSec": 45.23,
+        "endSec": 61.48,
+        "timestamp": "0:45",
+        "text": "Host 1: National news: G20 declaration omits Ukraine war. According to PBS NewsHour & NPR, World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour."
+      },
+      {
+        "index": 5,
+        "speaker": "Host 2",
+        "startSec": 61.83,
+        "endSec": 82.57,
+        "timestamp": "1:01",
+        "text": "Host 2: PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine. NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included. Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry."
+      },
+      {
+        "index": 6,
+        "speaker": "Host 2",
+        "startSec": 82.92,
+        "endSec": 100.03,
+        "timestamp": "1:22",
+        "text": "Host 2: Global news: Russia, Ukraine begin mass prisoner exchange. According to NPR & BBC News, Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News."
+      },
+      {
+        "index": 7,
+        "speaker": "Host 1",
+        "startSec": 100.38,
+        "endSec": 112.84,
+        "timestamp": "1:40",
+        "text": "Host 1: An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News. NPR reports the swap is expected to be completed Wednesday."
+      },
+      {
+        "index": 8,
+        "speaker": "Host 2",
+        "startSec": 113.19,
+        "endSec": 130.25,
+        "timestamp": "1:53",
+        "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+      }
+    ],
+    "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 16, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Local news: Willow Glen wins state football title. According to NBC Bay Area & SI, Willow Glen High School won a state football championship, beating Artesia.\nHost 1: NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship. SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36.\nHost 1: National news: G20 declaration omits Ukraine war. According to PBS NewsHour & NPR, World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour.\nHost 2: PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine. NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included. Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry.\nHost 2: Global news: Russia, Ukraine begin mass prisoner exchange. According to NPR & BBC News, Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News.\nHost 1: An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News. NPR reports the swap is expected to be completed Wednesday.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+    "transcriptPath": "/podcast/kcxu-news-2026-12-16-podcast-transcript.txt"
+  },
+  "languageEpisodes": {
+    "en": {
+      "guid": "kcxu-podcastfy-2026-12-16-en",
+      "lang": "en",
+      "nativeName": "English",
+      "date": "2026-12-16",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM News — December 16, 2026",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-podcast.mp3",
+      "latestAudioPath": "/podcast/latest.mp3",
+      "rssPath": "/podcast.xml",
+      "fileSizeBytes": 2085242,
+      "durationSeconds": 130,
+      "durationLabel": "2:10",
+      "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (Local: Willow Glen wins state football title; National: G20 declaration omits Ukraine war; Global: Russia, Ukraine begin mass prisoner exchange). Source links come first at kcxu.news.",
+      "cuesCount": 8,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 17.88,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 16, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.23,
+          "endSec": 30.47,
+          "timestamp": "0:18",
+          "text": "Host 2: Local news: Willow Glen wins state football title. According to NBC Bay Area & SI, Willow Glen High School won a state football championship, beating Artesia."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 30.82,
+          "endSec": 44.88,
+          "timestamp": "0:30",
+          "text": "Host 1: NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship. SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 1",
+          "startSec": 45.23,
+          "endSec": 61.48,
+          "timestamp": "0:45",
+          "text": "Host 1: National news: G20 declaration omits Ukraine war. According to PBS NewsHour & NPR, World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour."
+        },
+        {
+          "index": 5,
+          "speaker": "Host 2",
+          "startSec": 61.83,
+          "endSec": 82.57,
+          "timestamp": "1:01",
+          "text": "Host 2: PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine. NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included. Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry."
+        },
+        {
+          "index": 6,
+          "speaker": "Host 2",
+          "startSec": 82.92,
+          "endSec": 100.03,
+          "timestamp": "1:22",
+          "text": "Host 2: Global news: Russia, Ukraine begin mass prisoner exchange. According to NPR & BBC News, Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News."
+        },
+        {
+          "index": 7,
+          "speaker": "Host 1",
+          "startSec": 100.38,
+          "endSec": 112.84,
+          "timestamp": "1:40",
+          "text": "Host 1: An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News. NPR reports the swap is expected to be completed Wednesday."
+        },
+        {
+          "index": 8,
+          "speaker": "Host 2",
+          "startSec": 113.19,
+          "endSec": 130.25,
+          "timestamp": "1:53",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 16, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Local news: Willow Glen wins state football title. According to NBC Bay Area & SI, Willow Glen High School won a state football championship, beating Artesia.\nHost 1: NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship. SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36.\nHost 1: National news: G20 declaration omits Ukraine war. According to PBS NewsHour & NPR, World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour.\nHost 2: PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine. NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included. Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry.\nHost 2: Global news: Russia, Ukraine begin mass prisoner exchange. According to NPR & BBC News, Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News.\nHost 1: An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News. NPR reports the swap is expected to be completed Wednesday.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-podcast-transcript.txt"
+    },
+    "es": {
+      "guid": "kcxu-podcastfy-2026-12-16-es",
+      "lang": "es",
+      "nativeName": "Español",
+      "date": "2026-12-16",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Noticias (Español) — 16 de diciembre de 2026",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-es-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-es-podcast.mp3",
+      "latestAudioPath": "/podcast/latest-es.mp3",
+      "rssPath": "/es/podcast.xml",
+      "fileSizeBytes": 1869993,
+      "durationSeconds": 117,
+      "durationLabel": "1:57",
+      "summary": "Español AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 5,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Presentadora 1",
+          "startSec": 0,
+          "endSec": 18.48,
+          "timestamp": "0:00",
+          "text": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 16 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Presentador 2",
+          "startSec": 18.83,
+          "endSec": 45.54,
+          "timestamp": "0:18",
+          "text": "Presentador 2: Noticias de categoría Local: Willow Glen gana el título estatal de fútbol americano. Fuentes originales: NBC Bay Area & SI. NBC Bay Area y SI informan que Willow Glen venció a Artesia en la final de División 6-A. SI informa que el marcador fue 55 a 36; NBC Bay Area dice que es el primer título estatal de fútbol americano para una escuela de San José."
+        },
+        {
+          "index": 3,
+          "speaker": "Presentadora 1",
+          "startSec": 45.89,
+          "endSec": 71.79,
+          "timestamp": "0:45",
+          "text": "Presentadora 1: Noticias de categoría Nacional: La declaración del G20 omite la guerra en Ucrania. Fuentes originales: PBS NewsHour & NPR. NPR y PBS NewsHour informan que Trump dijo que estaba allí para hacer la paz. PBS NewsHour dice que el G20 concluyó en Florida y que la declaración no mencionó la guerra de Rusia; NPR dice que Putin apareció por video mientras Zelenskyy no fue incluido."
+        },
+        {
+          "index": 4,
+          "speaker": "Presentador 2",
+          "startSec": 72.14,
+          "endSec": 99.04,
+          "timestamp": "1:12",
+          "text": "Presentador 2: Noticias de categoría Global: Rusia y Ucrania realizan intercambio de prisioneros. Fuentes originales: NPR & BBC News. BBC News y NPR informan que Rusia y Ucrania intercambiaron 500 prisioneros cada uno el martes en un canje que, según BBC News, se espera que supere los 3,000. NPR indica que se espera que el canje se complete el miércoles."
+        },
+        {
+          "index": 5,
+          "speaker": "Presentador 2",
+          "startSec": 99.39,
+          "endSec": 116.82,
+          "timestamp": "1:39",
+          "text": "Presentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live."
+        }
+      ],
+      "transcriptText": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 16 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news.\nPresentador 2: Noticias de categoría Local: Willow Glen gana el título estatal de fútbol americano. Fuentes originales: NBC Bay Area & SI. NBC Bay Area y SI informan que Willow Glen venció a Artesia en la final de División 6-A. SI informa que el marcador fue 55 a 36; NBC Bay Area dice que es el primer título estatal de fútbol americano para una escuela de San José.\nPresentadora 1: Noticias de categoría Nacional: La declaración del G20 omite la guerra en Ucrania. Fuentes originales: PBS NewsHour & NPR. NPR y PBS NewsHour informan que Trump dijo que estaba allí para hacer la paz. PBS NewsHour dice que el G20 concluyó en Florida y que la declaración no mencionó la guerra de Rusia; NPR dice que Putin apareció por video mientras Zelenskyy no fue incluido.\nPresentador 2: Noticias de categoría Global: Rusia y Ucrania realizan intercambio de prisioneros. Fuentes originales: NPR & BBC News. BBC News y NPR informan que Rusia y Ucrania intercambiaron 500 prisioneros cada uno el martes en un canje que, según BBC News, se espera que supere los 3,000. NPR indica que se espera que el canje se complete el miércoles.\nPresentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-es-podcast-transcript.txt"
+    },
+    "vi": {
+      "guid": "kcxu-podcastfy-2026-12-16-vi",
+      "lang": "vi",
+      "nativeName": "Tiếng Việt",
+      "date": "2026-12-16",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Tin Tức (Tiếng Việt) — 16 tháng 12, 2026",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-vi-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-vi-podcast.mp3",
+      "latestAudioPath": "/podcast/latest-vi.mp3",
+      "rssPath": "/vi/podcast.xml",
+      "fileSizeBytes": 1686927,
+      "durationSeconds": 105,
+      "durationLabel": "1:45",
+      "summary": "Tiếng Việt AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 5,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Biên tập viên 1",
+          "startSec": 0,
+          "endSec": 16.85,
+          "timestamp": "0:00",
+          "text": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 16 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Biên tập viên 2",
+          "startSec": 17.2,
+          "endSec": 39.59,
+          "timestamp": "0:17",
+          "text": "Biên tập viên 2: Tin Địa phương: Willow Glen giành chức vô địch bóng đá tiểu bang. Nguồn tin gốc: NBC Bay Area & SI. NBC Bay Area và SI đưa tin Willow Glen đánh bại Artesia trong trận chung kết Division 6-A. SI cho biết tỷ số là 55-36; NBC Bay Area cho biết đây là chức vô địch bóng đá tiểu bang đầu tiên cho một trường trung học ở San Jose."
+        },
+        {
+          "index": 3,
+          "speaker": "Biên tập viên 1",
+          "startSec": 39.94,
+          "endSec": 65.79,
+          "timestamp": "0:39",
+          "text": "Biên tập viên 1: Tin Quốc gia: Tuyên bố G20 bỏ qua chiến tranh Ukraine. Nguồn tin gốc: PBS NewsHour & NPR. NPR và PBS NewsHour đưa tin Trump nói rằng ông đến đây để lập hòa bình. PBS NewsHour cho biết G20 kết thúc tại Florida và tuyên bố không đề cập đến chiến tranh của Nga; NPR cho biết Putin xuất hiện qua video trong khi Zelenskyy không được tham dự."
+        },
+        {
+          "index": 4,
+          "speaker": "Biên tập viên 2",
+          "startSec": 66.14,
+          "endSec": 88.48,
+          "timestamp": "1:06",
+          "text": "Biên tập viên 2: Tin Thế giới: Nga và Ukraine tiến hành đợt trao đổi tù nhân. Nguồn tin gốc: NPR & BBC News. BBC News và NPR đưa tin Nga và Ukraine mỗi bên trao đổi 500 tù nhân hôm thứ Ba trong một đợt hoán đổi mà BBC News cho biết dự kiến vượt 3.000 người. NPR cho biết đợt trao đổi dự kiến hoàn tất vào thứ Tư."
+        },
+        {
+          "index": 5,
+          "speaker": "Biên tập viên 2",
+          "startSec": 88.83,
+          "endSec": 105.37,
+          "timestamp": "1:28",
+          "text": "Biên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live."
+        }
+      ],
+      "transcriptText": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 16 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news.\nBiên tập viên 2: Tin Địa phương: Willow Glen giành chức vô địch bóng đá tiểu bang. Nguồn tin gốc: NBC Bay Area & SI. NBC Bay Area và SI đưa tin Willow Glen đánh bại Artesia trong trận chung kết Division 6-A. SI cho biết tỷ số là 55-36; NBC Bay Area cho biết đây là chức vô địch bóng đá tiểu bang đầu tiên cho một trường trung học ở San Jose.\nBiên tập viên 1: Tin Quốc gia: Tuyên bố G20 bỏ qua chiến tranh Ukraine. Nguồn tin gốc: PBS NewsHour & NPR. NPR và PBS NewsHour đưa tin Trump nói rằng ông đến đây để lập hòa bình. PBS NewsHour cho biết G20 kết thúc tại Florida và tuyên bố không đề cập đến chiến tranh của Nga; NPR cho biết Putin xuất hiện qua video trong khi Zelenskyy không được tham dự.\nBiên tập viên 2: Tin Thế giới: Nga và Ukraine tiến hành đợt trao đổi tù nhân. Nguồn tin gốc: NPR & BBC News. BBC News và NPR đưa tin Nga và Ukraine mỗi bên trao đổi 500 tù nhân hôm thứ Ba trong một đợt hoán đổi mà BBC News cho biết dự kiến vượt 3.000 người. NPR cho biết đợt trao đổi dự kiến hoàn tất vào thứ Tư.\nBiên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-vi-podcast-transcript.txt"
+    },
+    "zh": {
+      "guid": "kcxu-podcastfy-2026-12-16-zh",
+      "lang": "zh",
+      "nativeName": "中文",
+      "date": "2026-12-16",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM 新闻播客（中文）— 2026年12月16日",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-zh-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-zh-podcast.mp3",
+      "latestAudioPath": "/podcast/latest-zh.mp3",
+      "rssPath": "/zh/podcast.xml",
+      "fileSizeBytes": 1756726,
+      "durationSeconds": 110,
+      "durationLabel": "1:50",
+      "summary": "中文 AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 5,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "主播 1",
+          "startSec": 0,
+          "endSec": 20.06,
+          "timestamp": "0:00",
+          "text": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月16日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。"
+        },
+        {
+          "index": 2,
+          "speaker": "主播 2",
+          "startSec": 20.41,
+          "endSec": 44.34,
+          "timestamp": "0:20",
+          "text": "主播 2: 本地新闻：Willow Glen夺得州级橄榄球冠军。消息来源：NBC Bay Area & SI。NBC Bay Area和SI报道，Willow Glen在Division 6-A决赛中击败Artesia。SI报道比分为55比36；NBC Bay Area称这是San Jose一所高中首次夺得州级橄榄球冠军。"
+        },
+        {
+          "index": 3,
+          "speaker": "主播 1",
+          "startSec": 44.69,
+          "endSec": 71.67,
+          "timestamp": "0:44",
+          "text": "主播 1: 全美新闻：G20宣言未提乌克兰战争。消息来源：PBS NewsHour & NPR。NPR和PBS新闻时刻报道特朗普表示他来此是为了实现和平。PBS新闻时刻称G20在佛罗里达州结束，宣言未提及俄罗斯的战争；NPR称普京通过视频出席，而泽连斯基未被纳入。"
+        },
+        {
+          "index": 4,
+          "speaker": "主播 2",
+          "startSec": 72.02,
+          "endSec": 94.77,
+          "timestamp": "1:12",
+          "text": "主播 2: 国际新闻：俄乌进行战俘交换。消息来源：NPR & BBC News。据BBC新闻和NPR报道，俄罗斯与乌克兰周二各自交换500名战俘，据BBC新闻称，此次交换预计总人数将超过3,000人。NPR表示，交换预计将于周三完成。"
+        },
+        {
+          "index": 5,
+          "speaker": "主播 2",
+          "startSec": 95.12,
+          "endSec": 109.74,
+          "timestamp": "1:35",
+          "text": "主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。"
+        }
+      ],
+      "transcriptText": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月16日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。\n主播 2: 本地新闻：Willow Glen夺得州级橄榄球冠军。消息来源：NBC Bay Area & SI。NBC Bay Area和SI报道，Willow Glen在Division 6-A决赛中击败Artesia。SI报道比分为55比36；NBC Bay Area称这是San Jose一所高中首次夺得州级橄榄球冠军。\n主播 1: 全美新闻：G20宣言未提乌克兰战争。消息来源：PBS NewsHour & NPR。NPR和PBS新闻时刻报道特朗普表示他来此是为了实现和平。PBS新闻时刻称G20在佛罗里达州结束，宣言未提及俄罗斯的战争；NPR称普京通过视频出席，而泽连斯基未被纳入。\n主播 2: 国际新闻：俄乌进行战俘交换。消息来源：NPR & BBC News。据BBC新闻和NPR报道，俄罗斯与乌克兰周二各自交换500名战俘，据BBC新闻称，此次交换预计总人数将超过3,000人。NPR表示，交换预计将于周三完成。\n主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-zh-podcast-transcript.txt"
+    },
+    "tl": {
+      "guid": "kcxu-podcastfy-2026-12-16-tl",
+      "lang": "tl",
+      "nativeName": "Tagalog",
+      "date": "2026-12-16",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Balita (Tagalog) — Disyembre 16, 2026",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-tl-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-tl-podcast.mp3",
+      "latestAudioPath": "/podcast/latest-tl.mp3",
+      "rssPath": "/tl/podcast.xml",
+      "fileSizeBytes": 1914297,
+      "durationSeconds": 120,
+      "durationLabel": "2:00",
+      "summary": "Tagalog AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 5,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Tagapagbalita 1",
+          "startSec": 0,
+          "endSec": 20.09,
+          "timestamp": "0:00",
+          "text": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 16, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Tagapagbalita 2",
+          "startSec": 20.44,
+          "endSec": 45.57,
+          "timestamp": "0:20",
+          "text": "Tagapagbalita 2: Balitang Lokal: Willow Glen nanalo ng state football title. Mga sanggunian: NBC Bay Area & SI. Ayon sa NBC Bay Area at SI, tinalo ng Willow Glen ang Artesia sa Division 6-A final. Iniulat ng SI na ang iskor ay 55 laban sa 36; sinabi ng NBC Bay Area na ito ang unang state football title para sa isang high school sa San Jose."
+        },
+        {
+          "index": 3,
+          "speaker": "Tagapagbalita 1",
+          "startSec": 45.92,
+          "endSec": 77.33,
+          "timestamp": "0:45",
+          "text": "Tagapagbalita 1: Balitang Pambansa: Deklarasyon ng G20 ay hindi binanggit ang digmaan sa Ukraine. Mga sanggunian: PBS NewsHour & NPR. Iniulat ng NPR at PBS NewsHour na sinabi ni Trump na narito siya para gumawa ng kapayapaan. Sinabi ng PBS NewsHour na natapos ang G20 sa Florida at hindi binanggit ng deklarasyon ang digmaan ng Russia; sinabi ng NPR na lumitaw si Putin sa pamamagitan ng video habang si Zelenskyy ay hindi kasama."
+        },
+        {
+          "index": 4,
+          "speaker": "Tagapagbalita 2",
+          "startSec": 77.68,
+          "endSec": 103.31,
+          "timestamp": "1:17",
+          "text": "Tagapagbalita 2: Balitang Pandaigdig: Russia at Ukraine nagsimula ng palitan ng bilanggo. Mga sanggunian: NPR & BBC News. Ayon sa BBC News at NPR, bawat isa sa Russia at Ukraine ay nagpalitan ng 500 bilanggo noong Martes sa isang palitan na, ayon sa BBC News, inaasahang maaabot ang mahigit 3,000. Sinabi ng NPR na ang palitan ay inaasahang matatapos sa Miyerkules."
+        },
+        {
+          "index": 5,
+          "speaker": "Tagapagbalita 2",
+          "startSec": 103.66,
+          "endSec": 119.58,
+          "timestamp": "1:43",
+          "text": "Tagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live."
+        }
+      ],
+      "transcriptText": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 16, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news.\nTagapagbalita 2: Balitang Lokal: Willow Glen nanalo ng state football title. Mga sanggunian: NBC Bay Area & SI. Ayon sa NBC Bay Area at SI, tinalo ng Willow Glen ang Artesia sa Division 6-A final. Iniulat ng SI na ang iskor ay 55 laban sa 36; sinabi ng NBC Bay Area na ito ang unang state football title para sa isang high school sa San Jose.\nTagapagbalita 1: Balitang Pambansa: Deklarasyon ng G20 ay hindi binanggit ang digmaan sa Ukraine. Mga sanggunian: PBS NewsHour & NPR. Iniulat ng NPR at PBS NewsHour na sinabi ni Trump na narito siya para gumawa ng kapayapaan. Sinabi ng PBS NewsHour na natapos ang G20 sa Florida at hindi binanggit ng deklarasyon ang digmaan ng Russia; sinabi ng NPR na lumitaw si Putin sa pamamagitan ng video habang si Zelenskyy ay hindi kasama.\nTagapagbalita 2: Balitang Pandaigdig: Russia at Ukraine nagsimula ng palitan ng bilanggo. Mga sanggunian: NPR & BBC News. Ayon sa BBC News at NPR, bawat isa sa Russia at Ukraine ay nagpalitan ng 500 bilanggo noong Martes sa isang palitan na, ayon sa BBC News, inaasahang maaabot ang mahigit 3,000. Sinabi ng NPR na ang palitan ay inaasahang matatapos sa Miyerkules.\nTagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-tl-podcast-transcript.txt"
+    }
+  },
+  "categoryEpisodes": {
+    "local": {
+      "guid": "kcxu-podcastfy-2026-12-16-local",
+      "date": "2026-12-16",
+      "tier": "Local",
+      "sectionSlug": "local",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Local News — December 16, 2026",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-local-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-local-podcast.mp3",
+      "latestAudioPath": "/podcast/local-latest.mp3",
+      "rssPath": "/podcast/local.xml",
+      "fileSizeBytes": 1001892,
+      "durationSeconds": 63,
+      "durationLabel": "1:03",
+      "summary": "KCXU 92.7 FM Local Podcastfy briefing: Willow Glen wins state football title. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.14,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, Local news briefing for December 16, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.49,
+          "endSec": 30.73,
+          "timestamp": "0:18",
+          "text": "Host 2: Local news: Willow Glen wins state football title. According to NBC Bay Area & SI, Willow Glen High School won a state football championship, beating Artesia."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 31.08,
+          "endSec": 45.15,
+          "timestamp": "0:31",
+          "text": "Host 1: NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship. SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 2",
+          "startSec": 45.5,
+          "endSec": 62.56,
+          "timestamp": "0:45",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Local news briefing for December 16, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Local news: Willow Glen wins state football title. According to NBC Bay Area & SI, Willow Glen High School won a state football championship, beating Artesia.\nHost 1: NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship. SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-local-transcript.txt",
+      "storySlugs": [
+        "local-willow-glen-wins-state-football-title-4a987a"
+      ]
+    },
+    "regional": null,
+    "state": null,
+    "national": {
+      "guid": "kcxu-podcastfy-2026-12-16-national",
+      "date": "2026-12-16",
+      "tier": "National",
+      "sectionSlug": "national",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM National News — December 16, 2026",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-national-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-national-podcast.mp3",
+      "latestAudioPath": "/podcast/national-latest.mp3",
+      "rssPath": "/podcast/national.xml",
+      "fileSizeBytes": 1173255,
+      "durationSeconds": 73,
+      "durationLabel": "1:13",
+      "summary": "KCXU 92.7 FM National Podcastfy briefing: G20 declaration omits Ukraine war. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.38,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 16, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.73,
+          "endSec": 36.01,
+          "timestamp": "0:18",
+          "text": "Host 2: National news: G20 declaration omits Ukraine war. According to PBS NewsHour & NPR, World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 36.36,
+          "endSec": 55.85,
+          "timestamp": "0:36",
+          "text": "Host 1: PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine. NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included. Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 2",
+          "startSec": 56.2,
+          "endSec": 73.27,
+          "timestamp": "0:56",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 16, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: National news: G20 declaration omits Ukraine war. According to PBS NewsHour & NPR, World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour.\nHost 1: PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine. NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included. Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-national-transcript.txt",
+      "storySlugs": [
+        "national-g20-declaration-omits-ukraine-war-9d583a"
+      ]
+    },
+    "global": {
+      "guid": "kcxu-podcastfy-2026-12-16-global",
+      "date": "2026-12-16",
+      "tier": "Global",
+      "sectionSlug": "global",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Global News — December 16, 2026",
+      "pubDateIso": "2026-12-17T02:51:19.443Z",
+      "pubDateRfc2822": "Thu, 17 Dec 2026 02:51:19 GMT",
+      "filename": "kcxu-news-2026-12-16-global-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-16-global-podcast.mp3",
+      "latestAudioPath": "/podcast/global-latest.mp3",
+      "rssPath": "/podcast/global.xml",
+      "fileSizeBytes": 1056644,
+      "durationSeconds": 66,
+      "durationLabel": "1:06",
+      "summary": "KCXU 92.7 FM Global Podcastfy briefing: Russia, Ukraine begin mass prisoner exchange. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.29,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 16, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.64,
+          "endSec": 35.75,
+          "timestamp": "0:18",
+          "text": "Host 2: Global news: Russia, Ukraine begin mass prisoner exchange. According to NPR & BBC News, Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 36.1,
+          "endSec": 48.56,
+          "timestamp": "0:36",
+          "text": "Host 1: An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News. NPR reports the swap is expected to be completed Wednesday."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 2",
+          "startSec": 48.91,
+          "endSec": 65.97,
+          "timestamp": "0:48",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 16, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Global news: Russia, Ukraine begin mass prisoner exchange. According to NPR & BBC News, Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News.\nHost 1: An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News. NPR reports the swap is expected to be completed Wednesday.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-16-global-transcript.txt",
+      "storySlugs": [
+        "global-russia-ukraine-begin-mass-prisoner-exchange-106d6f"
+      ]
+    }
+  }
+}

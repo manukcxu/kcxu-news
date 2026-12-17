@@ -1,0 +1,7 @@
+{
+  "desk": "fairness",
+  "verdict": "pass",
+  "notes": "Fairness review round 6, 16 Dec 2026. verify.mjs: Proven, all 3 stories, exit 0. Re-read every headline, bullet, narration line, all plain/es/vi/zh/tl translations and latest.json facts. Slide 1 (G20): unchanged. Trump's response sits alongside the Putin/Zelenskyy fact, and the declaration is described as covering areas of agreement. Attributed and neutral. Slide 2 (prisoner swap): unchanged. Both governments are treated alike, and the forecasts are attributed to BBC News and NPR. Slide 3 (Willow Glen): the round-5 problem is fixed. 'State' is back in the narration and all five translations (plain 'first state football title'; es 'primer título estatal'; vi 'chức vô địch bóng đá tiểu bang đầu tiên'; zh '首次夺得州级橄榄球冠军'; tl 'unang state football title'), matching NBC Bay Area's 'first San Jose high school to win a state football championship'. The score is credited to SI alone. Neutral verbs, both schools named the same way, and the headline says no more than the story. Dropping 'CIF' changes no meaning. translations.json has exactly 3 entries, one per slide, with no stale content. Day's mix: one balanced political story, one even-handed international story, one local sports story. No tilt. A supporter and a critic of the people in each story would call it fair.",
+  "sha256": "22981f89cc19152676e0f9f520757f5ced681e8e88e7ede6009a462f343ab232",
+  "at": "2026-12-16T15:32:49.433Z"
+}

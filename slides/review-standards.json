@@ -1,0 +1,7 @@
+{
+  "desk": "standards",
+  "verdict": "pass",
+  "notes": "Standards review 16 Dec 2026 15:40 UTC. verify.mjs exit 0 (Proven: all 3 stories). Slides 1 (G20) and 2 (swap), their feed stories and their plain/es/vi/zh/tl text are unchanged from my earlier pass. Earlier today I opened NPR, PBS NewsHour, BBC, NPR/AP, NBC Bay Area and SI; I re-checked every quote. Slide 3 (Local, Willow Glen) checks: 'state' is restored in the narration ('first state football title for a San Jose school') and in every summary (plain 'state', es 'título estatal de fútbol americano', vi 'tiểu bang', zh '州级', tl 'state football title'). All of these match NBC Bay Area: 'first San Jose high school to win a state football championship'. The score 55 to 36 is credited to SI alone everywhere, matching SI's 'Division 6-A: Willow Glen-San Jose 55, Artesia-Lakewood 36'. Both NBC and SI report the win over Artesia for the Division 6-A title. The feed headline 'Willow Glen wins state football title' matches the slide and carries no single-source claim. NBC Bay Area and SI are independent. No students are named. Headline 6 words; bullets 12 words or fewer; narration 38 words; 6, 55 and 36 are in the proof. translations.json has exactly the 3 current stories. Every claim is attributed, and no headline or translation says more than its story.",
+  "sha256": "22981f89cc19152676e0f9f520757f5ced681e8e88e7ede6009a462f343ab232",
+  "at": "2026-12-16T15:32:49.376Z"
+}

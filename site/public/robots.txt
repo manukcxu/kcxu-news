@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kcxu.news/sitemap.xml
+Sitemap: https://kcxu.news/news-sitemap.xml

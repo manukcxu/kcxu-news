@@ -1,0 +1,266 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { stationData } from '../lib/news';
+import { UI_COPY, localizePath, type Lang } from '../lib/i18n';
+import { NETWORK_LABELS } from '../lib/network';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const net = NETWORK_LABELS[lang];
+---
+
+<BaseLayout
+  title={copy.linksPage.title}
+  description={copy.linksPage.subtitle}
+  activeNav="links"
+  pathSuffix="/links/"
+  lang={lang}
+>
+  <article class="mx-auto max-w-3xl">
+    <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-muted">
+      <ol class="flex items-center gap-2" role="list">
+        <li>
+          <a href={localizePath(lang, '/')} class="hover:text-signal hover:underline">
+            {copy.nav.front}
+          </a>
+        </li>
+        <li aria-hidden="true">/</li>
+        <li class="font-semibold text-ink" aria-current="page">{copy.nav.links}</li>
+      </ol>
+    </nav>
+
+    <header class="double-rule-top pt-5 pb-6 border-b border-rule">
+      <span class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+        {copy.linksPage.kicker}
+      </span>
+      <h1 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-ink">
+        {copy.linksPage.title}
+      </h1>
+      <p class="mt-3 text-base leading-relaxed text-muted">
+        {copy.linksPage.subtitle}
+      </p>
+    </header>
+
+    <!-- Primary One-Tap Actions -->
+    <section aria-label="Primary actions" class="mt-8 grid gap-4 sm:grid-cols-2">
+      <a
+        href={stationData.links.listen}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="editorial-card rounded-sm border-t-[3px] border-t-signal p-5 flex flex-col justify-between"
+      >
+        <div>
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-signal">
+            {copy.linksPage.shortUrlLabel} /listen
+          </span>
+          <h2 class="mt-1.5 font-serif text-2xl font-semibold text-ink">
+            {copy.linksPage.listenTitle} ↗
+          </h2>
+          <p class="mt-1.5 text-sm text-muted">{copy.linksPage.listenDesc}</p>
+        </div>
+      </a>
+
+      <a
+        href={localizePath(lang, '/call/')}
+        class="editorial-card rounded-sm border-t-[3px] border-t-ink p-5 flex flex-col justify-between"
+      >
+        <div>
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-ink">
+            {copy.linksPage.shortUrlLabel} /call
+          </span>
+          <h2 class="mt-1.5 font-serif text-2xl font-semibold text-ink">
+            {copy.linksPage.callTitle} · {stationData.phoneDisplay}
+          </h2>
+          <p class="mt-1.5 text-sm text-muted">{copy.linksPage.callDesc}</p>
+        </div>
+      </a>
+
+      <a
+        href={localizePath(lang, '/podcast/')}
+        class="editorial-card rounded-sm p-5 flex flex-col justify-between"
+      >
+        <div>
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-muted">
+            /podcast · /podcast.xml
+          </span>
+          <h2 class="mt-1.5 font-serif text-xl font-semibold text-ink">
+            {copy.linksPage.podcastTitle} →
+          </h2>
+          <p class="mt-1.5 text-sm text-muted">{copy.linksPage.podcastDesc}</p>
+        </div>
+      </a>
+
+      <a
+        href={localizePath(lang, '/standards/')}
+        class="editorial-card rounded-sm p-5 flex flex-col justify-between"
+      >
+        <div>
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-verified-ink">
+            /standards
+          </span>
+          <h2 class="mt-1.5 font-serif text-xl font-semibold text-ink">
+            {copy.linksPage.standardsTitle} →
+          </h2>
+          <p class="mt-1.5 text-sm text-muted">{copy.linksPage.standardsDesc}</p>
+        </div>
+      </a>
+    </section>
+
+    <!-- Station & Community Hub (all built from src/data/station.json) -->
+    <section aria-labelledby="community-heading" class="mt-10">
+      <h2
+        id="community-heading"
+        class="font-mono text-xs font-semibold uppercase tracking-widest text-ink border-b border-ink pb-2"
+      >
+        {copy.linksPage.communityHeading}
+      </h2>
+      <ul class="mt-4 space-y-3" role="list">
+        {stationData.links.station && (
+          <li>
+            <a
+              href={stationData.links.station}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="editorial-card flex flex-wrap items-center justify-between gap-2 rounded-sm p-4"
+            >
+              <div>
+                <div class="font-serif text-lg font-semibold text-ink">
+                  {stationData.stationName} {net.station} (kcxu.fm)
+                </div>
+                <div class="text-xs text-muted">kcxu.fm</div>
+              </div>
+              <span class="font-mono text-xs font-semibold text-signal">kcxu.fm ↗</span>
+            </a>
+          </li>
+        )}
+        <li>
+          <a
+            href={stationData.links.issues}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="editorial-card flex flex-wrap items-center justify-between gap-2 rounded-sm p-4"
+          >
+            <div>
+              <div class="font-serif text-lg font-semibold text-ink">{copy.linksPage.issuesTitle}</div>
+              <div class="text-xs text-muted">{copy.linksPage.issuesDesc}</div>
+            </div>
+            <span class="font-mono text-xs font-semibold text-signal">/issues ↗</span>
+          </a>
+        </li>
+        <li>
+          <a
+            href={stationData.links.schedule}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="editorial-card flex flex-wrap items-center justify-between gap-2 rounded-sm p-4"
+          >
+            <div>
+              <div class="font-serif text-lg font-semibold text-ink">{copy.linksPage.scheduleTitle}</div>
+              <div class="text-xs text-muted">{copy.linksPage.scheduleDesc}</div>
+            </div>
+            <span class="font-mono text-xs font-semibold text-signal">/schedule ↗</span>
+          </a>
+        </li>
+        <li>
+          <a
+            href={stationData.links.events}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="editorial-card flex flex-wrap items-center justify-between gap-2 rounded-sm p-4"
+          >
+            <div>
+              <div class="font-serif text-lg font-semibold text-ink">{copy.linksPage.eventsTitle}</div>
+              <div class="text-xs text-muted">{copy.linksPage.eventsDesc}</div>
+            </div>
+            <span class="font-mono text-xs font-semibold text-signal">/events ↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Social Channels (YouTube stays hidden until stationData.links.youtube is set) -->
+    <section aria-labelledby="social-heading" class="mt-10">
+      <h2
+        id="social-heading"
+        class="font-mono text-xs font-semibold uppercase tracking-widest text-ink border-b border-ink pb-2"
+      >
+        {copy.linksPage.socialHeading}
+      </h2>
+      <div class="mt-4 flex flex-wrap gap-3">
+        {stationData.links.facebook && (
+          <a
+            href={stationData.links.facebook}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="editorial-card rounded-sm px-4 py-2.5 font-mono text-xs font-semibold text-ink hover:text-signal"
+          >
+            Facebook ↗
+          </a>
+        )}
+        {stationData.links.instagram && (
+          <a
+            href={stationData.links.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="editorial-card rounded-sm px-4 py-2.5 font-mono text-xs font-semibold text-ink hover:text-signal"
+          >
+            Instagram ↗
+          </a>
+        )}
+        {stationData.links.x && (
+          <a
+            href={stationData.links.x}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="editorial-card rounded-sm px-4 py-2.5 font-mono text-xs font-semibold text-ink hover:text-signal"
+          >
+            X ↗
+          </a>
+        )}
+        {stationData.links.youtube && (
+          <a
+            href={stationData.links.youtube}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="editorial-card rounded-sm px-4 py-2.5 font-mono text-xs font-semibold text-ink hover:text-signal"
+          >
+            YouTube ↗
+          </a>
+        )}
+      </div>
+    </section>
+
+    <!-- Show Times & Email -->
+    <section aria-labelledby="showtimes-heading" class="mt-10 rounded-sm border border-rule bg-subtle/75 p-6">
+      <div class="grid gap-6 sm:grid-cols-2">
+        <div>
+          <h2 id="showtimes-heading" class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+            {copy.linksPage.showTimesHeading}
+          </h2>
+          <p class="mt-2 font-serif text-lg font-medium text-ink">
+            {stationData.showTimes[lang]}
+          </p>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+            {copy.linksPage.emailLabel}
+          </h3>
+          <p class="mt-2 font-mono text-sm">
+            <a href={`mailto:${stationData.email}`} class="font-semibold text-ink underline hover:text-signal">
+              {stationData.email}
+            </a>
+          </p>
+          <p class="mt-1 font-mono text-sm">
+            <a href={stationData.phoneTel} class="font-semibold text-ink underline hover:text-signal">
+              {stationData.phoneDisplay}
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </article>
+</BaseLayout>

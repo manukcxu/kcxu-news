@@ -1,0 +1,171 @@
+---
+import WeatherIcon from './WeatherIcon.astro';
+import WeatherAtmosphere from './WeatherAtmosphere.astro';
+import {
+  weatherData,
+  getWeatherByTier,
+  getAlertsByTier,
+  WEATHER_COPY,
+  getConditionLabel,
+} from '../lib/weather';
+import { formatPacificDateTime, type SectionSlug } from '../lib/news';
+import { UI_COPY, localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  tier: SectionSlug;
+  lang?: Lang;
+}
+
+const { tier, lang = 'en' } = Astro.props;
+const wxCopy = WEATHER_COPY[lang];
+const uiCopy = UI_COPY[lang];
+const locations = getWeatherByTier(tier);
+const alerts = getAlertsByTier(tier);
+const leadLoc = locations[0];
+const tierName = uiCopy.sections[tier].name;
+const updatedStamp = formatPacificDateTime(weatherData.updated_at, lang);
+---
+
+{leadLoc && (
+  <section
+    aria-labelledby="section-weather-heading"
+    class:list={[
+      'wx-sky mt-6 rounded-sm border border-ink p-4 sm:p-5',
+      `wx-sky--${leadLoc.current.conditionKey}`,
+    ]}
+  >
+    <WeatherAtmosphere conditionKey={leadLoc.current.conditionKey} />
+
+    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-paper/15 pb-3">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="rounded-sm bg-signal px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-paper">
+          {wxCopy.tierWeatherLabel(tierName)}
+        </span>
+        <h2 id="section-weather-heading" class="font-serif text-lg font-semibold text-paper">
+          {uiCopy.sections[tier].subtitle}
+        </h2>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5 font-mono text-[11px]">
+        <div
+          role="group"
+          aria-label={wxCopy.unitToggleAria}
+          class="inline-flex overflow-hidden rounded-sm border border-paper/30 bg-broadcast/40"
+        >
+          <button
+            type="button"
+            data-temp-unit-btn="F"
+            aria-pressed="true"
+            class="wx-unit-btn px-2 py-0.5 text-paper/90 hover:bg-paper/15 transition-colors"
+          >
+            °F
+          </button>
+          <button
+            type="button"
+            data-temp-unit-btn="C"
+            aria-pressed="false"
+            class="wx-unit-btn border-l border-paper/30 px-2 py-0.5 text-paper/90 hover:bg-paper/15 transition-colors"
+          >
+            °C
+          </button>
+        </div>
+        <a
+          href={localizePath(lang, `/weather/#tier-${tier}`)}
+          class="font-semibold text-paper underline decoration-paper/60 underline-offset-2 hover:text-signal-bright"
+        >
+          {wxCopy.fullForecastLink} →
+        </a>
+      </div>
+    </div>
+
+    {alerts.length > 0 && (
+      <div class="mt-3 flex flex-wrap items-center gap-2 rounded-sm border border-amber-300/45 bg-amber-950/65 px-3 py-2 text-xs text-amber-100">
+        <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-amber-200">
+          {wxCopy.alertsHeading(alerts.length)}:
+        </span>
+        {alerts.map((alert) => (
+          <a
+            href={alert.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="rounded-sm border border-amber-300/40 bg-amber-900/50 px-2 py-0.5 font-mono text-[11px] text-amber-50 hover:bg-amber-800/70"
+          >
+            {alert.locationName}: {alert.event} ↗
+          </a>
+        ))}
+      </div>
+    )}
+
+    <div
+      class:list={[
+        'mt-3.5 grid gap-3',
+        locations.length <= 2
+          ? 'sm:grid-cols-2'
+          : locations.length === 3
+            ? 'sm:grid-cols-3'
+            : 'sm:grid-cols-2 lg:grid-cols-3',
+      ]}
+    >
+      {locations.map((loc) => {
+        const condText = getConditionLabel(loc.current.conditionKey, loc.current.condition, lang);
+        return (
+          <div class="rounded-sm border border-paper/20 bg-broadcast/45 px-3.5 py-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <a
+                  href={loc.source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-mono text-[10px] font-semibold uppercase tracking-wider text-sky-200 underline decoration-sky-200/50 hover:text-paper"
+                >
+                  {loc.source.shortName} ↗
+                </a>
+                <div class="mt-0.5 font-serif text-base font-semibold text-paper">{loc.name}</div>
+                <div class="font-mono text-[10px] text-paper/75">{loc.regionLabel}</div>
+              </div>
+              <WeatherIcon conditionKey={loc.current.conditionKey} size="md" />
+            </div>
+
+            <div class="mt-2 flex items-baseline justify-between gap-2">
+              <div class="font-mono text-2xl font-semibold text-paper">
+                <span class="wx-unit-f">{loc.current.tempF}°F</span>
+                <span class="wx-unit-c">{loc.current.tempC}°C</span>
+              </div>
+              <div class="font-mono text-[11px] text-paper/80">
+                <span class="wx-unit-f">
+                  {wxCopy.highShort} {loc.today.highF}° · {wxCopy.lowShort} {loc.today.lowF}°
+                </span>
+                <span class="wx-unit-c">
+                  {wxCopy.highShort} {loc.today.highC}° · {wxCopy.lowShort} {loc.today.lowC}°
+                </span>
+              </div>
+            </div>
+
+            <div class="mt-1 flex flex-wrap items-center justify-between gap-2 text-xs text-paper/90">
+              <span>{condText}</span>
+              <span class="font-mono text-[10px] text-paper/75">
+                {wxCopy.windLabel}:{' '}
+                <span class="wx-unit-f">{loc.current.windMph} mph {loc.current.windDir}</span>
+                <span class="wx-unit-c">{loc.current.windKph} km/h {loc.current.windDir}</span>
+                {loc.current.humidity !== null && ` · ${wxCopy.humidityLabel} ${loc.current.humidity}%`}
+              </span>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+
+    <div class="mt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-paper/75">
+      <time datetime={weatherData.updated_at}>
+        {wxCopy.updatedPrefix}: {updatedStamp}
+      </time>
+      <a
+        href={leadLoc.source.radarUrl || 'https://radar.weather.gov/'}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="underline hover:text-paper"
+      >
+        {wxCopy.radarLink} ↗
+      </a>
+    </div>
+  </section>
+)}

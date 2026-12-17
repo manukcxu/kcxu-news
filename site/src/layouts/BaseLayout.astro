@@ -1,0 +1,521 @@
+---
+import '../styles/global.css';
+import LiveRadioBar from '../components/LiveRadioBar.astro';
+import AccessibilityBar from '../components/AccessibilityBar.astro';
+import WeatherIcon from '../components/WeatherIcon.astro';
+import {
+  storiesData,
+  stationData,
+  formatPacificDateLong,
+  formatPacificDateTime,
+} from '../lib/news';
+import {
+  ALL_LANGS,
+  LANG_META,
+  UI_COPY,
+  localizePath,
+  type Lang,
+} from '../lib/i18n';
+import { A11Y_COPY } from '../lib/accessibility-i18n';
+import { getNetworkMenu } from '../lib/network';
+import {
+  weatherData,
+  getPrimaryLocalWeather,
+  WEATHER_COPY,
+  getConditionLabel,
+} from '../lib/weather';
+
+type ActiveNavKey =
+  'front' | 'local' | 'regional' | 'state' | 'national' | 'global' | 'weather' | 'standards' | 'podcast' | 'links' | 'call' | 'about' | 'corrections' | 'accessibility';
+
+interface Props {
+  title: string;
+  description?: string;
+  activeNav?: ActiveNavKey;
+  /** Canonical English path suffix such as "/", "/local/", "/standards/", "/story/slug/" */
+  pathSuffix?: string;
+  lang?: Lang;
+  noHreflang?: boolean;
+}
+
+const {
+  title,
+  description = 'Kcxu.news — Sources-first, 100% proven Local, Regional, State, National, and Global news briefings for KCXU 92.7 FM.',
+  activeNav = 'front',
+  pathSuffix = '/',
+  lang = 'en',
+  noHreflang = false,
+} = Astro.props;
+
+const langMeta = LANG_META[lang];
+const copy = UI_COPY[lang];
+const a11y = A11Y_COPY[lang];
+const wxCopy = WEATHER_COPY[lang];
+const localWeather = getPrimaryLocalWeather();
+const localWeatherCond = localWeather
+  ? getConditionLabel(localWeather.current.conditionKey, localWeather.current.condition, lang)
+  : '';
+const weatherAlertCount = (weatherData.alerts || []).length;
+const networkMenu = getNetworkMenu(lang, { absolute: false });
+
+const localizedCanonicalPath = localizePath(lang, pathSuffix);
+const siteOrigin = stationData.links.news.replace(/\/+$/, '');
+const fullTitle =
+  title === 'Kcxu.news'
+    ? `Kcxu.news — ${stationData.stationName}`
+    : `${title} · Kcxu.news`;
+const editionDate = formatPacificDateLong(storiesData.generated_at, lang);
+const updatedStamp = formatPacificDateTime(storiesData.generated_at, lang);
+
+const primaryNav = [
+  { id: 'front', label: copy.nav.front, href: localizePath(lang, '/') },
+  { id: 'local', label: copy.nav.local, href: localizePath(lang, '/local/') },
+  { id: 'regional', label: copy.nav.regional, href: localizePath(lang, '/regional/') },
+  { id: 'state', label: copy.nav.state, href: localizePath(lang, '/state/') },
+  { id: 'national', label: copy.nav.national, href: localizePath(lang, '/national/') },
+  { id: 'global', label: copy.nav.global, href: localizePath(lang, '/global/') },
+  { id: 'weather', label: wxCopy.navLabel, href: localizePath(lang, '/weather/') },
+] as const;
+
+const secondaryNav = [
+  { id: 'standards', label: copy.nav.standards, href: localizePath(lang, '/standards/') },
+  { id: 'podcast', label: copy.nav.podcast, href: localizePath(lang, '/podcast/') },
+  { id: 'links', label: copy.nav.links, href: localizePath(lang, '/links/') },
+  { id: 'about', label: copy.nav.about, href: localizePath(lang, '/about/') },
+  { id: 'corrections', label: copy.nav.corrections, href: localizePath(lang, '/corrections/') },
+] as const;
+
+const rssPath = localizePath(lang, '/feed.xml');
+---
+
+<!doctype html>
+<html lang={langMeta.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" sizes="64x64" href={stationData.logoIconPath} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/brand/kcxu-logo-180.png" />
+    <link rel="canonical" href={`${siteOrigin}${localizedCanonicalPath}`} />
+    {!noHreflang &&
+      ALL_LANGS.map((code) => (
+        <link
+          rel="alternate"
+          hreflang={LANG_META[code].hreflang}
+          href={`${siteOrigin}${localizePath(code, pathSuffix)}`}
+        />
+      ))}
+    {!noHreflang && (
+      <link
+        rel="alternate"
+        hreflang="x-default"
+        href={`${siteOrigin}${localizePath('en', pathSuffix)}`}
+      />
+    )}
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title={`Kcxu.news (${langMeta.nativeName}) RSS`}
+      href={rssPath}
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title={`${stationData.stationName} News Podcast`}
+      href="/podcast.xml"
+    />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={`Kcxu.news — ${stationData.stationName}`} />
+    <meta property="og:image" content={`${siteOrigin}${stationData.logoFullPath}`} />
+    <script is:inline>
+      (function () {
+        try {
+          var d = document.documentElement;
+          var sz = localStorage.getItem('kcxu-text-size');
+          if (sz === 'large' || sz === 'xlarge') d.dataset.textSize = sz;
+          var hc = localStorage.getItem('kcxu-contrast');
+          if (hc === 'high' || hc === 'normal') d.dataset.contrast = hc;
+          var rd = localStorage.getItem('kcxu-reading');
+          if (rd === 'plain') d.dataset.reading = 'plain';
+          var tu = localStorage.getItem('kcxu-temp-unit');
+          if (tu === 'C') d.dataset.tempUnit = 'C';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-paper text-ink antialiased selection:bg-signal/15 selection:text-ink">
+    <a href="#main-content" class="skip-link">{copy.skipToContent}</a>
+
+    <div class="signal-progress" aria-hidden="true">
+      <div class="signal-progress__bar"></div>
+    </div>
+
+    <header class="bg-paper">
+      <!-- Shared KCXU Network Bar (consistent across kcxu.news, kcxu.fm, kcxu.live) + Language Switcher -->
+      <div class="bg-broadcast text-paper border-b border-paper/15">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2 sm:px-6">
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+            <a
+              href={localizePath(lang, '/')}
+              class="inline-flex shrink-0 items-center gap-2 rounded-sm pr-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-paper hover:text-signal-bright transition-colors"
+            >
+              <img
+                src={stationData.logoIconPath}
+                alt={`${stationData.stationName} logo`}
+                width="24"
+                height="24"
+                class="h-6 w-6 rounded-sm border border-paper/20 object-cover bg-[#2b2b2b]"
+              />
+              <span class="inline-flex items-center gap-1.5 rounded-sm bg-signal px-2 py-0.5 text-paper">
+                <span class="h-1.5 w-1.5 rounded-full bg-paper" aria-hidden="true"></span>
+                <span>{stationData.stationName}</span>
+              </span>
+            </a>
+
+            <nav aria-label="KCXU network channels" class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px]">
+              {networkMenu.map((item) => (
+                <a
+                  href={item.href}
+                  target={item.external ? '_blank' : undefined}
+                  rel={item.external ? 'noopener noreferrer' : undefined}
+                  aria-current={item.isCurrentSite ? 'true' : undefined}
+                  class:list={[
+                    'transition-colors whitespace-nowrap',
+                    item.isCurrentSite
+                      ? 'font-semibold text-paper underline decoration-signal-bright underline-offset-4'
+                      : 'text-paper/80 hover:text-paper hover:underline',
+                  ]}
+                >
+                  {item.label}
+                </a>
+              ))}
+            </nav>
+          </div>
+
+          <!-- Five-Language Switcher (EN ES VI 中文 TL) -->
+          <nav aria-label="Language switcher" class="flex items-center gap-1 font-mono text-[11px]">
+            {ALL_LANGS.map((code) => {
+              const meta = LANG_META[code];
+              const isCurrent = code === lang;
+              return (
+                <a
+                  href={localizePath(code, pathSuffix)}
+                  hreflang={meta.hreflang}
+                  lang={meta.htmlLang}
+                  aria-current={isCurrent ? 'page' : undefined}
+                  title={meta.nativeName}
+                  class:list={[
+                    'inline-flex min-h-[28px] items-center rounded-sm px-2 py-0.5 transition-colors',
+                    isCurrent
+                      ? 'bg-paper font-semibold text-ink'
+                      : 'text-paper/80 hover:bg-paper/15 hover:text-paper',
+                  ]}
+                >
+                  {meta.shortLabel}
+                </a>
+              );
+            })}
+          </nav>
+        </div>
+      </div>
+
+      <!-- One-Tap Listen Live + Call In + Radio.co Live Broadcast Player + Now Playing -->
+      <LiveRadioBar lang={lang} />
+
+      <!-- WCAG 2.2 AA Reading & Accessibility Controls (Text Size, High Contrast, Plain Language, /text, /accessibility) -->
+      <AccessibilityBar lang={lang} />
+
+      <!-- Machine Translation Disclosure Banner on Non-English Pages -->
+      {lang !== 'en' && (
+        <div
+          role="note"
+          class="border-b border-caution-border bg-caution-bg px-4 py-2 text-xs text-caution-ink"
+        >
+          <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 sm:px-2">
+            <span class="font-medium">{copy.machineTranslationNotice}</span>
+            <a
+              href={localizePath('en', pathSuffix)}
+              hreflang="en"
+              class="font-mono text-[11px] font-semibold underline underline-offset-2 hover:text-ink"
+            >
+              {copy.viewEnglishOriginal} →
+            </a>
+          </div>
+        </div>
+      )}
+
+      <!-- Broadsheet Masthead -->
+      <div class="mx-auto max-w-6xl px-4 pt-5 pb-4 sm:px-6 sm:pt-7 sm:pb-5">
+        <div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <div class="flex items-center gap-3.5 sm:gap-4">
+            <a
+              href={localizePath(lang, '/')}
+              class="shrink-0 rounded-sm border border-ink/20 bg-[#2b2b2b] p-0.5 shadow-xs hover:border-signal transition-colors focus-visible:outline-offset-4"
+              aria-label={`Kcxu.news — ${stationData.stationName}`}
+            >
+              <img
+                src={stationData.logoPath}
+                alt={`${stationData.stationName} — ${stationData.slogan} official logo`}
+                width="76"
+                height="76"
+                class="h-16 w-16 sm:h-[76px] sm:w-[76px] rounded-[2px] object-cover block"
+              />
+            </a>
+            <a
+              href={localizePath(lang, '/')}
+              class="group inline-flex flex-col focus-visible:outline-offset-4"
+              aria-label={`Kcxu.news — ${copy.nav.front}`}
+            >
+              <span class="font-serif text-4xl font-semibold tracking-tight text-ink sm:text-5xl md:text-[3.4rem] leading-none">
+                Kcxu<span class="text-signal">.</span>news
+              </span>
+              <span class="mt-1.5 font-sans text-xs sm:text-sm text-muted tracking-wide">
+                {copy.mastheadTagline}{' '}
+                <strong class="font-semibold text-ink">{stationData.stationName}</strong>
+              </span>
+              <span class="mt-0.5 font-mono text-[11px] font-medium uppercase tracking-widest text-signal">
+                {stationData.slogan}
+              </span>
+            </a>
+          </div>
+
+          <div class="flex flex-col items-start sm:items-end gap-1.5 font-mono text-xs text-muted">
+            <span class="font-medium text-ink">{editionDate}</span>
+            <span class="text-[11px]">
+              <time datetime={storiesData.generated_at}>
+                {copy.updatedLabel} {updatedStamp}
+              </time>
+              <span class="mx-1.5 text-rule" aria-hidden="true">·</span>
+              <span>
+                {storiesData.story_count} {copy.verifiedStoriesWord}
+              </span>
+            </span>
+            {localWeather && (
+              <a
+                href={localizePath(lang, '/weather/')}
+                class="mt-0.5 inline-flex items-center gap-2 rounded-sm border border-rule bg-card px-2.5 py-1 text-ink hover:border-signal transition-colors"
+                aria-label={`${wxCopy.navLabel}: ${localWeather.name} ${localWeather.current.tempF}°F, ${localWeatherCond}`}
+              >
+                <WeatherIcon conditionKey={localWeather.current.conditionKey} size="sm" class="!h-6 !w-6" />
+                <span class="font-semibold text-ink">
+                  {localWeather.name}{' '}
+                  <span class="wx-unit-f">{localWeather.current.tempF}°F</span>
+                  <span class="wx-unit-c">{localWeather.current.tempC}°C</span>
+                </span>
+                <span class="hidden sm:inline text-[11px] text-muted">{localWeatherCond}</span>
+                {weatherAlertCount > 0 && (
+                  <span class="rounded-sm bg-caution-bg border border-caution-border px-1.5 py-0.5 text-[10px] font-semibold text-caution-ink">
+                    {weatherAlertCount} NWS
+                  </span>
+                )}
+              </a>
+            )}
+          </div>
+        </div>
+      </div>
+
+      <!-- Sticky Section & Standards Navigation -->
+      <nav
+        aria-label="Primary sections"
+        class="sticky top-0 z-40 border-y border-ink bg-paper/95 backdrop-blur-sm"
+      >
+        <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+          <ul class="nav-scroll flex items-center gap-0.5 sm:gap-1 overflow-x-auto py-0.5 -mx-1 px-1" role="list">
+            {primaryNav.map((item) => {
+              const isActive = activeNav === item.id;
+              return (
+                <li class="shrink-0">
+                  <a
+                    href={item.href}
+                    aria-current={isActive ? 'page' : undefined}
+                    class:list={[
+                      'inline-flex min-h-[44px] items-center px-2 sm:px-2.5 font-mono text-[11px] sm:text-xs uppercase tracking-wider transition-colors border-b-2 whitespace-nowrap',
+                      isActive
+                        ? 'border-signal font-semibold text-ink'
+                        : 'border-transparent text-muted hover:text-ink hover:border-rule',
+                    ]}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
+            <li class="shrink-0 lg:hidden px-1 text-rule" aria-hidden="true">|</li>
+            {secondaryNav.map((item) => {
+              const isActive = activeNav === item.id;
+              return (
+                <li class="shrink-0 lg:hidden">
+                  <a
+                    href={item.href}
+                    aria-current={isActive ? 'page' : undefined}
+                    class:list={[
+                      'inline-flex min-h-[44px] items-center px-2 font-mono text-[11px] uppercase tracking-wider transition-colors border-b-2 whitespace-nowrap',
+                      isActive
+                        ? 'border-signal font-semibold text-ink'
+                        : 'border-transparent text-muted hover:text-ink',
+                    ]}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+
+          <ul class="hidden lg:flex items-center gap-1 shrink-0" role="list">
+            {secondaryNav.map((item) => {
+              const isActive = activeNav === item.id;
+              return (
+                <li>
+                  <a
+                    href={item.href}
+                    aria-current={isActive ? 'page' : undefined}
+                    class:list={[
+                      'inline-flex min-h-[44px] items-center px-2 font-mono text-[11px] uppercase tracking-wider transition-colors border-b-2 whitespace-nowrap',
+                      isActive
+                        ? 'border-signal font-semibold text-ink'
+                        : 'border-transparent text-muted hover:text-ink',
+                    ]}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="focus:outline-none">
+      <slot name="hero" />
+      <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+        <slot />
+      </div>
+    </main>
+
+    <footer class="mt-16 border-t-4 border-signal bg-broadcast text-paper">
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <div class="grid gap-10 md:grid-cols-12">
+          <div class="md:col-span-5">
+            <div class="flex items-center gap-3">
+              <img
+                src={stationData.logoPath}
+                alt={`${stationData.stationName} official logo`}
+                width="52"
+                height="52"
+                class="h-[52px] w-[52px] shrink-0 rounded-sm border border-paper/20 object-cover bg-[#2b2b2b]"
+              />
+              <div>
+                <div class="flex items-center gap-2.5">
+                  <span class="font-serif text-2xl font-semibold tracking-tight text-paper">
+                    Kcxu<span class="text-signal-bright">.</span>news
+                  </span>
+                  <span class="rounded-sm border border-paper/25 px-2 py-0.5 font-mono text-[11px] text-paper/90">
+                    {stationData.frequency}
+                  </span>
+                </div>
+                <div class="mt-0.5 font-mono text-[10px] uppercase tracking-widest text-paper/80">
+                  {stationData.slogan}
+                </div>
+              </div>
+            </div>
+            <p class="mt-3 max-w-md text-sm leading-relaxed text-paper/80">
+              {copy.footer.blurb}
+            </p>
+            <div class="mt-4 space-y-1 font-mono text-xs text-paper/80">
+              <div>
+                <a href={`mailto:${stationData.email}`} class="hover:underline text-paper">
+                  {stationData.email}
+                </a>
+                <span class="mx-2 text-paper/35">·</span>
+                <a href={stationData.phoneTel} class="hover:underline text-paper">
+                  {stationData.phoneDisplay}
+                </a>
+              </div>
+              <div class="text-[11px] text-paper/85">{stationData.mailingAddress}</div>
+              <div class="text-[11px] text-paper/80">{stationData.showTimes[lang]}</div>
+            </div>
+            <p class="mt-3 font-mono text-[11px] leading-relaxed text-paper/80">
+              <span>{copy.footer.ownerNote}</span>{' '}
+              <a
+                href={stationData.links.fccLms}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-paper underline hover:text-signal-bright"
+              >
+                FCC LMS (ID {stationData.fccFacilityId}) ↗
+              </a>
+            </p>
+          </div>
+
+          <div class="md:col-span-3">
+            <h2 class="font-mono text-[11px] font-semibold uppercase tracking-widest text-paper/80">
+              {copy.footer.sectionsHeading}
+            </h2>
+            <ul class="mt-3 space-y-2 text-sm" role="list">
+              <li><a href={localizePath(lang, '/')} class="text-paper/90 hover:text-paper hover:underline">{copy.nav.front}</a></li>
+              <li><a href={localizePath(lang, '/local/')} class="text-paper/90 hover:text-paper hover:underline">{copy.sections.local.name}</a></li>
+              <li><a href={localizePath(lang, '/regional/')} class="text-paper/90 hover:text-paper hover:underline">{copy.sections.regional.name}</a></li>
+              <li><a href={localizePath(lang, '/state/')} class="text-paper/90 hover:text-paper hover:underline">{copy.sections.state.name}</a></li>
+              <li><a href={localizePath(lang, '/national/')} class="text-paper/90 hover:text-paper hover:underline">{copy.sections.national.name}</a></li>
+              <li><a href={localizePath(lang, '/global/')} class="text-paper/90 hover:text-paper hover:underline">{copy.sections.global.name}</a></li>
+              <li><a href={localizePath(lang, '/weather/')} class="text-paper/90 hover:text-paper hover:underline">{wxCopy.navLabel}</a></li>
+              <li><a href={localizePath(lang, '/podcast/')} class="text-paper/90 hover:text-paper hover:underline">{copy.nav.podcast}</a></li>
+              <li><a href={localizePath(lang, '/text/')} class="text-paper/90 hover:text-paper hover:underline">{a11y.navTextOnly} (/text)</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4">
+            <h2 class="font-mono text-[11px] font-semibold uppercase tracking-widest text-paper/80">
+              {copy.footer.standardsHeading}
+            </h2>
+            <ul class="mt-3 space-y-2 text-sm" role="list">
+              <li>
+                <a
+                  href={localizePath(lang, '/standards/')}
+                  class="font-semibold text-paper hover:underline"
+                >
+                  {copy.nav.standards}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={localizePath(lang, '/accessibility/')}
+                  class="font-semibold text-paper hover:underline"
+                >
+                  {a11y.navAccessibility}
+                </a>
+              </li>
+              <li><a href={localizePath(lang, '/about/')} class="text-paper/90 hover:text-paper hover:underline">{copy.nav.about}</a></li>
+              <li><a href={localizePath(lang, '/corrections/')} class="text-paper/90 hover:text-paper hover:underline">{copy.nav.corrections}</a></li>
+              <li><a href={localizePath(lang, '/links/')} class="text-paper/90 hover:text-paper hover:underline">{copy.nav.links}</a></li>
+              <li><a href={localizePath(lang, '/call/')} class="text-paper/90 hover:text-paper hover:underline">{copy.callIn} ({stationData.phoneDisplay})</a></li>
+              <li class="pt-1 font-mono text-xs text-paper/85 flex flex-wrap gap-3">
+                <a href={rssPath} class="hover:text-paper underline">RSS Feed</a>
+                <a href="/news.json" class="hover:text-paper underline">news.json</a>
+                <a href="/podcast.xml" class="hover:text-paper underline">Podcast RSS</a>
+              </li>
+            </ul>
+            <p class="mt-4 text-xs leading-relaxed text-paper/80">
+              {copy.footer.aiFooterNote}
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 flex flex-col gap-2 border-t border-paper/15 pt-6 font-mono text-[11px] text-paper/80 sm:flex-row sm:items-center sm:justify-between">
+          <span>{copy.footer.editionUpdated} {updatedStamp}</span>
+          <span>{stationData.licensee} · {stationData.stationName} · kcxu.news · kcxu.live · kcxu.fm</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      import '../scripts/motion';
+    </script>
+  </body>
+</html>

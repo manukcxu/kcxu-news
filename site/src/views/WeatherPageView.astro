@@ -1,0 +1,710 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import WeatherIcon from '../components/WeatherIcon.astro';
+import WeatherAtmosphere from '../components/WeatherAtmosphere.astro';
+import {
+  weatherData,
+  getWeatherByTier,
+  getPrimaryLocalWeather,
+  getSecondaryLocalWeather,
+  WEATHER_COPY,
+  getConditionLabel,
+  type WeatherLocation,
+} from '../lib/weather';
+import { ALL_SECTION_SLUGS, formatPacificDateTime } from '../lib/news';
+import { UI_COPY, localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const wxCopy = WEATHER_COPY[lang];
+const uiCopy = UI_COPY[lang];
+const primaryLocal = getPrimaryLocalWeather();
+const secondaryLocal = getSecondaryLocalWeather();
+const updatedStamp = formatPacificDateTime(weatherData.updated_at, lang);
+const alerts = weatherData.alerts || [];
+
+// Compute SVG hourly trend polyline for San Jose
+function buildHourlyCurve(loc: WeatherLocation | null) {
+  if (!loc || !loc.hourly || loc.hourly.length < 2) return null;
+  const pts = loc.hourly;
+  const temps = pts.map((p) => p.tempF);
+  const minT = Math.min(...temps);
+  const maxT = Math.max(...temps);
+  const span = Math.max(1, maxT - minT);
+  const width = 560;
+  const height = 84;
+  const padX = 28;
+  const padY = 16;
+  const stepX = (width - padX * 2) / (pts.length - 1);
+
+  const coords = pts.map((p, i) => {
+    const x = Math.round(padX + i * stepX);
+    const norm = (p.tempF - minT) / span;
+    const y = Math.round(height - padY - norm * (height - padY * 2));
+    return { x, y, point: p };
+  });
+
+  const linePath = coords.map((c, i) => `${i === 0 ? 'M' : 'L'} ${c.x} ${c.y}`).join(' ');
+  const areaPath = `${linePath} L ${coords[coords.length - 1].x} ${height} L ${coords[0].x} ${height} Z`;
+  return { width, height, coords, linePath, areaPath };
+}
+
+const sjCurve = buildHourlyCurve(primaryLocal);
+
+// California map pin coordinates (stylized SVG viewBox 0 0 260 280)
+const caPinCoords: Record<string, { x: number; y: number; anchor?: 'start' | 'end' }> = {
+  ukiah: { x: 66, y: 84, anchor: 'start' },
+  sacramento: { x: 112, y: 102, anchor: 'start' },
+  'san-francisco': { x: 64, y: 126, anchor: 'end' },
+  oakland: { x: 84, y: 123, anchor: 'start' },
+  'san-jose': { x: 82, y: 145, anchor: 'start' },
+  fresno: { x: 132, y: 162, anchor: 'start' },
+  'los-angeles': { x: 150, y: 215, anchor: 'start' },
+  'san-diego': { x: 168, y: 248, anchor: 'start' },
+};
+
+const caLocations = weatherData.locations.filter((l) => caPinCoords[l.id]);
+const nationalAndGlobalLocations = weatherData.locations.filter(
+  (l) => l.tier === 'national' || l.tier === 'global'
+);
+
+// Helper to compute 5-day temperature bar geometry
+function getDailyBarMetrics(loc: WeatherLocation) {
+  const allLows = loc.daily.map((d) => d.lowF);
+  const allHighs = loc.daily.map((d) => d.highF);
+  const weekMin = Math.min(...allLows);
+  const weekMax = Math.max(...allHighs);
+  const range = Math.max(1, weekMax - weekMin);
+  return loc.daily.map((d) => {
+    const leftPct = Math.max(0, Math.min(88, Math.round(((d.lowF - weekMin) / range) * 100)));
+    const widthPct = Math.max(12, Math.min(100 - leftPct, Math.round(((d.highF - d.lowF) / range) * 100)));
+    return { ...d, leftPct, widthPct };
+  });
+}
+---
+
+<BaseLayout
+  title={wxCopy.pageTitle}
+  description={wxCopy.pageSubtitle}
+  activeNav="weather"
+  pathSuffix="/weather/"
+  lang={lang}
+>
+  <!-- Breadcrumb -->
+  <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-muted">
+    <ol class="flex items-center gap-2" role="list">
+      <li>
+        <a href={localizePath(lang, '/')} class="hover:text-signal hover:underline">
+          {uiCopy.nav.front}
+        </a>
+      </li>
+      <li aria-hidden="true">/</li>
+      <li class="font-semibold text-ink" aria-current="page">{wxCopy.pageTitle}</li>
+    </ol>
+  </nav>
+
+  <!-- Animated Broadcast Sky Hero (Local Studio: San Jose & Mendocino) -->
+  {primaryLocal && (
+    <header
+      class:list={[
+        'wx-sky rounded-sm border-2 border-ink p-5 sm:p-8',
+        `wx-sky--${primaryLocal.current.conditionKey}`,
+      ]}
+    >
+      <WeatherAtmosphere conditionKey={primaryLocal.current.conditionKey} />
+
+      <!-- Sources First Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-paper/20 pb-3.5">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-paper/90">
+          <span class="rounded-sm bg-signal px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-paper">
+            {wxCopy.kicker}
+          </span>
+          <span class="text-paper/75">{wxCopy.sourcesFirstPrefix}</span>
+          <a
+            href="https://www.weather.gov/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-paper underline decoration-paper/60 underline-offset-2 hover:text-signal-bright"
+          >
+            NOAA NWS ↗
+          </a>
+          <a
+            href="https://radar.weather.gov/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-paper underline decoration-paper/60 underline-offset-2 hover:text-signal-bright"
+          >
+            {wxCopy.radarLink} ↗
+          </a>
+          <a
+            href="https://worldweather.wmo.int/en/home.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-paper underline decoration-paper/60 underline-offset-2 hover:text-signal-bright"
+          >
+            WMO / Open-Meteo ↗
+          </a>
+        </div>
+
+        <div class="flex items-center gap-3 font-mono text-xs">
+          <div
+            role="group"
+            aria-label={wxCopy.unitToggleAria}
+            class="inline-flex overflow-hidden rounded-sm border border-paper/35 bg-broadcast/45"
+          >
+            <button
+              type="button"
+              data-temp-unit-btn="F"
+              aria-pressed="true"
+              class="wx-unit-btn px-2.5 py-1 text-paper/90 hover:bg-paper/15 transition-colors"
+            >
+              °F
+            </button>
+            <button
+              type="button"
+              data-temp-unit-btn="C"
+              aria-pressed="false"
+              class="wx-unit-btn border-l border-paper/35 px-2.5 py-1 text-paper/90 hover:bg-paper/15 transition-colors"
+            >
+              °C
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5 grid gap-6 lg:grid-cols-12 lg:items-center">
+        <!-- Main Title & Primary San Jose Studio Weather -->
+        <div class="lg:col-span-7">
+          <h1 class="font-serif text-3xl sm:text-5xl font-semibold tracking-tight text-paper leading-tight">
+            {wxCopy.pageTitle}
+          </h1>
+          <p class="mt-2 max-w-2xl text-sm sm:text-base leading-relaxed text-paper/85">
+            {wxCopy.pageSubtitle}
+          </p>
+          <p class="mt-2.5 font-mono text-[11px] text-paper/75">
+            <time datetime={weatherData.updated_at}>
+              {wxCopy.updatedPrefix}: {updatedStamp}
+            </time>
+            <span class="mx-1.5" aria-hidden="true">·</span>
+            <span>{weatherData.total_locations} stations · Local → Global</span>
+          </p>
+        </div>
+
+        <!-- Live Studio Spotlight Card (San Jose + Ukiah) -->
+        <div class="lg:col-span-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+          {[primaryLocal, secondaryLocal].filter(Boolean).map((loc) => {
+            const l = loc as WeatherLocation;
+            const condText = getConditionLabel(l.current.conditionKey, l.current.condition, lang);
+            return (
+              <div class="rounded-sm border border-paper/25 bg-broadcast/55 p-4 backdrop-blur-[2px]">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <a
+                      href={l.source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="font-mono text-[10px] font-semibold uppercase tracking-wider text-sky-200 underline hover:text-paper"
+                    >
+                      {l.source.name} ↗
+                    </a>
+                    <div class="mt-1 flex flex-wrap items-center gap-2">
+                      <span class="font-serif text-2xl font-semibold text-paper">{l.name}</span>
+                      {l.id === 'san-jose' && (
+                        <span class="rounded-sm bg-signal px-1.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-paper">
+                          {wxCopy.studioBadge}
+                        </span>
+                      )}
+                    </div>
+                    <div class="font-mono text-[11px] text-paper/75">{l.regionLabel}</div>
+                  </div>
+                  <WeatherIcon conditionKey={l.current.conditionKey} size="lg" />
+                </div>
+
+                <div class="mt-3 flex flex-wrap items-baseline justify-between gap-2 border-t border-paper/15 pt-2.5">
+                  <div class="font-mono text-4xl font-semibold tracking-tight text-paper">
+                    <span class="wx-unit-f">{l.current.tempF}°F</span>
+                    <span class="wx-unit-c">{l.current.tempC}°C</span>
+                  </div>
+                  <div class="text-right">
+                    <div class="text-sm font-medium text-paper">{condText}</div>
+                    <div class="font-mono text-[11px] text-paper/80">
+                      <span class="wx-unit-f">
+                        {wxCopy.highShort} {l.today.highF}° · {wxCopy.lowShort} {l.today.lowF}° · {l.current.windMph} mph {l.current.windDir}
+                      </span>
+                      <span class="wx-unit-c">
+                        {wxCopy.highShort} {l.today.highC}° · {wxCopy.lowShort} {l.today.lowC}° · {l.current.windKph} km/h {l.current.windDir}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      <!-- Quick-Jump Category Pills -->
+      <nav aria-label={wxCopy.allTiersHeading} class="mt-5 flex flex-wrap items-center gap-2 border-t border-paper/15 pt-4 font-mono text-xs">
+        {ALL_SECTION_SLUGS.map((slug) => {
+          const count = getWeatherByTier(slug).length;
+          return (
+            <a
+              href={`#tier-${slug}`}
+              class="rounded-sm border border-paper/30 bg-broadcast/40 px-3 py-1.5 text-paper hover:bg-paper hover:text-ink transition-colors"
+            >
+              {uiCopy.sections[slug].name} ({count})
+            </a>
+          );
+        })}
+        <a
+          href="#alerts"
+          class="rounded-sm border border-amber-300/50 bg-amber-950/60 px-3 py-1.5 text-amber-100 hover:bg-amber-800/80 transition-colors"
+        >
+          {wxCopy.alertsHeading(alerts.length)}
+        </a>
+      </nav>
+    </header>
+  )}
+
+  <!-- Active Official NOAA NWS Weather Advisories -->
+  <section id="alerts" aria-labelledby="alerts-heading" class="mt-8 scroll-mt-24">
+    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-ink pb-2.5">
+      <h2 id="alerts-heading" class="font-serif text-2xl font-semibold text-ink">
+        {wxCopy.alertsHeading(alerts.length)}
+      </h2>
+      <a
+        href="https://alerts.weather.gov/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="font-mono text-xs font-semibold text-signal underline hover:text-signal-dark"
+      >
+        NOAA NWS Alerts ↗
+      </a>
+    </div>
+
+    {alerts.length > 0 ? (
+      <div class="mt-4 grid gap-3 md:grid-cols-2">
+        {alerts.map((alert) => (
+          <article class="rounded-sm border border-caution-border bg-caution-bg/75 p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+              <a
+                href={alert.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-signal underline hover:text-ink"
+              >
+                {alert.senderName} ↗
+              </a>
+              <span class="rounded-sm bg-ink px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-paper">
+                {uiCopy.sections[alert.tier].name} · {alert.severity}
+              </span>
+            </div>
+            <h3 class="mt-2 font-serif text-lg font-semibold text-ink">
+              {alert.locationName}: {alert.event}
+            </h3>
+            <p class="mt-1 text-sm leading-relaxed text-ink/90">{alert.headline}</p>
+            <p class="mt-2 font-mono text-[11px] text-muted">
+              {alert.areaDesc}
+            </p>
+          </article>
+        ))}
+      </div>
+    ) : (
+      <p class="mt-3 rounded-sm border border-rule bg-subtle/60 px-4 py-3 text-sm text-muted">
+        {wxCopy.noAlertsNotice}
+      </p>
+    )}
+  </section>
+
+  <!-- Visual Animated Broadcast Coverage Map & Hourly Studio Trend -->
+  <section aria-labelledby="coverage-map-heading" class="mt-10 grid gap-6 lg:grid-cols-12">
+    <!-- Animated California / Bay Area Radar Map (5 cols) -->
+    <div class="lg:col-span-5 rounded-sm border border-ink bg-broadcast p-5 text-paper">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-signal-bright">
+            Local · Regional · State
+          </span>
+          <h2 id="coverage-map-heading" class="mt-0.5 font-serif text-xl font-semibold text-paper">
+            California &amp; 92.7 FM Radar Desk
+          </h2>
+        </div>
+        <a
+          href="https://radar.weather.gov/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-mono text-[11px] text-sky-200 underline hover:text-paper"
+        >
+          {wxCopy.radarLink} ↗
+        </a>
+      </div>
+
+      <div class="mt-3 rounded-sm border border-paper/15 bg-[#0B1324] p-2">
+        <svg
+          viewBox="0 0 260 280"
+          class="mx-auto h-auto w-full max-w-[280px]"
+          role="img"
+          aria-label="Animated California live temperature map showing San Jose, Ukiah, San Francisco, Oakland, Sacramento, Fresno, Los Angeles, and San Diego"
+        >
+          <defs>
+            <radialGradient id="wxRadarGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- Subtle lat/lon grid -->
+          <g stroke="#334155" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.55">
+            <line x1="0" y1="70" x2="260" y2="70" />
+            <line x1="0" y1="140" x2="260" y2="140" />
+            <line x1="0" y1="210" x2="260" y2="210" />
+            <line x1="65" y1="0" x2="65" y2="280" />
+            <line x1="130" y1="0" x2="130" y2="280" />
+            <line x1="195" y1="0" x2="195" y2="280" />
+          </g>
+
+          <!-- Stylized California silhouette -->
+          <path
+            d="M54 24 L132 24 L132 82 L212 198 L200 258 L158 262 L144 230 L118 216 L96 190 L70 158 L54 128 L52 88 L46 52 Z"
+            fill="#172540"
+            stroke="#475569"
+            stroke-width="1.6"
+            stroke-linejoin="round"
+          />
+
+          <!-- Animated Doppler Radar Ring centered on San Jose 92.7 FM -->
+          <g transform="translate(82, 145)">
+            <circle cx="0" cy="0" r="46" fill="url(#wxRadarGrad)" />
+            <circle cx="0" cy="0" r="22" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.8" />
+            <circle cx="0" cy="0" r="42" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="0.8" />
+            <g class="wx-radar-sweep">
+              <path d="M0 0 L0 -42 A42 42 0 0 1 32 -27 Z" fill="#38BDF8" opacity="0.22" />
+            </g>
+          </g>
+
+          <!-- Live City Pins -->
+          {caLocations.map((loc) => {
+            const pos = caPinCoords[loc.id];
+            const isStudio = loc.id === 'san-jose';
+            const dx = pos.anchor === 'end' ? -8 : 8;
+            return (
+              <g>
+                <circle
+                  cx={pos.x}
+                  cy={pos.y}
+                  r={isStudio ? '7' : '5'}
+                  fill="none"
+                  stroke={isStudio ? '#E05336' : '#38BDF8'}
+                  stroke-width="1.4"
+                  class="wx-pin-ring"
+                />
+                <circle
+                  cx={pos.x}
+                  cy={pos.y}
+                  r={isStudio ? '4.2' : '3'}
+                  fill={isStudio ? '#E05336' : '#38BDF8'}
+                  stroke="#FAF8F4"
+                  stroke-width="1"
+                />
+                <text
+                  x={pos.x + dx}
+                  y={pos.y + 3}
+                  text-anchor={pos.anchor || 'start'}
+                  fill="#FAF8F4"
+                  font-family="IBM Plex Mono, monospace"
+                  font-size={isStudio ? '9.5' : '8.5'}
+                  font-weight={isStudio ? '700' : '500'}
+                >
+                  {loc.name === 'San Francisco' ? 'SF' : loc.name === 'Los Angeles' ? 'LA' : loc.name} {loc.current.tempF}°
+                </text>
+              </g>
+            );
+          })}
+        </svg>
+      </div>
+    </div>
+
+    <!-- Animated 8-Hour Studio Temperature Curve & Global Board (7 cols) -->
+    <div class="lg:col-span-7 flex flex-col gap-6">
+      <!-- 8-Hour Animated Outlook (San Jose Studio) -->
+      {primaryLocal && sjCurve && (
+        <div class="rounded-sm border border-rule bg-card p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-signal">
+                {primaryLocal.name} · {wxCopy.studioBadge}
+              </span>
+              <h3 class="mt-0.5 font-serif text-xl font-semibold text-ink">
+                {wxCopy.hourlyHeading}
+              </h3>
+            </div>
+            <a
+              href={primaryLocal.source.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-mono text-[11px] font-semibold text-signal underline"
+            >
+              {primaryLocal.source.shortName} ↗
+            </a>
+          </div>
+
+          <!-- Animated Temperature Trend SVG -->
+          <div class="mt-4 overflow-x-auto">
+            <svg
+              viewBox={`0 0 ${sjCurve.width} ${sjCurve.height}`}
+              class="h-24 w-full min-w-[420px]"
+              role="img"
+              aria-label={`Next 8 hours temperature curve for ${primaryLocal.name}`}
+            >
+              <defs>
+                <linearGradient id="wxHourlyArea" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#B8321A" stop-opacity="0.25" />
+                  <stop offset="100%" stop-color="#B8321A" stop-opacity="0.02" />
+                </linearGradient>
+              </defs>
+              <path d={sjCurve.areaPath} fill="url(#wxHourlyArea)" />
+              <path
+                d={sjCurve.linePath}
+                fill="none"
+                stroke="#B8321A"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              {sjCurve.coords.map((c) => (
+                <g>
+                  <circle cx={c.x} cy={c.y} r="4" fill="#FAF8F4" stroke="#B8321A" stroke-width="2" />
+                  <text
+                    x={c.x}
+                    y={Math.max(11, c.y - 8)}
+                    text-anchor="middle"
+                    fill="#141413"
+                    font-family="IBM Plex Mono, monospace"
+                    font-size="10"
+                    font-weight="600"
+                  >
+                    {c.point.tempF}°
+                  </text>
+                </g>
+              ))}
+            </svg>
+          </div>
+
+          <!-- Hourly Cards Row -->
+          <div class="mt-2 grid grid-cols-4 gap-2 sm:grid-cols-8">
+            {primaryLocal.hourly.map((hr) => (
+              <div class="flex flex-col items-center rounded-sm border border-rule bg-subtle/50 px-1.5 py-2 text-center">
+                <span class="font-mono text-[10px] text-muted">{hr.label}</span>
+                <WeatherIcon conditionKey={hr.conditionKey} size="sm" class="my-1" />
+                <span class="font-mono text-xs font-semibold text-ink">
+                  <span class="wx-unit-f">{hr.tempF}°</span>
+                  <span class="wx-unit-c">{hr.tempC}°</span>
+                </span>
+                <span class="mt-0.5 font-mono text-[9px] text-sky-700">
+                  {hr.precipChance}%
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <!-- National & Global Quick-Scan Animated Board -->
+      <div class="rounded-sm border border-rule bg-card p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-signal">
+              {uiCopy.sections.national.name} &amp; {uiCopy.sections.global.name}
+            </span>
+            <h3 class="mt-0.5 font-serif text-xl font-semibold text-ink">
+              {wxCopy.coverageMapHeading}
+            </h3>
+          </div>
+        </div>
+        <p class="mt-1 text-xs text-muted">{wxCopy.coverageMapSub}</p>
+
+        <div class="mt-3.5 grid grid-cols-2 gap-2 sm:grid-cols-5">
+          {nationalAndGlobalLocations.map((loc) => (
+            <a
+              href={`#city-${loc.id}`}
+              class="flex flex-col items-center rounded-sm border border-rule bg-subtle/45 px-2.5 py-2.5 text-center hover:border-ink hover:bg-subtle transition-colors"
+            >
+              <span class="font-mono text-[10px] font-semibold text-ink truncate max-w-full">
+                {loc.name}
+              </span>
+              <WeatherIcon conditionKey={loc.current.conditionKey} size="sm" class="my-1" />
+              <span class="font-mono text-sm font-semibold text-ink">
+                <span class="wx-unit-f">{loc.current.tempF}°F</span>
+                <span class="wx-unit-c">{loc.current.tempC}°C</span>
+              </span>
+              <span class="font-mono text-[9px] uppercase text-muted">
+                {uiCopy.sections[loc.tier].name}
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Five Categories: Detailed City Cards + 5-Day Animated Temperature Range Bars -->
+  <div class="mt-12 space-y-12">
+    {ALL_SECTION_SLUGS.map((slug) => {
+      const tierLocs = getWeatherByTier(slug);
+      const secCopy = uiCopy.sections[slug];
+      return (
+        <section
+          id={`tier-${slug}`}
+          aria-labelledby={`wx-tier-heading-${slug}`}
+          class="scroll-mt-24"
+        >
+          <div class="double-rule-top pt-4 pb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <div class="flex items-center gap-2.5">
+                <h2
+                  id={`wx-tier-heading-${slug}`}
+                  class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-ink"
+                >
+                  {wxCopy.tierWeatherLabel(secCopy.name)}
+                </h2>
+                <span class="rounded-sm bg-subtle px-2 py-0.5 font-mono text-[11px] font-medium text-muted">
+                  {tierLocs.length}
+                </span>
+              </div>
+              <p class="mt-1 font-mono text-xs text-muted">{secCopy.subtitle}</p>
+            </div>
+            <a
+              href={localizePath(lang, `/${slug}/`)}
+              class="font-mono text-xs font-semibold uppercase tracking-wider text-signal hover:underline"
+            >
+              {uiCopy.allSectionCoverage(secCopy.name)} →
+            </a>
+          </div>
+
+          <div
+            class:list={[
+              'grid gap-5',
+              tierLocs.length <= 2 ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3',
+            ]}
+          >
+            {tierLocs.map((loc) => {
+              const condText = getConditionLabel(loc.current.conditionKey, loc.current.condition, lang);
+              const bars = getDailyBarMetrics(loc);
+              return (
+                <article
+                  id={`city-${loc.id}`}
+                  class="editorial-card flex flex-col overflow-hidden rounded-sm scroll-mt-24"
+                >
+                  <!-- Condition-Tinted Animated Sky Header -->
+                  <div class:list={['wx-sky px-4 py-4', `wx-sky--${loc.current.conditionKey}`]}>
+                    <WeatherAtmosphere conditionKey={loc.current.conditionKey} />
+                    <!-- Sources First -->
+                    <div class="flex items-center justify-between gap-2 font-mono text-[10px]">
+                      <a
+                        href={loc.source.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="font-semibold uppercase tracking-wider text-sky-200 underline decoration-sky-200/50 hover:text-paper"
+                      >
+                        {loc.source.shortName} · {wxCopy.officialSource} ↗
+                      </a>
+                      {loc.alertCount > 0 && (
+                        <a
+                          href="#alerts"
+                          class="rounded-sm bg-amber-400 px-1.5 py-0.5 font-semibold text-ink"
+                        >
+                          ! {loc.alertCount}
+                        </a>
+                      )}
+                    </div>
+
+                    <div class="mt-2.5 flex items-center justify-between gap-3">
+                      <div>
+                        <h3 class="font-serif text-2xl font-semibold text-paper leading-tight">
+                          {loc.name}
+                        </h3>
+                        <p class="font-mono text-[11px] text-paper/80">{loc.regionLabel}</p>
+                      </div>
+                      <WeatherIcon conditionKey={loc.current.conditionKey} size="lg" />
+                    </div>
+
+                    <div class="mt-3 flex flex-wrap items-baseline justify-between gap-2">
+                      <div class="font-mono text-3xl font-semibold text-paper">
+                        <span class="wx-unit-f">{loc.current.tempF}°F</span>
+                        <span class="wx-unit-c">{loc.current.tempC}°C</span>
+                      </div>
+                      <div class="text-right">
+                        <div class="text-xs font-semibold text-paper">{condText}</div>
+                        <div class="font-mono text-[11px] text-paper/80">
+                          <span class="wx-unit-f">
+                            {wxCopy.highShort} {loc.today.highF}° · {wxCopy.lowShort} {loc.today.lowF}°
+                          </span>
+                          <span class="wx-unit-c">
+                            {wxCopy.highShort} {loc.today.highC}° · {wxCopy.lowShort} {loc.today.lowC}°
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Metrics Strip -->
+                  <div class="grid grid-cols-3 divide-x divide-rule border-b border-rule bg-subtle/60 px-2 py-2 text-center font-mono text-[11px]">
+                    <div>
+                      <div class="text-[9px] uppercase tracking-wider text-muted">{wxCopy.windLabel}</div>
+                      <div class="font-semibold text-ink">
+                        <span class="wx-unit-f">{loc.current.windMph} mph</span>
+                        <span class="wx-unit-c">{loc.current.windKph} km/h</span>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="text-[9px] uppercase tracking-wider text-muted">{wxCopy.humidityLabel}</div>
+                      <div class="font-semibold text-ink">
+                        {loc.current.humidity !== null ? `${loc.current.humidity}%` : '—'}
+                      </div>
+                    </div>
+                    <div>
+                      <div class="text-[9px] uppercase tracking-wider text-muted">{wxCopy.precipLabel}</div>
+                      <div class="font-semibold text-ink">{loc.current.precipChance}%</div>
+                    </div>
+                  </div>
+
+                  <!-- 5-Day Animated Thermal Range Bars -->
+                  <div class="flex-1 p-4">
+                    <h4 class="font-mono text-[10px] font-semibold uppercase tracking-widest text-muted">
+                      {wxCopy.fiveDayHeading}
+                    </h4>
+                    <ol class="mt-2.5 space-y-2">
+                      {bars.map((day) => (
+                        <li class="grid grid-cols-[2.5rem_1.75rem_2.1rem_1fr_2.1rem] items-center gap-2 font-mono text-xs">
+                          <span class="font-semibold text-ink">{day.dayLabel}</span>
+                          <WeatherIcon conditionKey={day.conditionKey} size="sm" class="!h-6 !w-6" />
+                          <span class="text-right text-muted">
+                            <span class="wx-unit-f">{day.lowF}°</span>
+                            <span class="wx-unit-c">{day.lowC}°</span>
+                          </span>
+                          <div class="relative h-2 overflow-hidden rounded-full bg-subtle border border-rule/70">
+                            <div
+                              class="wx-temp-bar absolute top-0 bottom-0 rounded-full"
+                              style={`left:${day.leftPct}%; width:${day.widthPct}%; background: linear-gradient(90deg, #0284C7 0%, #D97706 55%, #B8321A 100%);`}
+                            ></div>
+                          </div>
+                          <span class="font-semibold text-ink">
+                            <span class="wx-unit-f">{day.highF}°</span>
+                            <span class="wx-unit-c">{day.highC}°</span>
+                          </span>
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+</BaseLayout>

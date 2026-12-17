@@ -1,0 +1,168 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { stationData } from '../lib/news';
+import { UI_COPY, localizePath, type Lang } from '../lib/i18n';
+import { A11Y_COPY } from '../lib/accessibility-i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const a11y = A11Y_COPY[lang];
+const p = a11y.a11yPage;
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.subtitle}
+  activeNav="accessibility"
+  pathSuffix="/accessibility/"
+  lang={lang}
+>
+  <article class="mx-auto max-w-3xl">
+    <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-muted">
+      <ol class="flex items-center gap-2" role="list">
+        <li>
+          <a href={localizePath(lang, '/')} class="hover:text-signal hover:underline">
+            {copy.nav.front}
+          </a>
+        </li>
+        <li aria-hidden="true">/</li>
+        <li class="font-semibold text-ink" aria-current="page">{a11y.navAccessibility}</li>
+      </ol>
+    </nav>
+
+    <header class="double-rule-top pt-5 pb-6 border-b border-rule">
+      <span class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+        {p.kicker}
+      </span>
+      <h1 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-ink">
+        {p.title}
+      </h1>
+      <p class="mt-3 text-base leading-relaxed text-muted">
+        {p.subtitle}
+      </p>
+    </header>
+
+    <!-- Commitment -->
+    <section aria-labelledby="commitment-heading" class="mt-8 rounded-sm border-2 border-ink bg-card p-6">
+      <h2 id="commitment-heading" class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+        {p.commitmentHeading}
+      </h2>
+      <p class="mt-2.5 text-base leading-relaxed text-ink">
+        {p.commitmentBody}
+      </p>
+    </section>
+
+    <!-- What is supported today -->
+    <section aria-labelledby="supported-heading" class="mt-10">
+      <h2
+        id="supported-heading"
+        class="font-mono text-xs font-semibold uppercase tracking-widest text-verified-ink border-b border-ink pb-2"
+      >
+        {p.supportedHeading}
+      </h2>
+      <ul class="mt-4 space-y-4" role="list">
+        {p.supportedItems.map((item) => (
+          <li class="rounded-sm border border-rule bg-card p-5">
+            <h3 class="font-serif text-xl font-semibold text-ink">{item.title}</h3>
+            <p class="mt-1.5 text-sm sm:text-base leading-relaxed text-muted">{item.body}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- What is not yet supported (explicitly notes sign language) -->
+    <section aria-labelledby="not-yet-heading" class="mt-10">
+      <h2
+        id="not-yet-heading"
+        class="font-mono text-xs font-semibold uppercase tracking-widest text-caution-ink border-b border-ink pb-2"
+      >
+        {p.notYetHeading}
+      </h2>
+      <ul class="mt-4 space-y-4" role="list">
+        {p.notYetItems.map((item) => (
+          <li class="rounded-sm border border-caution-border bg-caution-bg/60 p-5">
+            <h3 class="font-serif text-xl font-semibold text-ink">{item.title}</h3>
+            <p class="mt-1.5 text-sm sm:text-base leading-relaxed text-ink/90">{item.body}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- How to ask for help -->
+    <section
+      aria-labelledby="help-heading"
+      class="mt-10 rounded-sm border-2 border-ink bg-subtle/80 p-6 sm:p-7"
+    >
+      <h2 id="help-heading" class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+        {p.helpHeading}
+      </h2>
+      <p class="mt-2.5 text-base leading-relaxed text-ink">
+        {p.helpBody}
+      </p>
+
+      <dl class="mt-5 grid gap-4 sm:grid-cols-2 border-t border-rule pt-4">
+        <div>
+          <dt class="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted">
+            {p.emailLabel}
+          </dt>
+          <dd class="mt-1 font-mono text-base font-semibold">
+            <a href={`mailto:${stationData.email}`} class="text-signal underline hover:text-signal-dark">
+              {stationData.email}
+            </a>
+          </dd>
+        </div>
+
+        <div>
+          <dt class="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted">
+            {p.phoneLabel}
+          </dt>
+          <dd class="mt-1 font-mono text-base font-semibold">
+            <a href={stationData.phoneTel} class="text-ink underline hover:text-signal">
+              {stationData.phoneDisplay}
+            </a>
+          </dd>
+        </div>
+
+        <div class="sm:col-span-2">
+          <dt class="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted">
+            {p.showTimesLabel}
+          </dt>
+          <dd class="mt-1 text-sm text-ink">
+            {stationData.showTimes[lang]}
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Quick links -->
+    <nav aria-labelledby="quick-a11y-links" class="mt-10 border-t border-rule pt-6">
+      <h2 id="quick-a11y-links" class="font-mono text-xs font-semibold uppercase tracking-widest text-muted">
+        {p.quickLinksHeading}
+      </h2>
+      <div class="mt-3 flex flex-wrap gap-3 font-mono text-xs">
+        <a
+          href={localizePath(lang, '/text/')}
+          class="inline-flex min-h-[40px] items-center rounded-sm bg-ink px-4 py-2 font-semibold text-paper hover:bg-signal transition-colors"
+        >
+          {p.openTextOnly} →
+        </a>
+        <a
+          href={localizePath(lang, '/podcast/')}
+          class="inline-flex min-h-[40px] items-center rounded-sm border border-rule bg-card px-4 py-2 font-semibold text-ink hover:border-ink"
+        >
+          {p.openPodcast} →
+        </a>
+        <a
+          href={localizePath(lang, '/standards/')}
+          class="inline-flex min-h-[40px] items-center rounded-sm border border-rule bg-card px-4 py-2 font-semibold text-ink hover:border-ink"
+        >
+          {p.openStandards} →
+        </a>
+      </div>
+    </nav>
+  </article>
+</BaseLayout>

@@ -1,0 +1,76 @@
+{
+  "Local": [
+    {
+      "outlet": "San Jose Spotlight",
+      "url": "https://sanjosespotlight.com/feed/"
+    },
+    {
+      "outlet": "The Mendocino Voice",
+      "url": "https://mendovoice.com/feed/"
+    },
+    {
+      "outlet": "Lost Coast Outpost",
+      "url": "https://lostcoastoutpost.com/feed/"
+    },
+    {
+      "outlet": "Redheaded Blackbelt",
+      "url": "https://kymkemp.com/feed/"
+    }
+  ],
+  "Regional": [
+    {
+      "outlet": "KQED",
+      "url": "https://ww2.kqed.org/news/feed/"
+    },
+    {
+      "outlet": "NBC Bay Area",
+      "url": "https://www.nbcbayarea.com/news/local/?rss=y"
+    },
+    {
+      "outlet": "Local News Matters",
+      "url": "https://localnewsmatters.org/feed/"
+    }
+  ],
+  "State": [
+    {
+      "outlet": "CalMatters",
+      "url": "https://calmatters.org/feed/"
+    },
+    {
+      "outlet": "LAist",
+      "url": "https://laist.com/index.rss"
+    }
+  ],
+  "National": [
+    {
+      "outlet": "NPR",
+      "url": "https://feeds.npr.org/1003/rss.xml"
+    },
+    {
+      "outlet": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+    },
+    {
+      "outlet": "CBS News",
+      "url": "https://www.cbsnews.com/latest/rss/us"
+    }
+  ],
+  "Global": [
+    {
+      "outlet": "BBC",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "outlet": "NPR",
+      "url": "https://feeds.npr.org/1004/rss.xml"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+    }
+  ]
+}

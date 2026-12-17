@@ -1,0 +1,285 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StoryCard from '../components/StoryCard.astro';
+import SectionWeatherCard from '../components/SectionWeatherCard.astro';
+import {
+  storiesData,
+  podcastData,
+  getStoriesBySection,
+  formatPacificDateTime,
+  type SectionInfo,
+} from '../lib/news';
+import { ALL_LANGS, LANG_META, UI_COPY, localizePath, type Lang } from '../lib/i18n';
+import { A11Y_COPY } from '../lib/accessibility-i18n';
+import { WEATHER_COPY } from '../lib/weather';
+
+interface Props {
+  section: SectionInfo;
+  lang?: Lang;
+}
+
+const { section, lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const a11y = A11Y_COPY[lang];
+const wxCopy = WEATHER_COPY[lang];
+const secCopy = copy.sections[section.slug];
+const stories = getStoriesBySection(section.slug);
+const categoryEpisode = podcastData.categoryEpisodes?.[section.slug] || null;
+const otherSections = storiesData.sections.filter((s) => s.slug !== section.slug);
+
+const tierFocusHighlights: Record<string, string[]> = {
+  local: ['San Jose & Santa Clara County', 'Ukiah & Mendocino County', 'Local Civic & Nonprofit Desks'],
+  regional: ['San Francisco & Peninsula', 'East Bay & Oakland', 'Sacramento & Northern California'],
+  state: ['California Legislature', 'Water, Energy & Housing', 'Statewide Public Policy'],
+  national: ['U.S. Policy & Courts', 'Independent & Public Desks', 'Verified Federal Records'],
+  global: ['World Diplomacy & Security', 'Community Homelands (MX · VN · PH · CN)', 'International Desks'],
+};
+const focusTags = tierFocusHighlights[section.slug] || [];
+---
+
+<BaseLayout
+  title={secCopy.name}
+  description={`${secCopy.name} (${secCopy.subtitle}) — ${secCopy.description}`}
+  activeNav={section.slug}
+  pathSuffix={`/${section.slug}/`}
+  lang={lang}
+>
+  <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-muted">
+    <ol class="flex items-center gap-2" role="list">
+      <li>
+        <a href={localizePath(lang, '/')} class="hover:text-signal hover:underline">
+          {copy.nav.front}
+        </a>
+      </li>
+      <li aria-hidden="true">/</li>
+      <li class="font-semibold text-ink" aria-current="page">{secCopy.name}</li>
+    </ol>
+  </nav>
+
+  <header class="double-rule-top pt-5 pb-6 border-b border-rule">
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+          {secCopy.subtitle}
+        </span>
+        <h1 class="mt-1.5 font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-ink">
+          {secCopy.name}
+        </h1>
+        <p class="mt-2.5 max-w-2xl text-base leading-relaxed text-muted">
+          {secCopy.description}
+        </p>
+      </div>
+
+      <div class="font-mono text-xs text-muted sm:text-right shrink-0">
+        <div class="font-semibold text-ink">
+          {copy.storyCount(stories.length)}
+        </div>
+        <time datetime={storiesData.generated_at} class="mt-0.5 block text-[11px]">
+          {copy.updatedLabel} {formatPacificDateTime(storiesData.generated_at, lang)}
+        </time>
+      </div>
+    </div>
+
+    <!-- Specific Focus Jump Bar & Category Language Switcher -->
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-rule/80 pt-3.5">
+      <div class="flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+        <a
+          href="#section-stories"
+          class="rounded-sm bg-ink px-2.5 py-1 font-semibold text-paper hover:bg-signal transition-colors"
+        >
+          {secCopy.name} ({stories.length})
+        </a>
+        <a
+          href="#section-weather-heading"
+          class="rounded-sm border border-rule bg-card px-2.5 py-1 text-ink hover:border-signal hover:text-signal transition-colors"
+        >
+          {wxCopy.tierWeatherLabel(secCopy.name)}
+        </a>
+        {categoryEpisode && (
+          <a
+            href="#section-podcast-heading"
+            class="rounded-sm border border-rule bg-card px-2.5 py-1 text-ink hover:border-signal hover:text-signal transition-colors"
+          >
+            {copy.nav.podcast}
+          </a>
+        )}
+        {focusTags.map((tag) => (
+          <span class="rounded-sm bg-subtle px-2 py-1 text-[10px] text-muted">
+            {tag}
+          </span>
+        ))}
+      </div>
+
+      <div class="flex flex-wrap items-center gap-1 font-mono text-[11px]" aria-label={`${secCopy.name} languages`}>
+        {ALL_LANGS.map((code) => (
+          <a
+            href={localizePath(code, `/${section.slug}/`)}
+            hreflang={LANG_META[code].hreflang}
+            aria-current={code === lang ? 'page' : undefined}
+            class:list={[
+              'rounded-sm border px-2 py-0.5 transition-colors',
+              code === lang
+                ? 'border-ink bg-ink font-semibold text-paper'
+                : 'border-rule bg-card text-ink hover:border-signal hover:text-signal',
+            ]}
+          >
+            {LANG_META[code].shortLabel}
+          </a>
+        ))}
+      </div>
+    </div>
+  </header>
+
+  <SectionWeatherCard tier={section.slug} lang={lang} />
+
+  {categoryEpisode && (
+    <section
+      aria-labelledby="section-podcast-heading"
+      class="mt-7 rounded-sm border border-ink bg-card p-5 sm:p-6"
+    >
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-signal">
+            KCXU 92.7 FM · Podcastfy Audio Briefing ({secCopy.name})
+          </span>
+          <h2 id="section-podcast-heading" class="mt-1 font-serif text-xl sm:text-2xl font-semibold text-ink">
+            {categoryEpisode.title}
+          </h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
+          {categoryEpisode.durationLabel && (
+            <span class="rounded-sm bg-subtle px-2 py-0.5 text-ink">{categoryEpisode.durationLabel}</span>
+          )}
+          <a
+            href={categoryEpisode.audioPath}
+            download
+            class="font-semibold text-signal hover:underline"
+          >
+            {copy.podcast.downloadMp3}
+          </a>
+          <a
+            href={`/podcast/${section.slug}.xml`}
+            class="font-semibold text-ink underline hover:text-signal"
+          >
+            {secCopy.name} RSS
+          </a>
+          {categoryEpisode.youtubeUrl && (
+            <a
+              href={categoryEpisode.youtubeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-signal underline"
+            >
+              YouTube ↗
+            </a>
+          )}
+        </div>
+      </div>
+
+      <p class="mt-2 text-xs text-muted">
+        {copy.podcast.aiDisclosureBody}
+      </p>
+
+      <div class="mt-4">
+        <audio
+          id={`section-audio-${categoryEpisode.guid}`}
+          controls
+          preload="metadata"
+          class="w-full"
+          aria-label={categoryEpisode.title}
+        >
+          <source src={categoryEpisode.audioPath} type="audio/mpeg" />
+          <a href={categoryEpisode.audioPath} class="underline text-signal">
+            {copy.podcast.downloadMp3}
+          </a>
+        </audio>
+      </div>
+
+      {categoryEpisode.transcript && categoryEpisode.transcript.length > 0 && (
+        <details class="mt-4 rounded-sm border border-rule bg-subtle/50 p-3.5">
+          <summary class="cursor-pointer font-mono text-xs font-semibold uppercase tracking-wider text-ink">
+            {a11y.podcastTranscriptTitle(categoryEpisode.transcript.length)}
+          </summary>
+          <ol class="mt-2.5 max-h-56 overflow-y-auto divide-y divide-rule/70 border-t border-rule pt-2 text-sm leading-relaxed text-ink">
+            {categoryEpisode.transcript.map((cue) => (
+              <li class="py-2 flex items-start gap-2.5">
+                <button
+                  type="button"
+                  data-audio-seek={cue.startSec}
+                  data-audio-target={`section-audio-${categoryEpisode.guid}`}
+                  class="shrink-0 rounded-sm border border-rule bg-card px-1.5 py-0.5 font-mono text-[11px] font-semibold text-signal hover:border-signal"
+                  aria-label={`Jump to ${cue.timestamp}`}
+                >
+                  {cue.timestamp}
+                </button>
+                <span>{cue.text}</span>
+              </li>
+            ))}
+          </ol>
+          {categoryEpisode.transcriptPath && (
+            <p class="mt-2 font-mono text-[11px]">
+              <a href={categoryEpisode.transcriptPath} download class="text-signal underline">
+                {a11y.transcriptDownload}
+              </a>
+            </p>
+          )}
+        </details>
+      )}
+    </section>
+  )}
+
+  <section id="section-stories" aria-label={`${secCopy.name} stories`} class="mt-8 scroll-mt-24">
+    {stories.length > 0 ? (
+      <div class="space-y-6">
+        {stories.map((story, idx) => (
+          <StoryCard
+            story={story}
+            lang={lang}
+            variant={idx === 0 ? 'lead' : 'standard'}
+            showTier={false}
+          />
+        ))}
+      </div>
+    ) : (
+      <div class="rounded-sm border border-dashed border-rule bg-subtle/50 p-8 text-center">
+        <h2 class="font-serif text-2xl font-semibold text-ink">
+          {secCopy.name}
+        </h2>
+        <p class="mt-2 max-w-xl mx-auto text-sm leading-relaxed text-muted">
+          {copy.noStoriesInTier(secCopy.name)}
+        </p>
+        <div class="mt-5">
+          <a
+            href={localizePath(lang, '/standards/')}
+            class="inline-flex items-center gap-1 font-mono text-xs font-semibold text-signal hover:underline"
+          >
+            {copy.standards.readFullStandards}
+          </a>
+        </div>
+      </div>
+    )}
+  </section>
+
+  <aside aria-label="Other categories" class="mt-14 border-t border-rule pt-8">
+    <h2 class="font-mono text-xs font-semibold uppercase tracking-widest text-muted">
+      {copy.storyPage.exploreOther}
+    </h2>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {otherSections.map((sec) => {
+        const otherCopy = copy.sections[sec.slug];
+        return (
+          <a
+            href={localizePath(lang, `/${sec.slug}/`)}
+            class="editorial-card block rounded-sm p-4 hover:border-ink"
+          >
+            <div class="flex items-center justify-between font-mono text-[11px]">
+              <span class="font-semibold uppercase tracking-wider text-signal">{otherCopy.name}</span>
+              <span class="text-muted">{copy.storyCount(sec.count)}</span>
+            </div>
+            <p class="mt-1.5 text-xs text-muted">{otherCopy.subtitle}</p>
+          </a>
+        );
+      })}
+    </div>
+  </aside>
+</BaseLayout>

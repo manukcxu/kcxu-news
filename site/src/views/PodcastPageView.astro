@@ -1,0 +1,476 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  ALL_SECTION_SLUGS,
+  podcastData,
+  stationData,
+  formatBriefingDate,
+} from '../lib/news';
+import { ALL_LANGS, LANG_META, UI_COPY, localizePath, type Lang } from '../lib/i18n';
+import { A11Y_COPY } from '../lib/accessibility-i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const a11y = A11Y_COPY[lang];
+const episodes = podcastData.episodes || [];
+const languageEpisodes = podcastData.languageEpisodes || ({} as Record<Lang, any>);
+const categoryEpisodes = podcastData.categoryEpisodes || ({} as Record<string, any>);
+const siteOrigin = stationData.links.news.replace(/\/+$/, '');
+const rssFullUrl = lang === 'en' ? (stationData.links.podcastRss || `${siteOrigin}/podcast.xml`) : `${siteOrigin}/${lang}/podcast.xml`;
+const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
+---
+
+<BaseLayout
+  title={copy.podcast.title}
+  description={copy.podcast.subtitle}
+  activeNav="podcast"
+  pathSuffix="/podcast/"
+  lang={lang}
+>
+  <article class="mx-auto max-w-4xl">
+    <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-muted">
+      <ol class="flex items-center gap-2" role="list">
+        <li>
+          <a href={localizePath(lang, '/')} class="hover:text-signal hover:underline">
+            {copy.nav.front}
+          </a>
+        </li>
+        <li aria-hidden="true">/</li>
+        <li class="font-semibold text-ink" aria-current="page">{copy.nav.podcast}</li>
+      </ol>
+    </nav>
+
+    <header class="double-rule-top pt-6 pb-8 border-b border-rule grid gap-6 md:grid-cols-12 md:items-center">
+      <div class="md:col-span-4">
+        <img
+          src={podcastData.coverPath}
+          alt="KCXU 92.7 FM News podcast cover artwork"
+          width="3000"
+          height="3000"
+          class="w-full max-w-[260px] mx-auto md:mx-0 aspect-square rounded-sm border border-ink shadow-sm"
+        />
+      </div>
+
+      <div class="md:col-span-8">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+          {copy.podcast.kicker}
+        </span>
+        <h1 class="mt-2 font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-ink">
+          {copy.podcast.title}
+        </h1>
+        <p class="mt-3 text-base leading-relaxed text-muted">
+          {copy.podcast.subtitle}
+        </p>
+
+        <div class="mt-5 flex flex-wrap items-center gap-3">
+          <a
+            href="/podcast.xml"
+            class="inline-flex items-center gap-2 rounded-sm bg-ink px-4 py-2.5 font-mono text-xs font-semibold text-paper hover:bg-signal transition-colors"
+          >
+            <span>{copy.podcast.subscribeRss}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          {stationData.links.applePodcasts && (
+            <a
+              href={stationData.links.applePodcasts}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 rounded-sm border border-rule bg-card px-3.5 py-2.5 font-mono text-xs font-semibold text-ink hover:border-ink"
+            >
+              Apple Podcasts ↗
+            </a>
+          )}
+
+          {stationData.links.spotify && (
+            <a
+              href={stationData.links.spotify}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 rounded-sm border border-rule bg-card px-3.5 py-2.5 font-mono text-xs font-semibold text-ink hover:border-ink"
+            >
+              Spotify ↗
+            </a>
+          )}
+
+          <a
+            href={stationData.links.listen}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 rounded-sm border border-signal bg-card px-3.5 py-2.5 font-mono text-xs font-semibold text-signal hover:bg-signal hover:text-paper transition-colors"
+          >
+            <span>{copy.podcast.listenLiveCta}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="mt-4 font-mono text-xs text-muted space-y-1">
+          <div>
+            <span class="font-semibold text-ink">{copy.podcast.rssFeedLabel}</span>{' '}
+            <code class="rounded-sm bg-subtle px-1.5 py-0.5 text-ink">{rssFullUrl}</code>
+          </div>
+          <div>
+            <span class="font-semibold text-ink">{copy.podcast.showTimesLabel}</span>{' '}
+            <span>{stationData.showTimes[lang]}</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- AI-Generated Narration Disclosure -->
+    <section
+      aria-labelledby="podcast-ai-disclosure"
+      class="mt-8 rounded-sm border border-ink bg-subtle/80 p-5"
+    >
+      <h2 id="podcast-ai-disclosure" class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
+        {copy.podcast.aiDisclosureTitle}
+      </h2>
+      <p class="mt-2 text-sm leading-relaxed text-ink/90">
+        {copy.podcast.aiDisclosureBody}
+      </p>
+      <p class="mt-2 font-mono text-xs text-muted">
+        {a11y.transcriptPodcastNote}
+      </p>
+    </section>
+
+    <!-- Episodes List -->
+    <section aria-labelledby="episodes-heading" class="mt-10">
+      <div class="flex items-baseline justify-between border-b border-ink pb-2">
+        <h2 id="episodes-heading" class="font-mono text-xs font-semibold uppercase tracking-widest text-ink">
+          {copy.podcast.episodesHeading(episodes.length)}
+        </h2>
+        <a href="/podcast.xml" class="font-mono text-[11px] font-semibold text-signal hover:underline">
+          /podcast.xml
+        </a>
+      </div>
+
+      {episodes.length > 0 ? (
+        <ol class="mt-5 space-y-5">
+          {episodes.map((ep) => (
+            <li class="rounded-sm border border-rule bg-card p-5 sm:p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-muted">
+                <time datetime={ep.pubDateIso}>{formatBriefingDate(ep.date, lang)}</time>
+                <div class="flex items-center gap-3">
+                  {ep.durationLabel && <span>{ep.durationLabel}</span>}
+                  <a
+                    href={ep.audioPath}
+                    download
+                    class="font-semibold text-signal hover:underline"
+                  >
+                    {copy.podcast.downloadMp3}
+                  </a>
+                  {ep.youtubeUrl && (
+                    <a
+                      href={ep.youtubeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="font-semibold text-signal underline"
+                    >
+                      YouTube ↗
+                    </a>
+                  )}
+                </div>
+              </div>
+
+              <h3 class="mt-2 font-serif text-xl sm:text-2xl font-semibold text-ink">
+                {ep.title}
+              </h3>
+
+              <p class="mt-2 text-sm leading-relaxed text-muted">{ep.summary}</p>
+
+              <div class="mt-4">
+                <audio
+                  id={`podcast-audio-${ep.guid}`}
+                  controls
+                  preload="metadata"
+                  class="w-full"
+                  aria-label={ep.title}
+                >
+                  <source src={ep.audioPath} type="audio/mpeg" />
+                  <a href={ep.audioPath} class="underline text-signal">
+                    {copy.podcast.downloadMp3}
+                  </a>
+                </audio>
+              </div>
+
+              <!-- Full Text Transcript for Deaf & Hard of Hearing Listeners -->
+              <div class="mt-4 rounded-sm border border-rule bg-subtle/50 p-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 class="font-mono text-xs font-semibold uppercase tracking-wider text-ink">
+                    {ep.transcript && ep.transcript.length > 0
+                      ? a11y.podcastTranscriptTitle(ep.transcript.length)
+                      : a11y.transcriptHeading}
+                  </h4>
+                  {ep.transcriptPath && (
+                    <a
+                      href={ep.transcriptPath}
+                      download
+                      class="font-mono text-[11px] font-semibold text-signal underline hover:text-signal-dark"
+                    >
+                      {a11y.transcriptDownload}
+                    </a>
+                  )}
+                </div>
+
+                {ep.transcript && ep.transcript.length > 0 ? (
+                  <details class="mt-2.5" open>
+                    <summary class="cursor-pointer font-mono text-[11px] font-medium text-muted hover:text-ink">
+                      {copy.briefing.toggle}
+                    </summary>
+                    <ol class="mt-2.5 max-h-64 overflow-y-auto divide-y divide-rule/70 border-t border-rule pt-2 text-sm leading-relaxed text-ink">
+                      {ep.transcript.map((cue) => (
+                        <li class="py-2 flex items-start gap-2.5">
+                          <button
+                            type="button"
+                            data-audio-seek={cue.startSec}
+                            data-audio-target={`podcast-audio-${ep.guid}`}
+                            class="shrink-0 rounded-sm border border-rule bg-card px-1.5 py-0.5 font-mono text-[11px] font-semibold text-signal hover:border-signal"
+                            aria-label={`Jump to ${cue.timestamp}`}
+                          >
+                            {cue.timestamp}
+                          </button>
+                          <span>{cue.text}</span>
+                        </li>
+                      ))}
+                    </ol>
+                  </details>
+                ) : ep.transcriptText ? (
+                  <p class="mt-2 text-sm leading-relaxed text-ink whitespace-pre-line">
+                    {ep.transcriptText}
+                  </p>
+                ) : (
+                  <p class="mt-2 text-xs leading-relaxed text-muted">
+                    {a11y.transcriptNotAvailable}
+                  </p>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <div class="mt-5 rounded-sm border border-dashed border-rule bg-subtle/40 p-7 text-center">
+          <p class="text-sm leading-relaxed text-muted max-w-xl mx-auto">
+            {copy.podcast.noEpisodes}
+          </p>
+          <div class="mt-4">
+            <a
+              href={localizePath(lang, '/standards/')}
+              class="font-mono text-xs font-semibold text-signal hover:underline"
+            >
+              {copy.standards.readFullStandards}
+            </a>
+          </div>
+        </div>
+      )}
+    </section>
+    <!-- Five Santa Clara County (kcxu.live) Language Audio Editions -->
+    <section aria-labelledby="language-podcasts-heading" class="mt-12">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-ink pb-2">
+        <h2
+          id="language-podcasts-heading"
+          class="font-mono text-xs font-semibold uppercase tracking-widest text-ink"
+        >
+          Santa Clara County Languages (kcxu.live) · Audio &amp; Transcripts
+        </h2>
+        <span class="font-mono text-[11px] text-muted">EN · ES · VI · 中文 · TL</span>
+      </div>
+
+      <div class="mt-5 grid gap-4 md:grid-cols-2">
+        {ALL_LANGS.map((code) => {
+          const meta = LANG_META[code];
+          const lEp = languageEpisodes[code] || null;
+          const rssHref = code === 'en' ? '/podcast.xml' : `/${code}/podcast.xml`;
+          return (
+            <div class="rounded-sm border border-rule bg-card p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 font-mono text-[11px]">
+                  <a
+                    href={localizePath(code, '/')}
+                    hreflang={meta.hreflang}
+                    lang={meta.htmlLang}
+                    class="font-semibold uppercase tracking-widest text-signal hover:underline"
+                  >
+                    {meta.shortLabel} · {meta.nativeName}
+                  </a>
+                  <a href={rssHref} class="text-muted underline hover:text-ink">
+                    {rssHref}
+                  </a>
+                </div>
+                {lEp ? (
+                  <>
+                    <h3 class="mt-2 font-serif text-lg font-semibold text-ink" lang={meta.htmlLang}>
+                      {lEp.title}
+                    </h3>
+                    <div class="mt-3">
+                      <audio
+                        id={`lang-audio-${lEp.guid}`}
+                        controls
+                        preload="metadata"
+                        class="w-full"
+                        aria-label={lEp.title}
+                      >
+                        <source src={lEp.audioPath} type="audio/mpeg" />
+                        <a href={lEp.audioPath} class="underline text-signal">
+                          {copy.podcast.downloadMp3}
+                        </a>
+                      </audio>
+                    </div>
+                    <div class="mt-3 flex flex-wrap items-center gap-3 font-mono text-[11px]">
+                      {lEp.durationLabel && <span class="text-muted">{lEp.durationLabel}</span>}
+                      <a href={lEp.audioPath} download class="font-semibold text-signal hover:underline">
+                        {copy.podcast.downloadMp3}
+                      </a>
+                      {lEp.transcriptPath && (
+                        <a href={lEp.transcriptPath} download class="text-ink underline hover:text-signal">
+                          {a11y.transcriptDownload}
+                        </a>
+                      )}
+                    </div>
+                  </>
+                ) : (
+                  <p class="mt-3 text-xs text-muted">{copy.podcast.noEpisodes}</p>
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+
+    <!-- Category Podcasts (Local, Regional, State, National, Global) -->
+    <section aria-labelledby="category-podcasts-heading" class="mt-12">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-ink pb-2">
+        <h2
+          id="category-podcasts-heading"
+          class="font-mono text-xs font-semibold uppercase tracking-widest text-ink"
+        >
+          Category Briefings · Local, Regional, State, National &amp; Global
+        </h2>
+        <span class="font-mono text-[11px] text-muted">Podcastfy Two-Host Audio</span>
+      </div>
+
+      <div class="mt-5 grid gap-4 md:grid-cols-2">
+        {ALL_SECTION_SLUGS.map((slug) => {
+          const secCopy = copy.sections[slug];
+          const catEp = categoryEpisodes[slug] || null;
+          return (
+            <div class="rounded-sm border border-rule bg-card p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 font-mono text-[11px]">
+                  <a
+                    href={localizePath(lang, `/${slug}/`)}
+                    class="font-semibold uppercase tracking-widest text-signal hover:underline"
+                  >
+                    {secCopy.name}
+                  </a>
+                  <a
+                    href={`/podcast/${slug}.xml`}
+                    class="text-muted underline hover:text-ink"
+                  >
+                    /podcast/{slug}.xml
+                  </a>
+                </div>
+                <p class="mt-1 text-xs text-muted">{secCopy.subtitle}</p>
+
+                {catEp ? (
+                  <>
+                    <h3 class="mt-2 font-serif text-lg font-semibold text-ink">{catEp.title}</h3>
+                    <div class="mt-3">
+                      <audio
+                        id={`cat-audio-${catEp.guid}`}
+                        controls
+                        preload="metadata"
+                        class="w-full"
+                        aria-label={catEp.title}
+                      >
+                        <source src={catEp.audioPath} type="audio/mpeg" />
+                        <a href={catEp.audioPath} class="underline text-signal">
+                          {copy.podcast.downloadMp3}
+                        </a>
+                      </audio>
+                    </div>
+                    <div class="mt-3 flex flex-wrap items-center gap-3 font-mono text-[11px]">
+                      {catEp.durationLabel && <span class="text-muted">{catEp.durationLabel}</span>}
+                      <a href={catEp.audioPath} download class="font-semibold text-signal hover:underline">
+                        {copy.podcast.downloadMp3}
+                      </a>
+                      {catEp.transcriptPath && (
+                        <a href={catEp.transcriptPath} download class="text-ink underline hover:text-signal">
+                          {a11y.transcriptDownload}
+                        </a>
+                      )}
+                      {catEp.youtubeUrl && (
+                        <a
+                          href={catEp.youtubeUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="font-semibold text-signal underline"
+                        >
+                          YouTube ↗
+                        </a>
+                      )}
+                    </div>
+                  </>
+                ) : (
+                  <p class="mt-3 text-xs text-muted">
+                    {copy.noStoriesInTier(secCopy.name)}
+                  </p>
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+
+    <!-- Broadcast Syndication for Radio.co (KCXU 92.7 FM & kcxu.fm) -->
+    <section
+      aria-labelledby="radioco-feed-heading"
+      class="mt-10 rounded-sm border border-rule bg-subtle/75 p-5 sm:p-6"
+    >
+      <h2
+        id="radioco-feed-heading"
+        class="font-mono text-xs font-semibold uppercase tracking-widest text-signal"
+      >
+        On-Air Radio.co &amp; kcxu.fm Audio Feed
+      </h2>
+      <p class="mt-2 text-sm leading-relaxed text-ink/90">
+        Direct, non-redirecting MP3 endpoint normalized to -16 LUFS for automated airing via Radio.co
+        <strong>Media → News → Bulletin Builder</strong> on <strong>KCXU 92.7 FM</strong> and digitally on{' '}
+        <a href={stationData.links.station} target="_blank" rel="noopener noreferrer" class="underline hover:text-signal">
+          kcxu.fm
+        </a>:
+      </p>
+      <div class="mt-3 font-mono text-xs space-y-1.5">
+        <div>
+          <span class="font-semibold text-ink">English (Radio.co Main):</span>{' '}
+          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{radioCoDirectMp3}</code>
+        </div>
+        <div>
+          <span class="font-semibold text-ink">Español:</span>{' '}
+          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-es.mp3`}</code>
+        </div>
+        <div>
+          <span class="font-semibold text-ink">Tiếng Việt:</span>{' '}
+          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-vi.mp3`}</code>
+        </div>
+        <div>
+          <span class="font-semibold text-ink">中文:</span>{' '}
+          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-zh.mp3`}</code>
+        </div>
+        <div>
+          <span class="font-semibold text-ink">Tagalog:</span>{' '}
+          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-tl.mp3`}</code>
+        </div>
+        <div class="pt-1">
+          <span class="font-semibold text-ink">Podcast RSS:</span>{' '}
+          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{rssFullUrl}</code>
+        </div>
+      </div>
+    </section>
+  </article>
+</BaseLayout>

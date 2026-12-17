@@ -1,0 +1,28 @@
+{
+  "updated_at": "2026-12-16T22:42:32.626Z",
+  "notebook_id": "notebook:mjtnq1pqvs9o4a3zroqn",
+  "notebook_name": "kcxu.news",
+  "pushed": {
+    "2026-12-16::local-willow-glen-wins-state-football-title-4a987a": {
+      "source_id": "source:dgv7xzvauft952jfki9k",
+      "title": "[Local] Willow Glen wins state football title (2026-12-16)",
+      "tier": "Local",
+      "slug": "local-willow-glen-wins-state-football-title-4a987a",
+      "pushed_at": "2026-12-16T22:42:28.327Z"
+    },
+    "2026-12-16::national-g20-declaration-omits-ukraine-war-9d583a": {
+      "source_id": "source:sxamq3f7oqh843o6v33y",
+      "title": "[National] G20 declaration omits Ukraine war (2026-12-16)",
+      "tier": "National",
+      "slug": "national-g20-declaration-omits-ukraine-war-9d583a",
+      "pushed_at": "2026-12-16T22:42:29.843Z"
+    },
+    "2026-12-16::global-russia-ukraine-begin-mass-prisoner-exchange-106d6f": {
+      "source_id": "source:w3k3x4spq6hd7cvbs45k",
+      "title": "[Global] Russia, Ukraine begin mass prisoner exchange (2026-12-16)",
+      "tier": "Global",
+      "slug": "global-russia-ukraine-begin-mass-prisoner-exchange-106d6f",
+      "pushed_at": "2026-12-16T22:42:31.317Z"
+    }
+  }
+}

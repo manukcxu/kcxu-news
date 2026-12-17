@@ -1,0 +1,536 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StoryCard from '../components/StoryCard.astro';
+import SourceBadge from '../components/SourceBadge.astro';
+import BriefingPlayer from '../components/BriefingPlayer.astro';
+import WeatherStrip from '../components/WeatherStrip.astro';
+import OrbitalCategoryWheel from '../components/OrbitalCategoryWheel.astro';
+import {
+  storiesData,
+  briefingData,
+  podcastData,
+  pickLeadStory,
+  getStoriesBySection,
+  getLocalizedStory,
+  formatPacificDate,
+  formatPacificDateTime,
+} from '../lib/news';
+import { LANG_META, UI_COPY, localizePath, type Lang } from '../lib/i18n';
+import { A11Y_COPY } from '../lib/accessibility-i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'en' } = Astro.props;
+const copy = UI_COPY[lang];
+const a11y = A11Y_COPY[lang];
+const langMeta = LANG_META[lang];
+const allStories = storiesData.stories;
+const leadStory = pickLeadStory(allStories);
+const leadLocalized = leadStory ? getLocalizedStory(leadStory, lang) : null;
+const leadPlain = leadStory?.plain || null;
+const topAudioEpisode = podcastData.languageEpisodes?.[lang] || podcastData.episodes?.[0] || null;
+---
+
+<BaseLayout
+  title="Kcxu.news"
+  description={copy.mastheadTagline + ' KCXU 92.7 FM.'}
+  activeNav="front"
+  pathSuffix="/"
+  lang={lang}
+>
+  <!-- Frameless Full-Bleed Top-News Video + Sacred-Geometry Mandala Hero -->
+  <OrbitalCategoryWheel slot="hero" lang={lang} />
+
+  <!-- Top Edition Signal Strip & Five-Category Jump Bar -->
+  <section
+    aria-label="Edition summary"
+    class="mb-7 flex flex-wrap items-center justify-between gap-3 border-b border-rule pb-4"
+  >
+    <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-xs text-muted">
+      <span class="font-semibold uppercase tracking-widest text-ink">{copy.topDispatch}</span>
+      <span aria-hidden="true" class="text-rule">/</span>
+      <span>{allStories.length} {copy.curatedStories}</span>
+      <span aria-hidden="true" class="text-rule">·</span>
+      <a
+        href={localizePath(lang, '/standards/')}
+        class="text-verified-ink font-medium hover:underline"
+      >
+        {copy.proofPercentBadge}
+      </a>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+      <span class="text-muted uppercase tracking-wider mr-1">{copy.jumpTo}</span>
+      {storiesData.sections.map((sec) => (
+        <a
+          href={`#section-${sec.slug}`}
+          class="rounded-sm border border-rule bg-card px-2 py-0.5 text-ink hover:border-signal hover:text-signal transition-colors"
+        >
+          {copy.sections[sec.slug].name} ({sec.count})
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Top News Audio Briefing in Active Language (with Full Timestamped Transcript) -->
+  {topAudioEpisode && (
+    <section
+      aria-labelledby="top-audio-heading"
+      class="mb-7 rounded-sm border border-ink bg-card p-4 sm:p-5"
+    >
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 rounded-sm bg-signal px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-paper">
+            <span class="h-1.5 w-1.5 rounded-full bg-paper" aria-hidden="true"></span>
+            <span>{langMeta.nativeName} Audio</span>
+          </span>
+          <h2 id="top-audio-heading" class="font-serif text-lg sm:text-xl font-semibold text-ink">
+            {topAudioEpisode.title}
+          </h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 font-mono text-[11px]">
+          {topAudioEpisode.durationLabel && (
+            <span class="rounded-sm bg-subtle px-2 py-0.5 text-ink">{topAudioEpisode.durationLabel}</span>
+          )}
+          <a href={topAudioEpisode.audioPath} download class="font-semibold text-signal hover:underline">
+            {copy.podcast.downloadMp3}
+          </a>
+          <a
+            href={localizePath(lang, '/podcast/')}
+            class="font-semibold text-ink underline hover:text-signal"
+          >
+            {copy.nav.podcast} →
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-3">
+        <audio
+          id={`front-audio-${topAudioEpisode.guid}`}
+          controls
+          preload="metadata"
+          class="w-full"
+          aria-label={topAudioEpisode.title}
+        >
+          <source src={topAudioEpisode.audioPath} type="audio/mpeg" />
+          <a href={topAudioEpisode.audioPath} class="underline text-signal">
+            {copy.podcast.downloadMp3}
+          </a>
+        </audio>
+      </div>
+
+      {topAudioEpisode.transcript && topAudioEpisode.transcript.length > 0 && (
+        <details class="mt-3 rounded-sm border border-rule bg-subtle/50 px-3.5 py-2.5">
+          <summary class="cursor-pointer font-mono text-[11px] font-semibold uppercase tracking-wider text-ink">
+            {a11y.podcastTranscriptTitle(topAudioEpisode.transcript.length)}
+          </summary>
+          <ol class="mt-2.5 max-h-56 overflow-y-auto divide-y divide-rule/70 border-t border-rule pt-2 text-sm leading-relaxed text-ink">
+            {topAudioEpisode.transcript.map((cue) => (
+              <li class="py-2 flex items-start gap-2.5">
+                <button
+                  type="button"
+                  data-audio-seek={cue.startSec}
+                  data-audio-target={`front-audio-${topAudioEpisode.guid}`}
+                  class="shrink-0 rounded-sm border border-rule bg-card px-1.5 py-0.5 font-mono text-[11px] font-semibold text-signal hover:border-signal"
+                  aria-label={`Jump to ${cue.timestamp}`}
+                >
+                  {cue.timestamp}
+                </button>
+                <span>{cue.text}</span>
+              </li>
+            ))}
+          </ol>
+          {topAudioEpisode.transcriptPath && (
+            <p class="mt-2 font-mono text-[11px]">
+              <a href={topAudioEpisode.transcriptPath} download class="text-signal underline">
+                {a11y.transcriptDownload}
+              </a>
+            </p>
+          )}
+        </details>
+      )}
+    </section>
+  )}
+
+  <!-- Above-the-Fold Lead Story & Rundown OR Honest Empty State -->
+  {leadStory && leadLocalized ? (
+    <section aria-label="Lead story and edition rundown" class="grid gap-6 lg:grid-cols-12 lg:items-start">
+      <!-- Primary Lead Story (8 cols) -->
+      <article class="lg:col-span-8 editorial-card rounded-sm border-t-[3px] border-t-ink p-6 sm:p-8">
+        <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
+          <a
+            href={localizePath(lang, `/${leadStory.section_slug}/`)}
+            class="font-mono text-xs font-semibold uppercase tracking-widest text-signal hover:underline"
+          >
+            {copy.leadPrefix} · {copy.sections[leadStory.section_slug].name}
+          </a>
+          <SourceBadge
+            publisherCount={leadStory.publisher_count || leadStory.sources.length}
+            lang={lang}
+          />
+          <time datetime={leadStory.published_at} class="font-mono text-[11px] text-muted">
+            {formatPacificDateTime(leadStory.published_at, lang)}
+          </time>
+        </div>
+
+        <!-- PRIMARY SOURCES FIRST (above headline and summary) -->
+        <div
+          class="mt-3.5 rounded-sm border border-rule bg-subtle/80 px-3.5 py-2.5"
+          aria-label={copy.sourcesFirstLabel}
+        >
+          <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 text-xs">
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-signal">
+              {copy.originalSources}
+            </span>
+            {leadStory.sources.map((src) => (
+              <a
+                href={src.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-baseline gap-1 font-semibold text-ink underline decoration-signal/60 underline-offset-2 hover:text-signal hover:decoration-signal"
+              >
+                <span>{src.outlet}</span>
+                <span class="font-mono text-[10px] font-normal text-muted">
+                  ({formatPacificDate(src.published, lang)})
+                </span>
+                <span aria-hidden="true" class="text-[10px]">↗</span>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <h1 class="mt-4 font-serif text-3xl font-semibold leading-[1.12] tracking-tight text-ink sm:text-[2.5rem]">
+          <a
+            href={localizePath(lang, `/story/${leadStory.slug}/`)}
+            class="editorial-link text-ink hover:text-signal"
+          >
+            {leadLocalized.headline}
+          </a>
+        </h1>
+
+        {leadLocalized.missingTranslation && (
+          <p class="mt-2.5 font-mono text-[11px] text-caution-ink bg-caution-bg border border-caution-border rounded-sm px-2.5 py-1">
+            {copy.missingStoryTranslation}
+          </p>
+        )}
+
+        {leadPlain ? (
+          <>
+            <p
+              data-reading-standard
+              class="mt-4 text-base sm:text-[1.0625rem] leading-relaxed text-ink/90"
+            >
+              {leadLocalized.summary}
+            </p>
+            <div
+              data-reading-plain
+              class="mt-4 rounded-sm border border-verified-border bg-verified-bg/60 p-4"
+            >
+              <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-verified-ink">
+                {a11y.plainBadge}
+              </span>
+              {leadPlain.headline && leadPlain.headline !== leadStory.headline && (
+                <p class="mt-1.5 font-serif text-lg font-semibold text-ink">{leadPlain.headline}</p>
+              )}
+              <p class="mt-1.5 text-base leading-relaxed text-ink">{leadPlain.summary}</p>
+            </div>
+          </>
+        ) : (
+          <>
+            <p class="mt-4 text-base sm:text-[1.0625rem] leading-relaxed text-ink/90">
+              {leadLocalized.summary}
+            </p>
+            <p data-plain-empty-notice class="mt-2 font-mono text-[11px] text-muted">
+              {a11y.plainNotAvailableStory}
+            </p>
+          </>
+        )}
+
+        {leadStory.facts.length > 2 && (
+          <div class="mt-6 rounded-sm border border-rule/90 bg-subtle/55 p-4 sm:p-5">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-mono text-[11px] font-semibold uppercase tracking-widest text-ink">
+                {copy.furtherFacts(leadStory.facts.length)}
+              </h2>
+              <a
+                href={localizePath(lang, `/story/${leadStory.slug}/`)}
+                class="font-mono text-[11px] font-semibold text-signal hover:underline"
+              >
+                {copy.allFactsLink(leadStory.facts.length)}
+              </a>
+            </div>
+            <ul class="mt-3 space-y-2.5 text-sm leading-relaxed text-ink/90">
+              {leadStory.facts.slice(2, 5).map((fact) => (
+                <li class="flex gap-2.5">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-signal" aria-hidden="true"></span>
+                  <span>{fact}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-4">
+          <span class="font-mono text-[11px] text-muted">
+            {copy.factsCount(leadStory.facts.length)} · {copy.outletsCount(leadStory.sources.length)}
+          </span>
+          <a
+            href={localizePath(lang, `/story/${leadStory.slug}/`)}
+            class="inline-flex items-center gap-1.5 rounded-sm bg-ink px-3.5 py-2 font-mono text-xs font-medium text-paper hover:bg-signal transition-colors"
+          >
+            <span>{copy.readFullStory}</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Right Column: Broadcast Rundown Rail (4 cols) -->
+      <aside
+        aria-labelledby="rundown-heading"
+        class="lg:col-span-4 rounded-sm border border-rule bg-card p-5 sm:p-6"
+      >
+        <div class="flex items-center justify-between border-b border-ink pb-2.5">
+          <h2
+            id="rundown-heading"
+            class="font-mono text-xs font-semibold uppercase tracking-widest text-ink"
+          >
+            {copy.editionRundown}
+          </h2>
+          <span class="font-mono text-[11px] text-muted">92.7 FM</span>
+        </div>
+
+        <ol class="mt-2 divide-y divide-rule/80">
+          {allStories.map((story, idx) => {
+            const loc = getLocalizedStory(story, lang);
+            return (
+              <li
+                class="rundown-item border-l-2 border-l-transparent pl-3 pr-1 py-3.5 transition-colors"
+                data-rundown-tier={story.section_slug}
+              >
+                <div class="flex items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-wider">
+                  <span class="font-semibold text-signal">
+                    {String(idx + 1).padStart(2, '0')} · {copy.sections[story.section_slug].name}
+                  </span>
+                  <span class="font-medium text-verified-ink">
+                    {copy.outletsCount(story.sources.length)}
+                  </span>
+                </div>
+                <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 font-mono text-[10px]">
+                  {story.sources.map((s) => (
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="font-semibold text-muted underline decoration-rule hover:text-signal"
+                    >
+                      {s.outlet} ↗
+                    </a>
+                  ))}
+                </div>
+                <a
+                  href={localizePath(lang, `/story/${story.slug}/`)}
+                  class="mt-1.5 block font-serif text-[1.02rem] font-semibold leading-snug text-ink hover:text-signal transition-colors"
+                >
+                  {loc.headline}
+                </a>
+                <div class="mt-1 font-mono text-[10px] text-muted">
+                  <time datetime={story.published_at}>{formatPacificDate(story.published_at, lang)}</time>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+
+        {briefingData.available && (
+          <div class="mt-4 border-t border-rule pt-4">
+            <a
+              href="#briefing-heading"
+              class="flex items-center justify-between rounded-sm bg-broadcast px-3.5 py-2.5 font-mono text-xs font-medium text-paper hover:bg-signal transition-colors"
+            >
+              <span class="inline-flex items-center gap-2">
+                <span aria-hidden="true">▶</span>
+                <span>{copy.watchDailyBriefing}</span>
+              </span>
+              {briefingData.durationLabel && (
+                <span class="text-paper/75">{briefingData.durationLabel}</span>
+              )}
+            </a>
+          </div>
+        )}
+      </aside>
+    </section>
+  ) : (
+    <!-- Honest Empty State when proof check or two-desk sign-off has not passed -->
+    <section
+      aria-labelledby="empty-edition-heading"
+      class="rounded-sm border-2 border-ink bg-card p-7 sm:p-10"
+    >
+      <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-widest text-signal">
+        <span class="signal-dot" aria-hidden="true"></span>
+        <span>{copy.emptyEditionPendingLabel}</span>
+      </div>
+      <h1
+        id="empty-edition-heading"
+        class="mt-3 font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-ink leading-tight"
+      >
+        {copy.emptyEditionTitle}
+      </h1>
+      <p class="mt-3 max-w-3xl text-base leading-relaxed text-muted">
+        {copy.emptyEditionBody}
+      </p>
+      <p
+        data-plain-empty-notice
+        class="mt-3 max-w-3xl rounded-sm border border-verified-border bg-verified-bg/60 px-3.5 py-2 font-mono text-xs text-verified-ink"
+      >
+        {a11y.plainActiveNoticeEmpty}
+      </p>
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <a
+          href={localizePath(lang, '/standards/')}
+          class="inline-flex items-center gap-1.5 rounded-sm bg-ink px-4 py-2.5 font-mono text-xs font-medium text-paper hover:bg-signal transition-colors"
+        >
+          {copy.emptyEditionCta}
+        </a>
+        <a
+          href={localizePath(lang, '/podcast/')}
+          class="inline-flex items-center gap-1.5 rounded-sm border border-rule bg-subtle px-4 py-2.5 font-mono text-xs font-medium text-ink hover:border-ink transition-colors"
+        >
+          {copy.nav.podcast}
+        </a>
+        <a
+          href={localizePath(lang, '/links/')}
+          class="inline-flex items-center gap-1.5 rounded-sm border border-rule bg-subtle px-4 py-2.5 font-mono text-xs font-medium text-ink hover:border-ink transition-colors"
+        >
+          {copy.nav.links}
+        </a>
+      </div>
+    </section>
+  )}
+
+  <!-- Daily Video Briefing Player (only rendered when approved MP4 exists in ../output/) -->
+  <BriefingPlayer lang={lang} />
+
+  <!-- Live Visual & Animated Weather Desk (Local → Regional → State → National → Global) -->
+  <div class="mt-9">
+    <WeatherStrip lang={lang} />
+  </div>
+
+  <!-- Five-Category Curated Coverage Sections -->
+  <div class="mt-12 space-y-12">
+    {storiesData.sections.map((section) => {
+      const sectionStories = getStoriesBySection(section.slug);
+      const secCopy = copy.sections[section.slug];
+      return (
+        <section
+          id={`section-${section.slug}`}
+          data-tier-band={section.slug}
+          aria-labelledby={`heading-${section.slug}`}
+          class="scroll-mt-20"
+        >
+          <div class="double-rule-top pt-4 pb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <div class="flex items-center gap-2.5">
+                <h2
+                  id={`heading-${section.slug}`}
+                  class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-ink"
+                >
+                  {secCopy.name}
+                </h2>
+                <span class="rounded-sm bg-subtle px-2 py-0.5 font-mono text-[11px] font-medium text-muted">
+                  {copy.storyCount(section.count)}
+                </span>
+              </div>
+              <p class="mt-1 font-mono text-xs text-muted">{secCopy.subtitle}</p>
+            </div>
+
+            <a
+              href={localizePath(lang, `/${section.slug}/`)}
+              class="inline-flex items-center gap-1 font-mono text-xs font-semibold uppercase tracking-wider text-signal hover:text-signal-dark"
+            >
+              <span>{copy.allSectionCoverage(secCopy.name)}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          {sectionStories.length > 0 ? (
+            <div
+              class:list={[
+                'grid gap-5',
+                sectionStories.length >= 2 ? 'md:grid-cols-2' : 'grid-cols-1',
+              ]}
+            >
+              {sectionStories.map((story) => (
+                <StoryCard story={story} lang={lang} variant="standard" showTier={false} />
+              ))}
+            </div>
+          ) : (
+            <div class="rounded-sm border border-dashed border-rule bg-subtle/40 px-5 py-6 text-sm text-muted">
+              {copy.noStoriesInTier(secCopy.name)}
+            </div>
+          )}
+        </section>
+      );
+    })}
+  </div>
+
+  <!-- Editorial Standards & Proof Transparency Strip -->
+  <section
+    aria-labelledby="standards-heading"
+    class="mt-14 rounded-sm border border-rule bg-subtle/75 p-6 sm:p-8"
+    data-reveal
+  >
+    <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between border-b border-rule pb-4">
+      <div>
+        <span class="font-mono text-[11px] font-semibold uppercase tracking-widest text-signal">
+          {copy.standards.kicker}
+        </span>
+        <h2 id="standards-heading" class="mt-1 font-serif text-2xl font-semibold text-ink">
+          {copy.standards.heading}
+        </h2>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 font-mono text-xs">
+        <a
+          href={localizePath(lang, '/standards/')}
+          class="font-semibold text-ink underline decoration-signal underline-offset-4 hover:text-signal"
+        >
+          {copy.standards.readFullStandards}
+        </a>
+        <a
+          href={localizePath(lang, '/about/')}
+          class="font-semibold text-muted hover:text-ink underline decoration-rule underline-offset-4"
+        >
+          {copy.standards.readAbout}
+        </a>
+        <a
+          href={localizePath(lang, '/corrections/')}
+          class="font-semibold text-muted hover:text-ink underline decoration-rule underline-offset-4"
+        >
+          {copy.standards.correctionsLog}
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-5 grid gap-6 md:grid-cols-3">
+      <div>
+        <h3 class="font-mono text-xs font-semibold uppercase tracking-wider text-ink">
+          {copy.standards.p1Title}
+        </h3>
+        <p class="mt-2 text-sm leading-relaxed text-muted">{copy.standards.p1Body}</p>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs font-semibold uppercase tracking-wider text-ink">
+          {copy.standards.p2Title}
+        </h3>
+        <p class="mt-2 text-sm leading-relaxed text-muted">{copy.standards.p2Body}</p>
+      </div>
+      <div>
+        <h3 class="font-mono text-xs font-semibold uppercase tracking-wider text-ink">
+          {copy.standards.p3Title}
+        </h3>
+        <p class="mt-2 text-sm leading-relaxed text-muted">{copy.standards.p3Body}</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
