@@ -56,7 +56,7 @@ const LANG_CONFIGS = {
     code: 'vi',
     locale: 'vi-VN',
     nativeName: 'Tiếng Việt',
-    voices: ['vi-VN-HoaiMyNeural', 'vi-VN-NamMinhNeural'],
+    voices: ['en-US-AvaMultilingualNeural', 'en-US-BrianMultilingualNeural'],
     speakers: ['Biên tập viên 1', 'Biên tập viên 2'],
     tierNames: { Local: 'Địa phương', Regional: 'Khu vực', State: 'Tiểu bang', National: 'Quốc gia', Global: 'Thế giới' },
     title: (date) => `KCXU 92.7 FM Tin Tức (Tiếng Việt) — ${date}`,
@@ -121,12 +121,21 @@ function formatDurationClock(totalSeconds) {
   return `${mins}:${String(secs).padStart(2, '0')}`;
 }
 
-function formatOutlets(sources) {
+const LANG_CONJUNCTION = {
+  en: 'and',
+  es: 'y',
+  vi: 'và',
+  zh: '和',
+  tl: 'at',
+};
+
+function formatOutlets(sources, langCode = 'en') {
   const names = Array.from(new Set((sources || []).map((s) => s.outlet).filter(Boolean)));
+  const conj = LANG_CONJUNCTION[langCode] || 'and';
   if (names.length === 0) return 'independent news outlets';
   if (names.length === 1) return names[0];
-  if (names.length === 2) return `${names[0]} & ${names[1]}`;
-  return `${names.slice(0, -1).join(', ')}, & ${names[names.length - 1]}`;
+  if (names.length === 2) return `${names[0]} ${conj} ${names[1]}`;
+  return `${names.slice(0, -1).join(', ')}, ${conj} ${names[names.length - 1]}`;
 }
 
 /**
@@ -146,7 +155,7 @@ function buildLocalizedTurns({ langCode, dateStr, stories, scopeLabel = null }) 
   const turns = [{ speaker: spk1, voice: voice1, text: introText }];
 
   stories.forEach((story, idx) => {
-    const outlets = formatOutlets(story.sources);
+    const outlets = formatOutlets(story.sources, langCode);
     const tierName = cfg.tierNames[story.tier] || story.tier;
     const isEven = idx % 2 === 0;
     const leadSpk = isEven ? spk2 : spk1;
@@ -208,13 +217,76 @@ function buildYoutubeDescription({ title, stories, sectionSlug, station }) {
   return lines.join('\n');
 }
 
+function probeValidMp3(mp3Path) {
+  if (!fs.existsSync(mp3Path)) return null;
+  const stat = fs.statSync(mp3Path);
+  if (!stat.isFile() || stat.size < 20000) return null;
+  try {
+    const out = execFileSync(
+      'ffprobe',
+      ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', mp3Path],
+      { encoding: 'utf8', timeout: 5000 }
+    ).trim();
+    const dur = Math.round(Number(out));
+    if (!Number.isFinite(dur) || dur < 10) return null;
+    return { durationSeconds: dur, fileSizeBytes: stat.size };
+  } catch {
+    return null;
+  }
+}
+
+function parseTranscriptCues(txtPath) {
+  if (!fs.existsSync(txtPath)) return [];
+  const lines = fs.readFileSync(txtPath, 'utf8').split(/\r?\n/);
+  const cues = [];
+  for (const line of lines) {
+    const m = line.match(/^\[(\d+):(\d{2})\]\s+(.+)$/);
+    if (!m) continue;
+    const startSec = Number(m[1]) * 60 + Number(m[2]);
+    const text = m[3].trim();
+    const colon = text.indexOf(':');
+    const speaker = colon > 0 && colon < 32 ? text.slice(0, colon).trim() : 'Host';
+    cues.push({
+      index: cues.length + 1,
+      speaker,
+      startSec,
+      endSec: startSec,
+      timestamp: `${m[1]}:${m[2]}`,
+      text,
+    });
+  }
+  for (let i = 0; i < cues.length - 1; i += 1) {
+    cues[i].endSec = cues[i + 1].startSec;
+  }
+  return cues;
+}
+
+function synthOrReuseEpisode(spec, force = false) {
+  if (!force) {
+    const existing = probeValidMp3(spec.output_mp3);
+    const cues = parseTranscriptCues(spec.output_txt);
+    if (existing && cues.length > 0) {
+      console.log(`[podcastfy] Reusing valid existing audio ${path.basename(spec.output_mp3)} (${existing.durationSeconds}s)`);
+      if (cues.length > 0) cues[cues.length - 1].endSec = existing.durationSeconds;
+      return {
+        output_mp3: spec.output_mp3,
+        output_txt: spec.output_txt,
+        durationSeconds: existing.durationSeconds,
+        fileSizeBytes: existing.fileSizeBytes,
+        cues,
+      };
+    }
+  }
+  return synthEpisode(spec);
+}
+
 function synthEpisode(spec) {
   const tmpSpec = path.join(os.tmpdir(), `kcxu-pfy-spec-${Date.now()}-${Math.random().toString(36).slice(2)}.json`);
   fs.writeFileSync(tmpSpec, JSON.stringify(spec, null, 2), 'utf8');
   try {
     const stdout = execFileSync(VENV_PYTHON, [SYNTH_SCRIPT, tmpSpec], {
       encoding: 'utf8',
-      timeout: 180000,
+      timeout: 300000,
     }).trim();
     const lastLine = stdout.split('\n').filter(Boolean).at(-1);
     return JSON.parse(lastLine);
@@ -255,6 +327,7 @@ function main() {
   const nowRfc2822 = new Date().toUTCString();
   const siteOrigin = station.links.news.replace(/\/+$/, '');
 
+  const forceRegen = process.argv.includes('--force');
   // 1. Full daily two-host Podcastfy shows in ALL 5 Santa Clara County (kcxu.live) languages
   const languageEpisodes = {};
   for (const langCode of ['en', 'es', 'vi', 'zh', 'tl']) {
@@ -274,12 +347,15 @@ function main() {
     const turns = buildLocalizedTurns({ langCode, dateStr, stories });
 
     console.log(`[podcastfy] Synthesizing ${cfg.nativeName} (${langCode}) full show...`);
-    const res = synthEpisode({
-      output_mp3: mp3Path,
-      output_txt: txtPath,
-      transcript_header: `${title} — Podcastfy Two-Host Transcript (${cfg.nativeName}, AI-generated narration)`,
-      turns,
-    });
+    const res = synthOrReuseEpisode(
+      {
+        output_mp3: mp3Path,
+        output_txt: txtPath,
+        transcript_header: `${title} — Podcastfy Two-Host Transcript (${cfg.nativeName}, AI-generated narration)`,
+        turns,
+      },
+      forceRegen
+    );
 
     // Direct, non-redirecting static MP3 endpoint for Radio.co scheduling
     fs.copyFileSync(mp3Path, path.join(PUBLIC_PODCAST_DIR, cfg.latestFile));
@@ -351,12 +427,15 @@ function main() {
     });
 
     console.log(`[podcastfy] Synthesizing ${tier} category podcast (${tierStories.length} story/stories)...`);
-    const catRes = synthEpisode({
-      output_mp3: catMp3Path,
-      output_txt: catTxtPath,
-      transcript_header: `${catTitle} — Podcastfy Two-Host Transcript (AI-generated narration)`,
-      turns: catTurns,
-    });
+    const catRes = synthOrReuseEpisode(
+      {
+        output_mp3: catMp3Path,
+        output_txt: catTxtPath,
+        transcript_header: `${catTitle} — Podcastfy Two-Host Transcript (AI-generated narration)`,
+        turns: catTurns,
+      },
+      forceRegen
+    );
 
     fs.copyFileSync(catMp3Path, latestFile);
 

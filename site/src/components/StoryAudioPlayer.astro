@@ -1,0 +1,86 @@
+---
+import {
+  getLocalizedStory,
+  getStoryAudio,
+  getStoryPlainAudio,
+  type Story,
+} from '../lib/news';
+import { LANG_META, UI_COPY, type Lang } from '../lib/i18n';
+
+interface Props {
+  story: Story;
+  lang?: Lang;
+  mode?: 'standard' | 'plain';
+  compact?: boolean;
+}
+
+const { story, lang = 'en', mode = 'standard', compact = false } = Astro.props;
+const copy = UI_COPY[lang];
+const localized = getLocalizedStory(story, lang);
+const track = mode === 'plain' ? getStoryPlainAudio(story) : getStoryAudio(story, lang);
+const titleLabel = mode === 'plain' ? copy.storyAudio.listenPlain : copy.storyAudio.listenSummary;
+const langLabel =
+  mode === 'plain'
+    ? 'Plain EN'
+    : track?.fallback_to_en
+      ? LANG_META.en.shortLabel
+      : LANG_META[lang].shortLabel;
+const disclosureText =
+  mode === 'plain' || !track?.machine_translated
+    ? copy.storyAudio.aiVoiceNote
+    : copy.storyAudio.aiVoiceTranslatedNote;
+const spokenTitle =
+  mode === 'plain' ? (story.plain?.headline || story.headline) : localized.headline;
+---
+
+{track && (
+  <div
+    data-story-audio-player
+    data-story-audio-mode={mode}
+    class:list={[
+      'mt-3 rounded-lg border border-rule bg-subtle/60',
+      compact ? 'px-3 py-2.5' : 'px-3.5 py-3',
+    ]}
+  >
+    <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+      <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+        <span class="inline-flex items-center gap-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-signal">
+          <span aria-hidden="true">♪</span>
+          <span>{titleLabel}</span>
+        </span>
+        <span class="font-mono text-[10px] text-muted">
+          {langLabel}
+          {track.duration_label ? ` · ${track.duration_label}` : ''}
+        </span>
+      </div>
+
+      <a
+        href={track.url}
+        download
+        data-story-audio-link
+        class="inline-flex items-center gap-1 font-mono text-[11px] font-semibold text-signal underline decoration-signal/50 underline-offset-2 hover:text-signal-dark hover:decoration-signal"
+      >
+        <span>{copy.storyAudio.directLink}</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+
+    <div class="mt-2">
+      <audio
+        controls
+        preload="none"
+        class="w-full max-w-full"
+        aria-label={copy.storyAudio.playerAriaLabel(spokenTitle)}
+      >
+        <source src={track.url} type="audio/mpeg" />
+        <a href={track.url} class="underline text-signal">
+          {copy.storyAudio.downloadMp3}
+        </a>
+      </audio>
+    </div>
+
+    <p class="mt-1.5 font-mono text-[10px] leading-snug text-muted">
+      {disclosureText}
+    </p>
+  </div>
+)}

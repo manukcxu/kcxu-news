@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StoryCard from '../components/StoryCard.astro';
+import { getStoriesBySection } from '../lib/news';
+import type { Lang } from '../lib/i18n';
+import { POLITICS_COPY } from '../lib/politics';
+
+interface Props { lang?: Lang }
+const { lang = 'en' } = Astro.props;
+const t = POLITICS_COPY[lang];
+const stories = [...getStoriesBySection('state'), ...getStoriesBySection('national')];
+const facts = [
+  { value: '1,914,391', label: t.population },
+  { value: '−1.1%', label: t.change },
+  { value: '≈44%', label: t.asian },
+  { value: '≈26%', label: t.white },
+  { value: '≈25%', label: t.latino },
+  { value: '55.2%', label: t.language },
+];
+const voices = [
+  ['Glenn Kirschner', 'https://www.youtube.com/@GlennKirschner2'],
+  ['Brian Tyler Cohen', 'https://www.youtube.com/@briantylercohen'],
+  ['MeidasTouch', 'https://www.youtube.com/@MeidasTouch'],
+];
+const rooms = [
+  ['San José Spotlight', 'https://sanjosespotlight.com/'],
+  ['CalMatters', 'https://calmatters.org/'],
+  ['ProPublica', 'https://www.propublica.org/'],
+];
+const groups = [
+  { title: t.voices, note: t.voicesNote, links: voices },
+  { title: t.rooms, note: '', links: rooms },
+];
+---
+
+<BaseLayout title={t.nav} description={t.intro} activeNav="politics" pathSuffix="/politics/" lang={lang}>
+  <header class="double-rule-top pt-5 pb-6 border-b border-rule">
+    <h1 class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-ink">{t.nav}</h1>
+    <p class="mt-2.5 max-w-2xl text-base leading-relaxed text-muted">{t.intro}</p>
+  </header>
+
+  {stories.length > 0 && (
+    <section class="mt-8">
+      <h2 class="font-serif text-2xl font-semibold text-ink">{t.news}</h2>
+      <div class="mt-4 space-y-6">{stories.map((story) => <StoryCard story={story} lang={lang} />)}</div>
+    </section>
+  )}
+
+  <section class="mt-12">
+    <h2 class="font-serif text-2xl font-semibold text-ink">{t.demo}</h2>
+    <dl class="mt-4 grid gap-4 grid-cols-2 lg:grid-cols-3">
+      {facts.map((fact) => (
+        <div class="editorial-card flex flex-col-reverse justify-end rounded-xl p-4">
+          <dt class="mt-1 text-xs text-muted">{fact.label}</dt>
+          <dd class="font-serif text-2xl sm:text-3xl font-semibold text-ink">{fact.value}</dd>
+        </div>
+      ))}
+    </dl>
+    <p class="mt-3 text-xs text-muted">
+      <a class="underline" href="https://www.census.gov/quickfacts/fact/table/santaclaracountycalifornia/PST045223" target="_blank" rel="noopener noreferrer">{t.source} ↗</a>
+    </p>
+  </section>
+
+  <div class="mt-12 grid gap-8 sm:grid-cols-2">
+    {groups.map((group) => (
+      <section>
+        <h2 class="font-serif text-2xl font-semibold text-ink">{group.title}</h2>
+        {group.note && <p class="mt-2 text-sm text-muted">{group.note}</p>}
+        <ul class="mt-3 space-y-2" role="list">
+          {group.links.map(([name, url]) => (
+            <li><a class="inline-flex min-h-[44px] items-center font-semibold underline hover:text-signal" href={url} target="_blank" rel="noopener noreferrer">{name} ↗</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+
+  <p class="mt-10 text-sm">
+    <a class="underline font-semibold" href="https://vote.santaclaracounty.gov/" target="_blank" rel="noopener noreferrer">{t.vote} ↗</a>
+  </p>
+</BaseLayout>

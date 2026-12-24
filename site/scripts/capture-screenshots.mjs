@@ -142,6 +142,48 @@ async function run() {
     }));
     await desktopPage.click('[data-temp-unit-btn="F"]');
 
+    // Test interactive Daily Spoken-Language Audio Dropdown on front page
+    await desktopPage.selectOption('[data-daily-audio-select]', 'es');
+    const audioDropdownState = await desktopPage.evaluate(() => ({
+      selected: document.querySelector('[data-daily-audio-select]')?.value,
+      esVisible: !document.querySelector('[data-daily-audio-panel="es"]')?.hasAttribute('hidden'),
+      enHidden: document.querySelector('[data-daily-audio-panel="en"]')?.hasAttribute('hidden'),
+    }));
+    await desktopPage.selectOption('[data-daily-audio-select]', 'en');
+
+    // Test Mandala language persistence: pick Español -> Local -> direct /weather/ stays in Spanish -> switch back to English
+    await desktopPage.click('[data-mandala-lang-selector] a[data-lang-select="es"]');
+    await desktopPage.waitForURL('**/es/**');
+    await desktopPage.click('[data-mandala-node="local"]');
+    await desktopPage.waitForURL('**/es/local/**');
+    const localEsLang = await desktopPage.evaluate(() => document.documentElement.lang);
+    await desktopPage.goto(`${baseUrl}/weather/`, { waitUntil: 'networkidle' });
+    const persistedWeatherUrl = desktopPage.url();
+    const persistedWeatherLang = await desktopPage.evaluate(() => document.documentElement.lang);
+    // Visiting /newsletter/ after choosing Español persists to /es/newsletter/ with Spanish audio embedded
+    await desktopPage.goto(`${baseUrl}/newsletter/`, { waitUntil: 'networkidle' });
+    const persistedNewsletterUrl = desktopPage.url();
+    const newsletterAudioState = await desktopPage.evaluate(() => ({
+      lang: document.documentElement.lang,
+      audioSelect: document.querySelector('[data-daily-audio-select]')?.value,
+      newsletterLang: document.querySelector('[data-newsletter-lang]')?.value,
+      esAudioVisible: !document.querySelector('[data-daily-audio-panel="es"]')?.hasAttribute('hidden'),
+    }));
+    await desktopPage.click('[data-header-lang-switcher] a[data-lang-select="en"]');
+    await desktopPage.waitForURL('**/newsletter/**');
+    const restoredEnLang = await desktopPage.evaluate(() => document.documentElement.lang);
+    const langPersistState = {
+      localEsLang,
+      persistedWeatherIsEs: persistedWeatherUrl.includes('/es/weather/') && persistedWeatherLang === 'es',
+      persistedNewsletterIsEs:
+        persistedNewsletterUrl.includes('/es/newsletter/') &&
+        newsletterAudioState.lang === 'es' &&
+        newsletterAudioState.audioSelect === 'es' &&
+        newsletterAudioState.newsletterLang === 'es' &&
+        newsletterAudioState.esAudioVisible,
+      restoredEnLang,
+    };
+
     // Capture dedicated /weather/ page on desktop
     await desktopPage.goto(`${baseUrl}/weather/`, { waitUntil: 'networkidle' });
     await desktopPage.evaluate(() => document.fonts.ready);
@@ -200,6 +242,59 @@ async function run() {
     );
     await phoneCtx.close();
 
+    // 2a. Small Phone (360 x 800) multi-page mobile friendliness audit
+    const smallPhoneCtx = await browser.newContext({
+      viewport: { width: 360, height: 800 },
+      deviceScaleFactor: 2,
+      isMobile: true,
+    });
+    const smallPhonePage = await smallPhoneCtx.newPage();
+    smallPhonePage.on('console', (msg) => {
+      if (msg.type() === 'error') consoleErrors.push(`phone360: ${msg.text()}`);
+    });
+    smallPhonePage.on('pageerror', (err) => pageErrors.push(`phone360: ${err.message}`));
+
+    const mobileAuditRoutes = ['/', '/local/', '/weather/', '/podcast/', '/standards/', '/politics/', '/newsletter/', '/about/'];
+    const smallPhoneOverflows = [];
+    for (const route of mobileAuditRoutes) {
+      await smallPhonePage.goto(`${baseUrl}${route}`, { waitUntil: 'networkidle' });
+      await smallPhonePage.evaluate(() => document.fonts.ready);
+      const hasOverflow = await smallPhonePage.evaluate(
+        () => document.documentElement.scrollWidth > window.innerWidth
+      );
+      if (hasOverflow) smallPhoneOverflows.push(route);
+      if (route === '/local/') {
+        await smallPhonePage.screenshot({
+          path: path.join(PREVIEW_DIR, 'local-phone-360.png'),
+          fullPage: false,
+        });
+      }
+    }
+    await smallPhoneCtx.close();
+
+    // 2b. Tablet Portrait (820 x 1180)
+    const tabletCtx = await browser.newContext({
+      viewport: { width: 820, height: 1180 },
+      deviceScaleFactor: 2,
+      isMobile: true,
+    });
+    const tabletPage = await tabletCtx.newPage();
+    tabletPage.on('console', (msg) => {
+      if (msg.type() === 'error') consoleErrors.push(`tablet: ${msg.text()}`);
+    });
+    tabletPage.on('pageerror', (err) => pageErrors.push(`tablet: ${err.message}`));
+
+    await tabletPage.goto(`${baseUrl}/`, { waitUntil: 'networkidle' });
+    await tabletPage.evaluate(() => document.fonts.ready);
+    await tabletPage.screenshot({
+      path: path.join(PREVIEW_DIR, 'front-tablet-fold.png'),
+      fullPage: false,
+    });
+    const tabletOverflow = await tabletPage.evaluate(
+      () => document.documentElement.scrollWidth > window.innerWidth
+    );
+    await tabletCtx.close();
+
     // 3. No-JS Verification Check (ensures front page & story page are 100% readable without JS)
     const noJsCtx = await browser.newContext({
       viewport: { width: 1280, height: 800 },
@@ -223,9 +318,11 @@ async function run() {
     a11yPage.on('pageerror', (err) => pageErrors.push(`a11y: ${err.message}`));
 
     await a11yPage.goto(`${baseUrl}/`, { waitUntil: 'networkidle' });
+    await a11yPage.click('[data-a11y-menu] > summary');
     await a11yPage.click('[data-text-size-btn="xlarge"]');
     await a11yPage.click('[data-contrast-toggle]');
     await a11yPage.click('[data-plain-toggle]');
+    await a11yPage.click('[data-a11y-menu] > summary');
 
     const a11yState = await a11yPage.evaluate(() => ({
       textSize: document.documentElement.dataset.textSize,
@@ -247,10 +344,14 @@ async function run() {
     );
     await a11yCtx.close();
 
-    console.log('[screenshots] Saved desktop & phone screenshots in preview/');
+    console.log('[screenshots] Saved desktop, tablet & phone screenshots in preview/');
     console.log(`[screenshots] Desktop horizontal overflow: ${desktopOverflow}, /weather/: ${weatherDesktopOverflow}`);
+    console.log(`[screenshots] Tablet horizontal overflow: ${tabletOverflow}`);
     console.log(`[screenshots] Phone horizontal overflow: ${phoneOverflow}, /weather/: ${weatherPhoneOverflow}`);
+    console.log(`[screenshots] Small phone (360px) overflow routes (${mobileAuditRoutes.length} checked): ${smallPhoneOverflows.length ? smallPhoneOverflows.join(', ') : 'none'}`);
     console.log(`[screenshots] Front Weather interactive state: ${JSON.stringify(frontWxState)}`);
+    console.log(`[screenshots] Daily Audio Dropdown state: ${JSON.stringify(audioDropdownState)}`);
+    console.log(`[screenshots] Mandala Language Persistence state: ${JSON.stringify(langPersistState)}`);
     console.log(`[screenshots] 200% zoom + A++ + High Contrast overflow: ${a11yState.overflowAt200Zoom}`);
     console.log(`[screenshots] /accessibility/ 200% zoom overflow: ${a11yPageOverflow}, /text/ overflow: ${textPageOverflow}`);
     console.log(`[screenshots] A11y controls state: textSize=${a11yState.textSize}, contrast=${a11yState.contrast}, reading=${a11yState.reading}`);
@@ -260,16 +361,29 @@ async function run() {
     if (
       desktopOverflow ||
       weatherDesktopOverflow ||
+      tabletOverflow ||
       phoneOverflow ||
       weatherPhoneOverflow ||
+      smallPhoneOverflows.length > 0 ||
       a11yState.overflowAt200Zoom ||
       a11yPageOverflow ||
       textPageOverflow
     ) {
-      throw new Error('Horizontal overflow detected in rendered layout.');
+      throw new Error(`Horizontal overflow detected in rendered layout (360px: ${smallPhoneOverflows.join(', ') || 'none'}).`);
     }
     if (frontWxState.unit !== 'C' || !frontWxState.globalVisible || !frontWxState.localHidden) {
       throw new Error(`Weather interactive controls failed: ${JSON.stringify(frontWxState)}`);
+    }
+    if (audioDropdownState.selected !== 'es' || !audioDropdownState.esVisible || !audioDropdownState.enHidden) {
+      throw new Error(`Daily audio dropdown failed: ${JSON.stringify(audioDropdownState)}`);
+    }
+    if (
+      langPersistState.localEsLang !== 'es' ||
+      !langPersistState.persistedWeatherIsEs ||
+      !langPersistState.persistedNewsletterIsEs ||
+      langPersistState.restoredEnLang !== 'en'
+    ) {
+      throw new Error(`Mandala language persistence failed: ${JSON.stringify(langPersistState)}`);
     }
     if (a11yState.textSize !== 'xlarge' || a11yState.contrast !== 'high' || a11yState.reading !== 'plain') {
       throw new Error(`Accessibility toggles did not apply expected state: ${JSON.stringify(a11yState)}`);

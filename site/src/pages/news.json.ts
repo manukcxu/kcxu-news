@@ -99,11 +99,25 @@ export const GET: APIRoute = () => {
       headline: story.headline,
       summary: story.summary,
       corroborated: story.corroborated,
+      approval: story.approval ?? null,
       publisher_count: story.publisher_count,
       facts: story.facts,
       proof: story.proof,
       translations: story.translations || {},
       plain: story.plain || null,
+      audio_url: story.audio_url ? `${siteOrigin}${story.audio_url}` : null,
+      audio_files: Object.fromEntries(
+        Object.entries(story.audio_files || {})
+          .filter(([, track]) => Boolean(track && track.url))
+          .map(([code, track]) => [
+            code,
+            {
+              ...track,
+              path: track!.url,
+              url: `${siteOrigin}${track!.url}`,
+            },
+          ])
+      ),
       localized_urls: Object.fromEntries(
         ALL_LANGS.map((code) => [code, `${siteOrigin}${localizePath(code, `/story/${story.slug}/`)}`])
       ),

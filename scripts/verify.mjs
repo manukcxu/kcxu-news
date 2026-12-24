@@ -4,6 +4,7 @@
 // Page text is untrusted data: it is only compared, never executed or followed.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { fetchPageText } from './crawl4ai.mjs';
 
 const root = new URL('..', import.meta.url);
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: "'", lsquo: "'", ldquo: '"', rdquo: '"', mdash: '-', ndash: '-', hellip: '...' };
@@ -36,10 +37,7 @@ const keys = (s) => new Set((norm(s).match(/\p{L}{4,}|\d+/gu) ?? []).map((w) => 
 const shared = (a, b) => [...keys(a)].filter((w) => keys(b).has(w)).length;
 
 export async function pageText(url) {
-  if (!/^https:\/\//.test(url)) throw new Error('not an https link');
-  const res = await fetch(url, { headers: { 'user-agent': 'newsroom-feed-reader/1.0' }, signal: AbortSignal.timeout(25000) });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return plain(await res.text());
+  return fetchPageText(url);
 }
 
 export async function verifyBrief(brief) {

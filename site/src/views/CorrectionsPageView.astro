@@ -55,7 +55,7 @@ const copy = UI_COPY[lang];
         </ul>
       </section>
 
-      <section aria-labelledby="report-heading" class="rounded-sm border border-rule bg-subtle/75 p-6">
+      <section aria-labelledby="report-heading" class="rounded-xl border border-rule bg-card p-6">
         <h2 id="report-heading" class="font-serif text-xl font-semibold text-ink">
           {copy.corrections.reportHeading}
         </h2>
@@ -63,13 +63,13 @@ const copy = UI_COPY[lang];
         <div class="mt-4 flex flex-wrap gap-3 font-mono text-xs">
           <a
             href={`mailto:${stationData.email}?subject=Kcxu.news%20Correction`}
-            class="inline-flex items-center gap-1.5 rounded-sm bg-ink px-3.5 py-2 font-semibold text-paper hover:bg-signal transition-colors"
+            class="inline-flex items-center gap-1.5 rounded-full bg-signal px-4 py-2 font-semibold text-paper transition-colors"
           >
             {stationData.email}
           </a>
           <a
             href={stationData.phoneTel}
-            class="inline-flex items-center gap-1.5 rounded-sm border border-ink bg-card px-3.5 py-2 font-semibold text-ink hover:bg-ink hover:text-paper transition-colors"
+            class="inline-flex items-center gap-1.5 rounded-full border border-rule bg-subtle px-4 py-2 font-semibold text-ink hover:border-signal transition-colors"
           >
             ☎ {stationData.phoneDisplay}
           </a>
@@ -110,7 +110,7 @@ const copy = UI_COPY[lang];
             ))}
           </ol>
         ) : (
-          <div class="mt-4 rounded-sm border border-rule bg-card p-6 text-sm text-muted">
+          <div class="mt-4 rounded-xl border border-rule bg-card p-6 text-sm text-muted">
             {copy.corrections.emptyLog}
           </div>
         )}

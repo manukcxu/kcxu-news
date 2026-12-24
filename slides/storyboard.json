@@ -2,49 +2,49 @@
   {
     "slide_number": 1,
     "tier": "National",
-    "headline": "G20 declaration omits Ukraine war",
+    "headline": "Government to sell Red Cross HQ",
     "bullets": [
-      "NPR and PBS NewsHour: Trump said he was there to make peace",
-      "PBS NewsHour: declaration covered areas of agreement but omitted Russia's war",
-      "NPR: Putin appeared by video; Zelenskyy was not included"
+      "PBS NewsHour and NPR: $25 million vs. $111 million value",
+      "PBS NewsHour: GSA says it followed law, brings $25 million",
+      "PBS: Red Cross wasn't consulted; NPR: Raskin vows to block"
     ],
-    "citation": "NPR, PBS NewsHour, December 15, 2026",
-    "narration_text": "NPR and PBS NewsHour report Trump said he was there to make peace. PBS NewsHour says the G20 wrapped up in Florida and the declaration omitted Russia's war; NPR says Putin appeared by video; Zelenskyy was not included.",
+    "citation": "PBS NewsHour December 22, NPR December 22, 2026",
     "source_urls": [
-      "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-      "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
-    ]
+      "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+      "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+    ],
+    "narration_text": "PBS NewsHour and NPR report GSA agreed to sell Red Cross's headquarters to President Trump's library foundation for $25 million, compared with $111 million assessed value. GSA says it followed the law; PBS says Red Cross wasn't consulted."
   },
   {
     "slide_number": 2,
-    "tier": "Global",
-    "headline": "Russia, Ukraine begin mass prisoner swap",
+    "tier": "National",
+    "headline": "Trump to sign farm bill",
     "bullets": [
-      "Russia and Ukraine each exchanged 500 prisoners on Tuesday",
-      "BBC News: total exchange expected to exceed 3,000 prisoners",
-      "NPR: swap expected to be completed Wednesday"
+      "CBS News: Trump to sign Wednesday; AP: passed 88-9 Dec. 18",
+      "CBS News: two-year SNAP delay included; E15 divided senators",
+      "PBS NewsHour (AP): Thune backs E15; Barrasso warns of refinery closures"
     ],
-    "citation": "BBC News, NPR, December 15–16, 2026",
-    "narration_text": "BBC News and NPR report Russia and Ukraine each exchanged 500 prisoners Tuesday in a swap BBC News says is expected to total more than 3,000. NPR says the swap is expected to be completed Wednesday.",
+    "citation": "PBS NewsHour (AP) December 18, CBS News December 22, 2026",
     "source_urls": [
-      "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-      "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-    ]
+      "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+      "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+    ],
+    "narration_text": "CBS News says President Trump intends to sign the farm bill Wednesday; PBS NewsHour (AP) reports it passed 88 to 9 Dec. 18 with a SNAP delay. AP says Thune backs E15; Barrasso warns small refiners may close."
   },
   {
     "slide_number": 3,
-    "tier": "Local",
-    "headline": "Willow Glen wins state football title",
+    "tier": "Global",
+    "headline": "Kenya declared free of Ebola",
     "bullets": [
-      "NBC Bay Area and SI: Willow Glen beat Artesia for state title",
-      "SI: final score Willow Glen 55, Artesia 36",
-      "NBC Bay Area: first state football title for a San Jose school"
+      "PBS NewsHour (AP) and UN News: Kenya declared Ebola-free Wednesday",
+      "42 days passed without new infections; seven recovered, two died",
+      "UN News: WHO urged vigilance amid ongoing regional transmission"
     ],
-    "citation": "NBC Bay Area, SI, December 13–15, 2026",
-    "narration_text": "NBC Bay Area and SI report Willow Glen beat Artesia in the Division 6-A final. SI reports the score 55 to 36; NBC Bay Area says it is the first state football title for a San Jose school.",
+    "citation": "PBS NewsHour (AP) December 23, UN News December 23, 2026",
     "source_urls": [
-      "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-      "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf"
-    ]
+      "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+      "https://news.un.org/en/story/2026/12/1169060"
+    ],
+    "narration_text": "PBS NewsHour (AP) and UN News report Kenya's government declared it Ebola-free Wednesday after 42 days without new infections. AP says two of nine patients died and seven recovered. UN News says WHO urged alertness amid regional transmission."
   }
 ]

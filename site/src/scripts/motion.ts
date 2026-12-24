@@ -358,7 +358,7 @@ function initWeatherControls() {
   }
 }
 
-// 9. Frameless Top-News Video + Mandala: Organic zooming circular orbits, topic-logo morphing & Pause control
+// 9. Frameless Top-News Video + Rotating KCXU Mandala Topic Navigator (5 Topics × 5 Languages)
 function initOrbitalWheel() {
   const stage = document.querySelector<HTMLElement>('[data-orbital-stage]');
   if (!stage) return;
@@ -367,14 +367,52 @@ function initOrbitalWheel() {
   const pauseLabel = stage.querySelector<HTMLElement>('[data-orbit-pause-label]');
   const bgVideo = stage.querySelector<HTMLVideoElement>('[data-mandala-bg-video]');
   const dropdowns = Array.from(stage.querySelectorAll<HTMLDetailsElement>('[data-orbit-dropdown]'));
-  const langChips = Array.from(stage.querySelectorAll<HTMLElement>('[data-orbit-lang-chip]'));
-  const catLabels = Array.from(stage.querySelectorAll<HTMLElement>('[data-orbit-cat-label]'));
-  const activeLangBadge = stage.querySelector<HTMLElement>('[data-orbit-active-lang]');
-  const centerTopicEl = stage.querySelector<HTMLElement>('[data-orbit-center-topic]');
-  const nodes = Array.from(stage.querySelectorAll<HTMLElement>('[data-orbit-node]'));
+
+  const wheel = stage.querySelector<HTMLElement>('[data-mandala-wheel]');
+  const pointer = stage.querySelector<SVGGElement>('[data-mandala-pointer]');
+  const nodes = Array.from(stage.querySelectorAll<HTMLAnchorElement>('[data-mandala-node]'));
+  const spotlight = stage.querySelector<HTMLElement>('[data-mandala-spotlight]');
+  const spotlightName = stage.querySelector<HTMLElement>('[data-spotlight-name]');
+  const spotlightSubtitle = stage.querySelector<HTMLElement>('[data-spotlight-subtitle]');
+  const spotlightCount = stage.querySelector<HTMLElement>('[data-spotlight-count]');
+  const spotlightLink = stage.querySelector<HTMLAnchorElement>('[data-spotlight-link]');
+  const spotlightCta = stage.querySelector<HTMLElement>('[data-spotlight-cta]');
+  const spotlightLangLinks = Array.from(
+    stage.querySelectorAll<HTMLAnchorElement>('[data-spotlight-lang]')
+  );
+  const stepButtons = Array.from(stage.querySelectorAll<HTMLButtonElement>('[data-mandala-step]'));
+
+  interface MandalaLangEntry {
+    href: string;
+    name: string;
+    nativeName: string;
+    shortLabel: string;
+    hreflang: string;
+  }
+
+  interface MandalaTopicItem {
+    slug: string;
+    angleDeg: number;
+    accent: string;
+    glow: string;
+    name: string;
+    subtitle: string;
+    countLabel: string;
+    href: string;
+    ctaLabel: string;
+    langs: Record<string, MandalaLangEntry>;
+  }
+
+  let topics: MandalaTopicItem[] = [];
+  try {
+    const parsed = JSON.parse(stage.dataset.mandalaTopics || '[]');
+    if (Array.isArray(parsed)) topics = parsed;
+  } catch {}
 
   let isPaused = prefersReducedMotion;
-  let hoveredNode: HTMLElement | null = null;
+  let isInteracting = false;
+  let activeIndex = 0;
+  let pointerRotation = 0;
 
   const syncVideo = () => {
     if (!bgVideo) return;
@@ -390,7 +428,9 @@ function initOrbitalWheel() {
     stage.dataset.orbitPaused = isPaused ? 'true' : 'false';
     if (pauseBtn) pauseBtn.setAttribute('aria-pressed', isPaused ? 'true' : 'false');
     if (pauseLabel) {
-      pauseLabel.textContent = isPaused ? 'Play video & mandala' : 'Pause video & mandala';
+      const playText = pauseBtn?.dataset.labelPlay || 'Play motion';
+      const pauseText = pauseBtn?.dataset.labelPause || 'Pause motion';
+      pauseLabel.textContent = isPaused ? playText : pauseText;
     }
     syncVideo();
   };
@@ -400,21 +440,6 @@ function initOrbitalWheel() {
     pauseBtn.addEventListener('click', () => {
       isPaused = !isPaused;
       syncPauseUi();
-    });
-  }
-
-  for (const node of nodes) {
-    node.addEventListener('mouseenter', () => {
-      hoveredNode = node;
-    });
-    node.addEventListener('mouseleave', () => {
-      if (hoveredNode === node) hoveredNode = null;
-    });
-    node.addEventListener('focusin', () => {
-      hoveredNode = node;
-    });
-    node.addEventListener('focusout', () => {
-      if (hoveredNode === node) hoveredNode = null;
     });
   }
 
@@ -446,94 +471,192 @@ function initOrbitalWheel() {
     }
   });
 
-  // 60fps organic wandering-circle + zooming in-and-out motion on desktop
-  if (nodes.length > 0 && !prefersReducedMotion) {
-    const configs = nodes.map((el) => ({
-      el,
-      rx: Number(el.dataset.rx || 215),
-      ry: Number(el.dataset.ry || 190),
-      speed: Number(el.dataset.speed || 0.22),
-      phase: Number(el.dataset.phase || 0),
-      wobbleR: Number(el.dataset.wobbleR || 28),
-      wobbleFreq: Number(el.dataset.wobbleFreq || 0.65),
-      zoomSpeed: Number(el.dataset.zoomSpeed || 0.85),
-      zoomPhase: Number(el.dataset.zoomPhase || 0),
-    }));
+  const setActiveTopic = (nextIndex: number, stepForward = false) => {
+    if (topics.length === 0) return;
+    const count = topics.length;
+    const normalized = ((nextIndex % count) + count) % count;
+    const item = topics[normalized];
+    if (!item) return;
 
-    let orbitTime = 0;
-    let lastTs = performance.now();
-    const animateOrbit = (now: number) => {
-      const dt = Math.min(0.05, (now - lastTs) / 1000);
-      lastTs = now;
-      const anyOpen = dropdowns.some((d) => d.open);
-      if (!isPaused && !anyOpen && !hoveredNode && window.innerWidth >= 768) {
-        orbitTime += dt;
-        for (const c of configs) {
-          const angle = c.phase + orbitTime * c.speed;
-          const radialDrift = Math.sin(orbitTime * c.wobbleFreq + c.phase * 1.7) * c.wobbleR;
-          const x = 320 + Math.cos(angle) * (c.rx + radialDrift);
-          const y = 285 + Math.sin(angle) * (c.ry + radialDrift * 0.85);
-          const zoom = 0.96 + Math.sin(orbitTime * c.zoomSpeed + c.zoomPhase) * 0.16;
-          c.el.style.left = `${x.toFixed(1)}px`;
-          c.el.style.top = `${y.toFixed(1)}px`;
-          c.el.style.transform = `translate(-50%, -50%) scale(${zoom.toFixed(3)})`;
-          c.el.style.zIndex = String(Math.round(zoom * 22));
-        }
-      }
-      window.requestAnimationFrame(animateOrbit);
-    };
-    window.requestAnimationFrame(animateOrbit);
+    if (stepForward) {
+      pointerRotation += 360 / count;
+    } else {
+      const currentMod = ((pointerRotation % 360) + 360) % 360;
+      let delta = item.angleDeg - currentMod;
+      if (delta > 180) delta -= 360;
+      if (delta < -180) delta += 360;
+      pointerRotation += delta;
+    }
+
+    activeIndex = normalized;
+
+    if (wheel) {
+      wheel.style.setProperty('--mandala-accent', item.accent);
+      wheel.style.setProperty('--mandala-glow', item.glow);
+    }
+
+    if (pointer) {
+      pointer.style.transform = `rotate(${pointerRotation}deg)`;
+    }
+
+    for (let i = 0; i < nodes.length; i += 1) {
+      nodes[i].dataset.mandalaActive = i === activeIndex ? 'true' : 'false';
+    }
+
+    if (spotlight) {
+      spotlight.style.setProperty('--mandala-accent', item.accent);
+    }
+    if (spotlightName) spotlightName.textContent = item.name;
+    if (spotlightSubtitle) spotlightSubtitle.textContent = item.subtitle;
+    if (spotlightCount) spotlightCount.textContent = item.countLabel;
+    if (spotlightLink) spotlightLink.href = item.href;
+    if (spotlightCta) spotlightCta.textContent = item.ctaLabel;
+
+    for (const link of spotlightLangLinks) {
+      const code = link.dataset.spotlightLang;
+      if (!code || !item.langs[code]) continue;
+      const entry = item.langs[code];
+      link.href = entry.href;
+      const nameEl = link.querySelector<HTMLElement>('[data-spotlight-lang-name]');
+      if (nameEl) nameEl.textContent = entry.name;
+    }
+
+    for (let i = 0; i < stepButtons.length; i += 1) {
+      stepButtons[i].setAttribute('aria-pressed', i === activeIndex ? 'true' : 'false');
+    }
+  };
+
+  // Pause auto-cycling while pointer or keyboard focus is inside the mandala or spotlight bar
+  const interactiveZones = [wheel, spotlight].filter(Boolean) as HTMLElement[];
+  for (const zone of interactiveZones) {
+    zone.addEventListener('mouseenter', () => {
+      isInteracting = true;
+    });
+    zone.addEventListener('mouseleave', () => {
+      isInteracting = false;
+    });
+    zone.addEventListener('focusin', () => {
+      isInteracting = true;
+    });
+    zone.addEventListener('focusout', () => {
+      isInteracting = false;
+    });
   }
 
-  // Rotate languages AND morph topic logos inside every category medallion
-  const langCycle = [
-    { code: 'en', short: 'EN', native: 'English' },
-    { code: 'es', short: 'ES', native: 'Español' },
-    { code: 'vi', short: 'VI', native: 'Tiếng Việt' },
-    { code: 'zh', short: '中文', native: '中文' },
-    { code: 'tl', short: 'TL', native: 'Tagalog' },
-  ];
+  for (let i = 0; i < nodes.length; i += 1) {
+    const node = nodes[i];
+    node.addEventListener('mouseenter', () => setActiveTopic(i, false));
+    node.addEventListener('focus', () => setActiveTopic(i, false));
+  }
 
-  let tick = 0;
-  window.setInterval(() => {
-    if (isPaused || dropdowns.some((d) => d.open)) return;
-    tick += 1;
-    const active = langCycle[tick % langCycle.length];
-    for (const chip of langChips) {
-      chip.textContent = active.short;
-    }
-    for (const labelWrap of catLabels) {
-      try {
-        const map = JSON.parse(labelWrap.dataset.labels || '{}');
-        const wordEl = labelWrap.querySelector<HTMLElement>('[data-orbit-cat-word]');
-        if (wordEl && map[active.code]) {
-          wordEl.textContent = map[active.code];
-        }
-      } catch {}
-    }
-    if (activeLangBadge) {
-      activeLangBadge.textContent = `${active.short} · ${active.native}`;
-    }
+  for (let i = 0; i < stepButtons.length; i += 1) {
+    stepButtons[i].addEventListener('click', () => setActiveTopic(i, false));
+  }
 
-    // Morph each node's topic logo & label
-    nodes.forEach((node, idx) => {
-      try {
-        const topics = JSON.parse(node.dataset.topics || '[]');
-        if (!Array.isArray(topics) || topics.length === 0) return;
-        const topic = topics[tick % topics.length];
-        const pathEl = node.querySelector<SVGPathElement>('[data-orbit-topic-icon]');
-        const topicNameEl = node.querySelector<HTMLElement>('[data-orbit-topic-name]');
-        if (pathEl && topic.iconPath) pathEl.setAttribute('d', topic.iconPath);
-        if (topicNameEl && topic.name) topicNameEl.textContent = topic.name;
-        if (centerTopicEl && idx === tick % nodes.length && topic.name) {
-          centerTopicEl.textContent = topic.name;
+  // Subtle topic-highlight rotation every 3.5s (stopped completely under prefers-reduced-motion)
+  if (topics.length > 1 && !prefersReducedMotion) {
+    window.setInterval(() => {
+      if (isPaused || isInteracting || dropdowns.some((d) => d.open)) return;
+      setActiveTopic(activeIndex + 1, true);
+    }, 3500);
+  }
+}
+
+// 10. Persist explicit language selections across pages, navigation, and reloads
+function initLanguagePersistence() {
+  const VALID_LANGS = new Set(['en', 'es', 'vi', 'zh', 'tl']);
+  const saveLang = (code: string) => {
+    if (!VALID_LANGS.has(code)) return;
+    try {
+      localStorage.setItem('kcxu-lang', code);
+    } catch {}
+    try {
+      document.cookie = `kcxu_lang=${code}; Path=/; Max-Age=31536000; SameSite=Lax`;
+    } catch {}
+  };
+
+  // If the visitor lands directly on a localized route (/es/, /vi/, /zh/, /tl/),
+  // remember that language so every subsequent page stays in that language.
+  const htmlLang = (document.documentElement.lang || '').toLowerCase().slice(0, 2);
+  if (htmlLang === 'es' || htmlLang === 'vi' || htmlLang === 'zh' || htmlLang === 'tl') {
+    saveLang(htmlLang);
+  }
+
+  document.addEventListener('click', (e) => {
+    const target = e.target as Element | null;
+    const link = target?.closest<HTMLElement>('[data-lang-select]');
+    if (!link) return;
+    const code = link.dataset.langSelect;
+    if (code) saveLang(code);
+  });
+}
+
+// 10b. Daily Spoken-Language Audio Dropdown (Front Page & Podcast Page)
+function initDailyAudioDropdown() {
+  const widgets = Array.from(document.querySelectorAll<HTMLElement>('[data-daily-audio-widget]'));
+  for (const widget of widgets) {
+    const select = widget.querySelector<HTMLSelectElement>('[data-daily-audio-select]');
+    const panels = Array.from(widget.querySelectorAll<HTMLElement>('[data-daily-audio-panel]'));
+    if (!select || panels.length === 0) continue;
+
+    const showLang = (code: string) => {
+      for (const panel of panels) {
+        const isMatch = panel.dataset.dailyAudioPanel === code;
+        if (!isMatch) {
+          const audio = panel.querySelector<HTMLAudioElement>('audio');
+          if (audio && !audio.paused) audio.pause();
         }
-      } catch {}
+        panel.hidden = !isMatch;
+      }
+    };
+
+    select.addEventListener('change', () => {
+      showLang(select.value);
+      const newsletterLang = document.querySelector<HTMLSelectElement>('[data-newsletter-lang]');
+      if (newsletterLang && newsletterLang.value !== select.value) {
+        newsletterLang.value = select.value;
+      }
     });
-  }, 2600);
+  }
+}
+
+// 11. Accessible header popover menus (only one open at a time; close on outside click or Escape)
+function initHeaderMenus() {
+  const menus = Array.from(document.querySelectorAll<HTMLDetailsElement>('[data-header-menu]'));
+  if (menus.length === 0) return;
+
+  for (const menu of menus) {
+    menu.addEventListener('toggle', () => {
+      if (!menu.open) return;
+      for (const other of menus) {
+        if (other !== menu && other.open) other.open = false;
+      }
+    });
+  }
+
+  document.addEventListener('click', (e) => {
+    const target = e.target as Node | null;
+    if (!target) return;
+    for (const menu of menus) {
+      if (menu.open && !menu.contains(target)) menu.open = false;
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    for (const menu of menus) {
+      if (menu.open) {
+        menu.open = false;
+        menu.querySelector<HTMLElement>('summary')?.focus();
+      }
+    }
+  });
 }
 
 function initAll() {
+  initLanguagePersistence();
+  initDailyAudioDropdown();
+  initHeaderMenus();
   initScrollProgress();
   initScrollReveals();
   initTierScrollSpy();

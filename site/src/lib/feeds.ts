@@ -2,6 +2,7 @@ import {
   storiesData,
   stationData,
   getLocalizedStory,
+  getStoryAudio,
   formatPacificDate,
 } from './news';
 import { LANG_META, UI_COPY, localizePath, type Lang } from './i18n';
@@ -39,19 +40,29 @@ export function buildNewsRssXml(lang: Lang): string {
         )
         .join(' · ');
 
+      const storyAudio = getStoryAudio(story, lang);
+      const audioFullUrl = storyAudio ? `${siteOrigin}${storyAudio.url}` : null;
+      const audioHtml = audioFullUrl
+        ? `<p><a href="${escapeXml(audioFullUrl)}">${escapeXml(copy.storyAudio.listenSummary)} (${escapeXml(copy.storyAudio.downloadMp3)}${storyAudio?.duration_label ? `, ${escapeXml(storyAudio.duration_label)}` : ''})</a> — ${escapeXml(storyAudio?.machine_translated ? copy.storyAudio.aiVoiceTranslatedNote : copy.storyAudio.aiVoiceNote)}</p>`
+        : '';
+      const enclosureXml =
+        audioFullUrl && storyAudio
+          ? `\n      <enclosure url="${escapeXml(audioFullUrl)}" length="${Math.max(0, Number(storyAudio.file_size_bytes) || 0)}" type="audio/mpeg" />`
+          : '';
+
       const noticeHtml =
         lang !== 'en'
           ? `<p><em>${escapeXml(copy.machineTranslationNotice)}</em></p>`
           : '';
 
-      const descHtml = `<p><strong>${escapeXml(copy.originalSources)}</strong> ${sourcesHtml}</p><p>${escapeXml(loc.summary)}</p>${noticeHtml}`;
+      const descHtml = `<p><strong>${escapeXml(copy.originalSources)}</strong> ${sourcesHtml}</p><p>${escapeXml(loc.summary)}</p>${audioHtml}${noticeHtml}`;
 
       return `    <item>
       <title>${escapeXml(loc.headline)}</title>
       <link>${escapeXml(storyUrl)}</link>
       <guid isPermaLink="true">${escapeXml(storyUrl)}</guid>
       <pubDate>${escapeXml(pubDate)}</pubDate>
-      <category>${escapeXml(tierLabel)}</category>
+      <category>${escapeXml(tierLabel)}</category>${enclosureXml}
       <description><![CDATA[${descHtml}]]></description>
     </item>`;
     })

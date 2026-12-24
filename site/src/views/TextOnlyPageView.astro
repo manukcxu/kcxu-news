@@ -6,6 +6,8 @@ import {
   stationData,
   getStoriesBySection,
   getLocalizedStory,
+  getStoryAudio,
+  getStoryPlainAudio,
   formatPacificDate,
   formatPacificDateLong,
   formatPacificDateTime,
@@ -13,6 +15,8 @@ import {
 import { ALL_LANGS, LANG_META, UI_COPY, localizePath, type Lang } from '../lib/i18n';
 import { A11Y_COPY } from '../lib/accessibility-i18n';
 import { weatherData, getWeatherByTier, WEATHER_COPY, getConditionLabel } from '../lib/weather';
+import { NEWSLETTER_COPY } from '../lib/newsletter';
+import { POLITICS_COPY } from '../lib/politics';
 
 interface Props {
   lang?: Lang;
@@ -29,9 +33,9 @@ const pathSuffix = '/text/';
 const canonicalPath = localizePath(lang, pathSuffix);
 const editionDate = formatPacificDateLong(storiesData.generated_at, lang);
 const updatedStamp = formatPacificDateTime(storiesData.generated_at, lang);
-const episodesWithTranscript = (podcastData.episodes || []).filter(
-  (ep) => (ep.transcript && ep.transcript.length > 0) || Boolean(ep.transcriptText)
-);
+const episodesWithTranscript = (podcastData.episodes || [])
+  .filter((ep) => (ep.transcript && ep.transcript.length > 0) || Boolean(ep.transcriptText))
+  .slice(0, 1);
 ---
 
 <!doctype html>
@@ -121,6 +125,9 @@ const episodesWithTranscript = (podcastData.episodes || []).filter(
           <li><a href={localizePath(lang, '/accessibility/')}>{tp.accessibilityLink}</a></li>
           <li><a href={localizePath(lang, '/podcast/')}>{tp.podcastLink}</a></li>
           <li><a href={localizePath(lang, '/links/')}>{tp.linksPageLink}</a></li>
+          <li><a href={localizePath(lang, '/politics/')}>{POLITICS_COPY[lang].nav}</a></li>
+          <li><a href={localizePath(lang, '/newsletter/')}>{NEWSLETTER_COPY[lang].nav}</a></li>
+          <li>{NEWSLETTER_COPY[lang].sponsors} <a href="https://trueprice.club/" rel="sponsored">trueprice.club</a>, <a href="https://adridiscounts.org/" rel="sponsored">adridiscounts.org</a></li>
           <li><a href={stationData.links.listen}>{tp.listenLink}</a></li>
           <li><a href={stationData.phoneTel}>{tp.callLink}: {stationData.phoneDisplay}</a></li>
           <li><a href={stationData.links.station}>{stationData.stationName} (kcxu.fm)</a></li>
@@ -181,6 +188,8 @@ const episodesWithTranscript = (podcastData.episodes || []).filter(
               secStories.map((story) => {
                 const loc = getLocalizedStory(story, lang);
                 const plain = story.plain || null;
+                const storyAudio = getStoryAudio(story, lang);
+                const plainAudio = getStoryPlainAudio(story);
                 const factItems =
                   Array.isArray(story.fact_items) && story.fact_items.length > 0
                     ? story.fact_items
@@ -212,6 +221,15 @@ const episodesWithTranscript = (podcastData.episodes || []).filter(
 
                     <p>{loc.summary}</p>
 
+                    {storyAudio && (
+                      <p class="meta">
+                        <a href={storyAudio.url}>
+                          {copy.storyAudio.listenSummary} ({copy.storyAudio.downloadMp3}
+                          {storyAudio.duration_label ? `, ${storyAudio.duration_label}` : ''})
+                        </a>
+                      </p>
+                    )}
+
                     {plain && (
                       <div class="box">
                         <p class="meta"><strong>{tp.plainHeading}:</strong></p>
@@ -219,6 +237,13 @@ const episodesWithTranscript = (podcastData.episodes || []).filter(
                           <p><strong>{plain.headline}</strong></p>
                         )}
                         <p>{plain.summary}</p>
+                        {plainAudio && (
+                          <p class="meta">
+                            <a href={plainAudio.url}>
+                              {copy.storyAudio.listenPlain} (MP3{plainAudio.duration_label ? `, ${plainAudio.duration_label}` : ''})
+                            </a>
+                          </p>
+                        )}
                         {plain.facts && plain.facts.length > 0 && (
                           <ul>
                             {plain.facts.map((pf) => (
@@ -234,10 +259,9 @@ const episodesWithTranscript = (podcastData.episodes || []).filter(
                       {factItems.map((item) => (
                         <li>
                           <p>{item.text}</p>
-                          {item.proofs && item.proofs.map((proof) => (
+                          {item.proofs && item.proofs.slice(0, 1).map((proof) => (
                             <blockquote>
-                              “{proof.quote}” — {tp.proofPrefix}:{' '}
-                              <a href={proof.url}>{proof.outlet}</a>
+                              “{proof.quote}” — <a href={proof.url}>{proof.outlet}</a>
                             </blockquote>
                           ))}
                         </li>
@@ -278,20 +302,26 @@ const episodesWithTranscript = (podcastData.episodes || []).filter(
         </p>
       </section>
 
-      {(briefingData.available && briefingData.cues && briefingData.cues.length > 0) ||
-      episodesWithTranscript.length > 0 ? (
+      {briefingData.available && briefingData.cues && briefingData.cues.length > 0 ? (
         <section aria-labelledby="transcripts-heading">
           <h2 id="transcripts-heading">{tp.transcriptsHeading}</h2>
-          {briefingData.available && briefingData.cues && briefingData.cues.length > 0 && (
-            <article>
-              <h3>{copy.briefing.heading} ({briefingData.date})</h3>
-              <ol>
-                {briefingData.cues.map((cue) => (
-                  <li>[{cue.timestamp}] {cue.text}</li>
-                ))}
-              </ol>
-            </article>
-          )}
+          <article>
+            <h3>{copy.briefing.heading} ({briefingData.date})</h3>
+            <ol>
+              {briefingData.cues.map((cue) => (
+                <li>[{cue.timestamp}] {cue.text}</li>
+              ))}
+            </ol>
+            {episodesWithTranscript.length > 0 && (
+              <p class="meta">
+                <a href={localizePath(lang, '/podcast/')}>{tp.podcastLink}</a>
+              </p>
+            )}
+          </article>
+        </section>
+      ) : episodesWithTranscript.length > 0 ? (
+        <section aria-labelledby="transcripts-heading">
+          <h2 id="transcripts-heading">{tp.transcriptsHeading}</h2>
           {episodesWithTranscript.map((ep) => (
             <article>
               <h3>{ep.title}</h3>
@@ -326,5 +356,5 @@ const episodesWithTranscript = (podcastData.episodes || []).filter(
         <a href="/podcast.xml">podcast.xml</a>
       </p>
     </footer>
-  </body>
+    </body>
 </html>

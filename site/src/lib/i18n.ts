@@ -101,6 +101,7 @@ export interface UiCopy {
   curatedStories: string;
   proofBadge: (publishers: number) => string;
   proofPercentBadge: string;
+  approvalLabels: { twoDesk: string; preapproved: string };
   sourcesFirstLabel: string;
   jumpTo: string;
   leadPrefix: string;
@@ -123,6 +124,15 @@ export interface UiCopy {
   storyCount: (n: number) => string;
   factsCount: (n: number) => string;
   outletsCount: (n: number) => string;
+  storyAudio: {
+    listenSummary: string;
+    listenPlain: string;
+    downloadMp3: string;
+    directLink: string;
+    aiVoiceNote: string;
+    aiVoiceTranslatedNote: string;
+    playerAriaLabel: (headline: string) => string;
+  };
   briefing: {
     badge: string;
     heading: string;
@@ -337,7 +347,8 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     topDispatch: 'Top Dispatch',
     curatedStories: 'proven stories',
     proofBadge: (n) => `100% Proven · ${n} publishers`,
-    proofPercentBadge: 'Two-desk sign-off · 100% proof',
+    proofPercentBadge: '100% proof · Sources first',
+    approvalLabels: { twoDesk: 'Two-desk review', preapproved: 'Pre-approved outlets' },
     sourcesFirstLabel: 'Primary Sources',
     jumpTo: 'Jump to:',
     leadPrefix: 'Lead',
@@ -353,15 +364,24 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     watchDailyBriefing: 'Watch Daily Video Briefing',
     allSectionCoverage: (name) => `All ${name} coverage`,
     noStoriesInTier: (name) =>
-      `No story met the proof rule in ${name} today. Kcxu.news requires two independent publishers, exact source quotes for every fact, and two-desk sign-off before any story appears.`,
-    emptyEditionTitle: 'No stories met the proof and sign-off rule for this edition yet',
+      `No story met the proof rule in ${name} today. Kcxu.news requires two independent publishers, exact source quotes for every fact, and clearance via two-desk sign-off or pre-approved outlets before any story appears.`,
+    emptyEditionTitle: 'No stories met the proof and clearance rule for this edition yet',
     emptyEditionBody:
-      'Kcxu.news publishes a story only after every fact is verified against live source links from two independent publishers and both the Standards Editor and Fairness Editor sign off. When an edition is still under verification, we show this empty state rather than unproven or sample stories.',
+      'Kcxu.news publishes a website story only after every fact is verified against live source links from two independent publishers and cleared by both the Standards and Fairness Editors—or from KCXU pre-approved outlets. Video, audio, and email always require both desks.',
     emptyEditionCta: 'Read Editorial Standards & Proof Rules →',
     emptyEditionPendingLabel: 'Proof & Two-Desk Sign-Off Gate Active',
     storyCount: (n) => `${n} ${n === 1 ? 'story' : 'stories'}`,
     factsCount: (n) => `${n} facts`,
     outletsCount: (n) => `${n} sources`,
+    storyAudio: {
+      listenSummary: 'Listen to summary',
+      listenPlain: 'Listen in plain language',
+      downloadMp3: 'MP3 audio',
+      directLink: 'Download MP3',
+      aiVoiceNote: 'AI-generated voice from verified facts',
+      aiVoiceTranslatedNote: 'AI-generated voice from verified facts (machine translation)',
+      playerAriaLabel: (headline) => `Audio summary for: ${headline}`,
+    },
     briefing: {
       badge: 'Daily Video Briefing',
       heading: "Today's Newsroom Briefing",
@@ -387,15 +407,15 @@ export const UI_COPY: Record<Lang, UiCopy> = {
       p2Title: '02 · 100% Proof & Two Publishers',
       p2Body:
         'Single-source stories do not appear. Every fact carries a verified quote from a linked page, and the main claim requires quotes from two independent publishers.',
-      p3Title: '03 · Unbiased & Two-Desk Sign-Off',
+      p3Title: '03 · Unbiased · Two-Desk or Pre-Approved Clearance',
       p3Body:
-        'Plain, neutral words with no opinion or loaded labels. Both the Standards Editor and Fairness Editor must approve the exact draft before anything is published.',
+        'Plain, neutral words with no opinion or loaded labels. Every story is labelled with how it was cleared: two-desk sign-off or pre-approved outlets. Video, audio, and email always need both desks.',
     },
     standardsPage: {
       kicker: 'KCXU 92.7 FM · Binding Newsroom Charter',
       title: 'Editorial Standards',
       subtitle:
-        'Unbiased, factual reporting comes before speed, reach, and looks. Every story on Kcxu.news must pass 100% source-quote proof and independent two-desk sign-off.',
+        'Unbiased, factual reporting comes before speed, reach, and looks. Every story passes 100% source-quote proof and is labelled as cleared by two-desk review or pre-approved outlets.',
       charterNotice: 'Built directly from EDITORIAL-STANDARDS.md',
       unbiasedCalloutKicker: 'Our Core Promise',
       unbiasedCalloutTitle: 'Unbiased Reporting',
@@ -603,7 +623,8 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     topDispatch: 'Boletín Principal',
     curatedStories: 'noticias probadas',
     proofBadge: (n) => `100 % Probada · ${n} medios`,
-    proofPercentBadge: 'Aprobación doble · 100 % pruebas',
+    proofPercentBadge: '100 % pruebas · Fuentes primero',
+    approvalLabels: { twoDesk: 'Revisión de dos mesas', preapproved: 'Medios preaprobados' },
     sourcesFirstLabel: 'Fuentes Principales',
     jumpTo: 'Ir a:',
     leadPrefix: 'Destacada',
@@ -619,15 +640,24 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     watchDailyBriefing: 'Ver boletín diario en video',
     allSectionCoverage: (name) => `Toda la cobertura: ${name}`,
     noStoriesInTier: (name) =>
-      `Ninguna noticia cumplió la regla de prueba en ${name} hoy. Kcxu.news exige dos medios independientes, citas exactas por cada hecho y aprobación de dos mesas editoriales.`,
-    emptyEditionTitle: 'Aún no hay noticias que hayan superado la verificación de pruebas y la aprobación doble',
+      `Ninguna noticia cumplió la regla de prueba en ${name} hoy. Kcxu.news exige dos medios independientes, citas exactas por cada hecho y validación por dos mesas o medios preaprobados.`,
+    emptyEditionTitle: 'Aún no hay noticias que hayan superado la verificación de pruebas y validación',
     emptyEditionBody:
-      'Kcxu.news publica una noticia solo cuando cada hecho está respaldado por citas exactas de dos medios independientes y cuenta con la firma del Editor de Estándares y del Editor de Imparcialidad.',
+      'Kcxu.news publica una noticia web solo cuando cada hecho cuenta con citas exactas de dos medios independientes y aprobación de ambas mesas editoriales o de medios preaprobados. Video, audio y correo requieren siempre ambas mesas.',
     emptyEditionCta: 'Leer Estándares Editoriales y Reglas de Prueba →',
     emptyEditionPendingLabel: 'Verificación de Pruebas y Aprobación Doble Activa',
     storyCount: (n) => `${n} ${n === 1 ? 'noticia' : 'noticias'}`,
     factsCount: (n) => `${n} hechos`,
     outletsCount: (n) => `${n} fuentes`,
+    storyAudio: {
+      listenSummary: 'Escuchar resumen',
+      listenPlain: 'Escuchar en lenguaje sencillo',
+      downloadMp3: 'Audio MP3',
+      directLink: 'Descargar MP3',
+      aiVoiceNote: 'Voz generada por IA a partir de hechos verificados',
+      aiVoiceTranslatedNote: 'Voz generada por IA a partir de hechos verificados (traducción automática)',
+      playerAriaLabel: (headline) => `Resumen en audio: ${headline}`,
+    },
     briefing: {
       badge: 'Boletín Diario en Video',
       heading: 'Boletín Informativo de Hoy',
@@ -653,15 +683,15 @@ export const UI_COPY: Record<Lang, UiCopy> = {
       p2Title: '02 · 100 % Pruebas y Dos Medios',
       p2Body:
         'No se publican noticias de una sola fuente. Cada hecho lleva una cita verificada y la afirmación principal requiere citas de dos medios independientes.',
-      p3Title: '03 · Imparcialidad y Doble Aprobación',
+      p3Title: '03 · Imparcialidad · Revisión Doble o Medios Preaprobados',
       p3Body:
-        'Lenguaje neutral, sin opinión ni etiquetas sesgadas. El Editor de Estándares y el Editor de Imparcialidad aprueban el borrador exacto antes de publicar.',
+        'Lenguaje neutral, sin opinión ni etiquetas sesgadas. Cada noticia indica cómo fue validada: revisión de dos mesas o medios preaprobados. Video, audio y boletín siempre requieren ambas mesas.',
     },
     standardsPage: {
       kicker: 'KCXU 92.7 FM · Estatuto Editorial Vinculante',
       title: 'Estándares Editoriales',
       subtitle:
-        'La información imparcial y basada en hechos está por encima de la velocidad, el alcance y la apariencia. Cada noticia debe superar el 100 % de verificación de citas y aprobación doble.',
+        'La información imparcial y basada en hechos está por encima de la velocidad, el alcance y la apariencia. Cada noticia supera el 100 % de verificación de citas y muestra si fue validada por dos mesas o medios preaprobados.',
       charterNotice: 'Generado directamente desde EDITORIAL-STANDARDS.md',
       unbiasedCalloutKicker: 'Nuestra Promesa Central',
       unbiasedCalloutTitle: 'Información Imparcial (Unbiased Reporting)',
@@ -869,7 +899,8 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     topDispatch: 'Bản Tin Tiêu Điểm',
     curatedStories: 'tin đã chứng minh',
     proofBadge: (n) => `Chứng cứ 100% · ${n} cơ quan`,
-    proofPercentBadge: 'Hai bàn duyệt · 100% chứng cứ',
+    proofPercentBadge: '100% chứng cứ · Nguồn gốc đầu tiên',
+    approvalLabels: { twoDesk: 'Duyệt hai bàn biên tập', preapproved: 'Nguồn phê duyệt sẵn' },
     sourcesFirstLabel: 'Nguồn Tin Gốc',
     jumpTo: 'Đi tới:',
     leadPrefix: 'Tin chính',
@@ -885,15 +916,24 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     watchDailyBriefing: 'Xem bản tin video hằng ngày',
     allSectionCoverage: (name) => `Tất cả tin ${name}`,
     noStoriesInTier: (name) =>
-      `Hôm nay chưa có tin nào đạt quy tắc chứng cứ ở mục ${name}. Kcxu.news yêu cầu hai cơ quan độc lập, trích dẫn nguyên văn cho từng dữ kiện và xác nhận của hai bàn biên tập.`,
-    emptyEditionTitle: 'Chưa có tin nào vượt qua vòng kiểm chứng chứng cứ và duyệt hai bàn biên tập',
+      `Hôm nay chưa có tin nào đạt quy tắc chứng cứ ở mục ${name}. Kcxu.news yêu cầu hai cơ quan độc lập, trích dẫn nguyên văn và phê duyệt hai bàn hoặc từ nguồn phê duyệt sẵn.`,
+    emptyEditionTitle: 'Chưa có tin nào vượt qua vòng kiểm chứng chứng cứ và phê duyệt',
     emptyEditionBody:
-      'Kcxu.news chỉ đăng tin khi mọi dữ kiện đều có trích dẫn nguyên văn từ hai cơ quan báo chí độc lập và được cả Biên tập Chuẩn mực lẫn Biên tập Công bằng phê duyệt.',
+      'Kcxu.news chỉ đăng tin web khi mọi dữ kiện có trích dẫn nguyên văn từ hai cơ quan độc lập và được duyệt bởi hai bàn biên tập hoặc từ các cơ quan phê duyệt sẵn. Video, âm thanh và email luôn cần cả hai bàn.',
     emptyEditionCta: 'Đọc Chuẩn Mực Biên Tập & Quy Tắc Chứng Cứ →',
     emptyEditionPendingLabel: 'Cổng Kiểm Chứng & Duyệt Hai Bàn Đang Hoạt Động',
     storyCount: (n) => `${n} tin`,
     factsCount: (n) => `${n} dữ kiện`,
     outletsCount: (n) => `${n} nguồn`,
+    storyAudio: {
+      listenSummary: 'Nghe bản tóm tắt',
+      listenPlain: 'Nghe bản dễ hiểu',
+      downloadMp3: 'Âm thanh MP3',
+      directLink: 'Tải MP3',
+      aiVoiceNote: 'Giọng đọc AI từ dữ kiện đã xác minh',
+      aiVoiceTranslatedNote: 'Giọng đọc AI từ dữ kiện đã xác minh (bản dịch máy)',
+      playerAriaLabel: (headline) => `Bản tóm tắt âm thanh: ${headline}`,
+    },
     briefing: {
       badge: 'Bản Tin Video Hằng Ngày',
       heading: 'Bản Tin Tổng Hợp Hôm Nay',
@@ -919,15 +959,15 @@ export const UI_COPY: Record<Lang, UiCopy> = {
       p2Title: '02 · Chứng Cứ 100% & Hai Nguồn Độc Lập',
       p2Body:
         'Không đăng tin một nguồn. Mọi dữ kiện phải có trích dẫn nguyên văn từ trang gốc và luận điểm chính cần trích dẫn từ hai nhà xuất bản độc lập.',
-      p3Title: '03 · Khách Quan & Hai Bàn Phê Duyệt',
+      p3Title: '03 · Khách Quan · Duyệt Hai Bàn Hoặc Nguồn Phê Duyệt Sẵn',
       p3Body:
-        'Ngôn từ trung lập, không thiên vị hay bình luận. Cả Biên tập Chuẩn mực và Biên tập Công bằng phải duyệt bản thảo trước khi phát hành.',
+        'Ngôn từ trung lập, không thiên vị hay bình luận. Mỗi tin ghi rõ cách duyệt: hai bàn biên tập hoặc nguồn phê duyệt sẵn. Video, âm thanh và email luôn cần cả hai bàn.',
     },
     standardsPage: {
       kicker: 'KCXU 92.7 FM · Hiến Chương Biên Tập Bắt Buộc',
       title: 'Chuẩn Mực Biên Tập',
       subtitle:
-        'Tin tức khách quan và đúng sự thật luôn đứng trước tốc độ, lượng xem và hình thức. Mọi bản tin phải đạt kiểm chứng trích dẫn 100% và được hai bàn duyệt độc lập.',
+        'Tin tức khách quan và đúng sự thật luôn đứng trước tốc độ, lượng xem và hình thức. Mọi bản tin đạt kiểm chứng trích dẫn 100% và ghi rõ duyệt hai bàn hay nguồn phê duyệt sẵn.',
       charterNotice: 'Xây dựng trực tiếp từ EDITORIAL-STANDARDS.md',
       unbiasedCalloutKicker: 'Cam Kết Cốt Lõi',
       unbiasedCalloutTitle: 'Đưa Tin Khách Quan (Unbiased Reporting)',
@@ -1128,7 +1168,8 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     topDispatch: '头条简报',
     curatedStories: '条核实报道',
     proofBadge: (n) => `100% 证据核实 · ${n}家独立媒体`,
-    proofPercentBadge: '双编辑台签核 · 100% 证据',
+    proofPercentBadge: '100% 证据 · 信源优先',
+    approvalLabels: { twoDesk: '双编辑台签核', preapproved: '预批准媒体' },
     sourcesFirstLabel: '原始信源',
     jumpTo: '快速跳转：',
     leadPrefix: '头条',
@@ -1144,15 +1185,24 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     watchDailyBriefing: '观看每日视频简报',
     allSectionCoverage: (name) => `查看全部${name}报道`,
     noStoriesInTier: (name) =>
-      `今日「${name}」板块暂无符合证据核实规则的报道。Kcxu.news 要求两家独立媒体、每条事实附原文引文并通过双编辑台签核。`,
-    emptyEditionTitle: '本期尚无报道通过证据核实与双编辑台签核',
+      `今日「${name}」板块暂无符合证据核实规则的报道。Kcxu.news 要求两家独立媒体、每条事实附原文引文，并通过双编辑台签核或来自预批准媒体。`,
+    emptyEditionTitle: '本期尚无报道通过证据核实与发布审核',
     emptyEditionBody:
-      'Kcxu.news 仅在每条事实通过两家独立媒体的实时原文引文校验，并获准则编辑与公正编辑分别签核后才发布报道。核实完成前页面如实显示空状态，绝不展示未核实或示例报道。',
+      'Kcxu.news 仅在每条事实通过两家独立媒体的原文引文校验，并获双编辑台签核或来自 KCXU 预批准媒体时才发布网页报道；视频、音频与电子报始终需要双编辑台签核。',
     emptyEditionCta: '阅读编辑准则与证据规则 →',
     emptyEditionPendingLabel: '证据校验与双编辑台签核门控已启用',
     storyCount: (n) => `${n} 条报道`,
     factsCount: (n) => `${n} 条事实`,
     outletsCount: (n) => `${n} 个信源`,
+    storyAudio: {
+      listenSummary: '收听新闻摘要',
+      listenPlain: '收听简明版语音',
+      downloadMp3: 'MP3 音频',
+      directLink: '下载 MP3',
+      aiVoiceNote: '由 AI 根据核实事实生成的语音播报',
+      aiVoiceTranslatedNote: '由 AI 根据核实事实生成的语音播报（机器翻译）',
+      playerAriaLabel: (headline) => `新闻摘要语音：${headline}`,
+    },
     briefing: {
       badge: '每日视频简报',
       heading: '今日新闻室简报',
@@ -1178,15 +1228,15 @@ export const UI_COPY: Record<Lang, UiCopy> = {
       p2Title: '02 · 100% 证据与双独立媒体',
       p2Body:
         '绝不刊登单一信源报道。每条事实均附链接原页逐字引文，核心事实须有两家独立媒体引文佐证。',
-      p3Title: '03 · 客观中立与双编辑台签核',
+      p3Title: '03 · 客观中立 · 双编辑台或预批准标注',
       p3Body:
-        '使用平实中立措辞，排除评论与情绪标签。准则编辑与公正编辑均须对当前稿件签核通过方可发布。',
+        '使用平实中立措辞，排除评论与情绪标签。每篇报道均标注放行方式：双编辑台签核或预批准媒体；视频、音频与电子报始终须经双编辑台签核。',
     },
     standardsPage: {
       kicker: 'KCXU 92.7 FM · 具有约束力的新闻室宪章',
       title: '编辑准则',
       subtitle:
-        '客观、基于事实的报道高于速度、传播与外观。Kcxu.news 上的每条报道均须通过 100% 引文证据校验与双编辑台独立签核。',
+        '客观、基于事实的报道高于速度、传播与外观。每篇报道均通过 100% 引文证据校验，并清晰标注双编辑台签核或预批准媒体放行。',
       charterNotice: '直接构建自 EDITORIAL-STANDARDS.md',
       unbiasedCalloutKicker: '核心承诺',
       unbiasedCalloutTitle: '无偏见报道（Unbiased Reporting）',
@@ -1384,7 +1434,8 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     topDispatch: 'Pangunahing Ulat',
     curatedStories: 'napatunayang balita',
     proofBadge: (n) => `100% Patunay · ${n} tagapaglathala`,
-    proofPercentBadge: 'Dalawang desk sign-off · 100% patunay',
+    proofPercentBadge: '100% patunay · Pinagkukunan muna',
+    approvalLabels: { twoDesk: 'Dalawang desk review', preapproved: 'Pre-approved outlets' },
     sourcesFirstLabel: 'Mga Pangunahing Pinagkukunan',
     jumpTo: 'Pumunta sa:',
     leadPrefix: 'Pangunahin',
@@ -1400,15 +1451,24 @@ export const UI_COPY: Record<Lang, UiCopy> = {
     watchDailyBriefing: 'Panoorin ang Araw-Araw na Video Briefing',
     allSectionCoverage: (name) => `Lahat ng balitang ${name}`,
     noStoriesInTier: (name) =>
-      `Walang balitang pumasa sa patakaran ng patunay sa ${name} ngayong araw. Kinakailangan ng Kcxu.news ang dalawang independiyenteng tagapaglathala, eksaktong sipi sa bawat detalye, at pag-apruba ng dalawang desk.`,
-    emptyEditionTitle: 'Wala pang balitang pumasa sa pagsusuri ng patunay at dalawang desk sign-off',
+      `Walang balitang pumasa sa patakaran ng patunay sa ${name} ngayong araw. Kinakailangan ng Kcxu.news ang dalawang independiyenteng tagapaglathala, eksaktong sipi, at clearance mula sa dalawang desk o pre-approved outlets.`,
+    emptyEditionTitle: 'Wala pang balitang pumasa sa pagsusuri ng patunay at clearance',
     emptyEditionBody:
-      'Naglalathala lamang ang Kcxu.news ng balita matapos mapatunayan ang bawat detalye sa dalawang independiyenteng tagapaglathala at maaprubahan ng Standards Editor at Fairness Editor.',
+      'Naglalathala lamang ang Kcxu.news ng balita sa website matapos mapatunayan ang bawat detalye sa dalawang independiyenteng tagapaglathala at maaprubahan ng dalawang desk o mula sa mga pre-approved outlet. Kailangan pa rin ng dalawang desk para sa video, audio, at email.',
     emptyEditionCta: 'Basahin ang Pamantayang Editoryal at Patakaran sa Patunay →',
     emptyEditionPendingLabel: 'Aktibo ang Pagsusuri ng Patunay at Dalawang Desk Sign-Off',
     storyCount: (n) => `${n} balita`,
     factsCount: (n) => `${n} detalye`,
     outletsCount: (n) => `${n} pinagkukunan`,
+    storyAudio: {
+      listenSummary: 'Pakinggan ang buod',
+      listenPlain: 'Pakinggan sa payak na wika',
+      downloadMp3: 'Audio na MP3',
+      directLink: 'I-download ang MP3',
+      aiVoiceNote: 'Boses na AI-generated mula sa mga napatunayang detalye',
+      aiVoiceTranslatedNote: 'Boses na AI-generated mula sa mga napatunayang detalye (salin ng makina)',
+      playerAriaLabel: (headline) => `Audio na buod para sa: ${headline}`,
+    },
     briefing: {
       badge: 'Araw-Araw na Video Briefing',
       heading: 'Ulat ng Newsroom Ngayong Araw',
@@ -1434,15 +1494,15 @@ export const UI_COPY: Record<Lang, UiCopy> = {
       p2Title: '02 · 100% Patunay at Dalawang Tagapaglathala',
       p2Body:
         'Hindi inilalathala ang iisang pinagkukunan. Bawat detalye ay may eksaktong sipi at ang pangunahing pahayag ay may sipi mula sa dalawang independiyenteng outlet.',
-      p3Title: '03 · Walang Kinikilingan at Dalawang Desk Sign-Off',
+      p3Title: '03 · Walang Kinikilingan · Dalawang Desk o Pre-Approved',
       p3Body:
-        'Simple at neutral na salita, walang opinyon. Parehong dapat pumasa sa Standards Editor at Fairness Editor bago ilathala.',
+        'Simple at neutral na salita, walang opinyon. May malinaw na label ang bawat balita kung dumaan sa dalawang desk o pre-approved outlets. Kailangan pa rin ng dalawang desk para sa video, audio, at email.',
     },
     standardsPage: {
       kicker: 'KCXU 92.7 FM · Opisyal na Patakaran ng Newsroom',
       title: 'Pamantayang Editoryal',
       subtitle:
-        'Ang patas at makatotohanang pag-uulat ay mas mahalaga kaysa bilis, dami ng mambabasa, o hitsura. Bawat balita ay dumadaan sa 100% patunay at dalawang desk sign-off.',
+        'Ang patas at makatotohanang pag-uulat ay mas mahalaga kaysa bilis, dami ng mambabasa, o hitsura. Bawat balita ay dumadaan sa 100% patunay at may malinaw na label ng clearance.',
       charterNotice: 'Direktang hango sa EDITORIAL-STANDARDS.md',
       unbiasedCalloutKicker: 'Pangunahing Pangako',
       unbiasedCalloutTitle: 'Patas at Walang Kinikilingang Pag-uulat (Unbiased Reporting)',

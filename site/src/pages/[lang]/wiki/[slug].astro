@@ -1,0 +1,12 @@
+---
+import WikiPageView from '../../../views/WikiPageView.astro';
+import wiki from '../../../lib/wiki-data.json';
+import { NON_ENGLISH_LANGS, type NonEnglishLang } from '../../../lib/i18n';
+
+export function getStaticPaths() {
+  return NON_ENGLISH_LANGS.flatMap((lang) => wiki.pages.map((p) => ({ params: { lang, slug: p.slug } })));
+}
+const { lang, slug } = Astro.params as { lang: NonEnglishLang; slug: string };
+---
+
+<WikiPageView lang={lang} slug={slug} />

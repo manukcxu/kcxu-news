@@ -10,9 +10,11 @@
     "podcast:generate": "node scripts/generate-podcastfy.mjs",
     "podcast:youtube": "node scripts/render-podcast-youtube.mjs",
     "podcast:all": "node scripts/generate-podcastfy.mjs && node scripts/render-podcast-youtube.mjs",
+    "audio:stories": "node scripts/generate-story-audio.mjs",
+    "build:newsletters": "node scripts/build-newsletters.mjs",
     "notebook:sync": "node scripts/push-open-notebook.mjs",
     "dev": "node scripts/update-stories.mjs --allow-empty-build && astro dev",
-    "build": "node scripts/update-stories.mjs --allow-empty-build && node scripts/update-weather.mjs --allow-cached && astro build",
+    "build": "node scripts/update-stories.mjs --allow-empty-build && node scripts/generate-story-audio.mjs --allow-existing && node scripts/update-weather.mjs --allow-cached && node scripts/build-newsletters.mjs && astro build",
     "preview": "astro preview",
     "test": "node scripts/health-check.mjs",
     "screenshots": "node scripts/capture-screenshots.mjs"

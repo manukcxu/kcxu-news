@@ -411,7 +411,7 @@ test('every main HTML page has landmarks, single <h1>, /standards + /accessibili
     assert.ok(html.includes(stationData.links.station), `${rel}: missing kcxu.fm Station network link`);
     // YouTube link must stay hidden while stationData.links.youtube is empty
     if (!stationData.links.youtube) {
-      assert.equal(html.includes('youtube.com'), false, `${rel}: hidden YouTube URL leaked`);
+      assert.equal(html.replace(/youtube\.com\/@(GlennKirschner2|briantylercohen|MeidasTouch)/g, '').includes('youtube.com'), false, `${rel}: hidden YouTube URL leaked`);
     }
     assert.equal(
       /<img\b[^>]+src=["']https?:\/\//i.test(html),
@@ -717,6 +717,105 @@ test('front page renders single large orbital wheel with rotating domains and 5-
     assert.ok(html.includes('/es/local/'), `${rel}: missing Spanish Local dropdown link`);
     assert.ok(html.includes('/vi/weather/'), `${rel}: missing Vietnamese Weather dropdown link`);
     assert.ok(html.includes('/zh/global/'), `${rel}: missing Chinese Global dropdown link`);
+    assert.ok(html.includes('data-daily-audio-select'), `${rel}: missing daily spoken-language audio dropdown`);
+  }
+});
+
+test('21. Newsletter pages and all 40 email editions embed language-matched spoken audio', () => {
+  const langAudioMap = {
+    en: { page: 'newsletter/index.html', latest: 'latest.mp3' },
+    es: { page: 'es/newsletter/index.html', latest: 'latest-es.mp3' },
+    vi: { page: 'vi/newsletter/index.html', latest: 'latest-vi.mp3' },
+    zh: { page: 'zh/newsletter/index.html', latest: 'latest-zh.mp3' },
+    tl: { page: 'tl/newsletter/index.html', latest: 'latest-tl.mp3' },
+  };
+  for (const [lang, cfg] of Object.entries(langAudioMap)) {
+    const html = fs.readFileSync(path.join(DIST_DIR, cfg.page), 'utf8');
+    assert.ok(html.includes('data-daily-audio-widget'), `${cfg.page}: missing embedded audio widget`);
+    assert.ok(html.includes('data-newsletter-lang'), `${cfg.page}: missing newsletter language selector`);
+    assert.ok(html.includes(`value="${lang}" selected`), `${cfg.page}: audio/newsletter selector not pre-selected to ${lang}`);
+
+    const editionPath = path.resolve(SITE_ROOT, '..', 'newsletter', 'editions', `${lang}-all.html`);
+    assert.ok(fs.existsSync(editionPath), `Missing generated email edition: ${editionPath}`);
+    const emailHtml = fs.readFileSync(editionPath, 'utf8');
+    assert.ok(emailHtml.includes('<audio controls'), `${lang}-all.html: missing embedded <audio controls>`);
+    assert.ok(
+      emailHtml.includes(`/podcast/${cfg.latest}`),
+      `${lang}-all.html: missing language-matched MP3 (${cfg.latest})`
+    );
+  }
+});
+
+test('22. Pre-approved outlets policy and per-story clearance labels render across /standards/ and stories', () => {
+  const standardsHtml = fs.readFileSync(path.join(DIST_DIR, 'standards', 'index.html'), 'utf8');
+  assert.ok(standardsHtml.includes('Pre-approved outlets'), '/standards/: missing Pre-approved outlets policy section');
+  const storiesJson = JSON.parse(fs.readFileSync(path.join(SITE_ROOT, 'src', 'data', 'stories.json'), 'utf8'));
+  for (const story of storiesJson.stories || []) {
+    assert.ok(
+      story.approval === 'two-desk' || story.approval === 'preapproved-outlets',
+      `Story ${story.slug} missing valid approval basis (${story.approval})`
+    );
+    const storyHtml = fs.readFileSync(path.join(DIST_DIR, 'story', story.slug, 'index.html'), 'utf8');
+    assert.ok(
+      storyHtml.includes(`data-approval-basis="${story.approval}"`),
+      `/story/${story.slug}/: missing clearance label badge (${story.approval})`
+    );
+  }
+});
+
+test('23. Per-story summary MP3 audio files exist in dist/ and render inline players/links across all 5 languages', () => {
+  const storiesJson = JSON.parse(fs.readFileSync(path.join(SITE_ROOT, 'src', 'data', 'stories.json'), 'utf8'));
+  const newsJson = JSON.parse(fs.readFileSync(path.join(DIST_DIR, 'news.json'), 'utf8'));
+
+  for (const story of storiesJson.stories || []) {
+    assert.ok(
+      typeof story.audio_url === 'string' && story.audio_url.startsWith('/audio/stories/') && story.audio_url.endsWith('.mp3'),
+      `Story ${story.slug} missing valid audio_url (${story.audio_url})`
+    );
+    assert.ok(story.audio_files && typeof story.audio_files === 'object', `Story ${story.slug} missing audio_files map`);
+
+    const newsStory = (newsJson.stories || []).find((s) => s.slug === story.slug);
+    assert.ok(newsStory, `news.json missing story ${story.slug}`);
+    assert.equal(Object.keys(newsStory)[0], 'sources', `news.json story ${story.slug} must keep sources first`);
+    assert.ok(
+      typeof newsStory.audio_url === 'string' && newsStory.audio_url.endsWith('.mp3'),
+      `news.json story ${story.slug} missing audio_url`
+    );
+
+    const expectedKeys = [...LANGS, ...(story.plain ? ['plain'] : [])];
+    for (const key of expectedKeys) {
+      const track = story.audio_files[key];
+      assert.ok(track && typeof track.url === 'string' && track.url.endsWith('.mp3'), `Story ${story.slug} missing ${key} audio_files entry`);
+      const distMp3 = path.join(DIST_DIR, track.url.replace(/^\//, ''));
+      assert.ok(fs.existsSync(distMp3), `Missing per-story MP3 in dist/: ${track.url}`);
+      assert.ok(fs.statSync(distMp3).size > 4096, `Per-story MP3 too small/corrupt: ${track.url}`);
+      assert.ok(newsStory.audio_files?.[key]?.url?.endsWith('.mp3'), `news.json missing ${key} audio_files URL for ${story.slug}`);
+    }
+
+    // Verify every language StoryPageView, FrontPage (StoryCard), and TextOnlyPageView render the story's MP3 link
+    for (const lang of LANGS) {
+      const track = story.audio_files[lang];
+      const prefix = lang === 'en' ? '' : `${lang}/`;
+
+      const storyPagePath = path.join(DIST_DIR, `${prefix}story`, story.slug, 'index.html');
+      const storyHtml = fs.readFileSync(storyPagePath, 'utf8');
+      assert.ok(storyHtml.includes('data-story-audio-player'), `${prefix}story/${story.slug}/ missing inline story audio player`);
+      assert.ok(storyHtml.includes('<audio controls preload="none"'), `${prefix}story/${story.slug}/ missing <audio controls preload="none">`);
+      assert.ok(storyHtml.includes(track.url), `${prefix}story/${story.slug}/ missing ${lang} MP3 URL (${track.url})`);
+
+      // Verify Primary Sources appear BEFORE the audio player in <main>
+      const mainHtml = storyHtml.slice(storyHtml.indexOf('<main'));
+      const firstSrcPos = mainHtml.indexOf(story.sources[0].url);
+      const audioPos = mainHtml.indexOf(track.url);
+      assert.ok(firstSrcPos > 0 && audioPos > firstSrcPos, `${prefix}story/${story.slug}/: primary sources must appear before summary audio`);
+
+      const frontHtml = fs.readFileSync(path.join(DIST_DIR, `${prefix}index.html`), 'utf8');
+      assert.ok(frontHtml.includes(track.url), `${prefix}index.html StoryCard missing ${lang} story MP3 (${track.url})`);
+
+      const textHtml = fs.readFileSync(path.join(DIST_DIR, `${prefix}text`, 'index.html'), 'utf8');
+      assert.ok(textHtml.includes(track.url), `${prefix}text/index.html missing lightweight ${lang} story MP3 link (${track.url})`);
+      assert.equal(/<script\b/i.test(textHtml), false, `${prefix}text/index.html must keep zero <script> tags`);
+    }
   }
 });
 

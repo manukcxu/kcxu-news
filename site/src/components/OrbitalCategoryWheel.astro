@@ -37,23 +37,28 @@ interface TopicOption {
   iconPath: string;
 }
 
+interface MandalaTopic {
+  slug: SectionSlug;
+  angleDeg: number;
+  xPct: string;
+  yPct: string;
+  accent: string;
+  glow: string;
+  iconPath: string;
+  count: number;
+  countLabel: string;
+  href: string;
+  name: string;
+  subtitle: string;
+  ctaLabel: string;
+  langs: Record<Lang, { href: string; name: string; nativeName: string; shortLabel: string; hreflang: string }>;
+}
+
 interface OrbitCategory {
   slug: OrbitCatSlug;
   accent: string;
-  glow: string;
-  gradient: string;
   sub: string;
   labels: Record<Lang, string>;
-  orbit: {
-    rx: number;
-    ry: number;
-    speed: number;
-    phase: number;
-    wobbleR: number;
-    wobbleFreq: number;
-    zoomSpeed: number;
-    zoomPhase: number;
-  };
   topics: TopicOption[];
 }
 
@@ -78,13 +83,106 @@ const ICONS = {
   alert: 'M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z',
 };
 
+const sectionCounts: Record<SectionSlug, number> = {
+  local: 0,
+  regional: 0,
+  state: 0,
+  national: 0,
+  global: 0,
+};
+for (const sec of storiesData.sections) {
+  sectionCounts[sec.slug] = sec.count;
+}
+
+const MANDALA_SPECS: Array<{
+  slug: SectionSlug;
+  accent: string;
+  glow: string;
+  iconPath: string;
+}> = [
+  { slug: 'local', accent: '#FF5A36', glow: 'rgba(255, 90, 54, 0.55)', iconPath: ICONS.pin },
+  { slug: 'regional', accent: '#38BDF8', glow: 'rgba(56, 189, 248, 0.55)', iconPath: ICONS.compass },
+  { slug: 'state', accent: '#A855F7', glow: 'rgba(168, 85, 247, 0.55)', iconPath: ICONS.civic },
+  { slug: 'national', accent: '#10B981', glow: 'rgba(16, 185, 129, 0.55)', iconPath: ICONS.flag },
+  { slug: 'global', accent: '#F59E0B', glow: 'rgba(245, 158, 11, 0.55)', iconPath: ICONS.globe },
+];
+
+const ORBIT_RADIUS_PCT = 43.0;
+
+const LANG_SELECTOR_LABEL: Record<Lang, string> = {
+  en: 'Language',
+  es: 'Idioma',
+  vi: 'Ngôn ngữ',
+  zh: '语言',
+  tl: 'Wika',
+};
+
+const LANG_SELECTOR_ARIA: Record<Lang, string> = {
+  en: 'Choose site language',
+  es: 'Elegir idioma del sitio',
+  vi: 'Chọn ngôn ngữ trang web',
+  zh: '选择网站语言',
+  tl: 'Pumili ng wika ng site',
+};
+
+const mandalaTopics: MandalaTopic[] = MANDALA_SPECS.map((spec, idx) => {
+  const angleDeg = idx * 72; // 0 = 12 o'clock (Local), 72, 144, 216, 288
+  const rad = (angleDeg * Math.PI) / 180;
+  const xPct = (50 + Math.sin(rad) * ORBIT_RADIUS_PCT).toFixed(2);
+  const yPct = (50 - Math.cos(rad) * ORBIT_RADIUS_PCT).toFixed(2);
+  const secCopy = copy.sections[spec.slug];
+  const count = sectionCounts[spec.slug] ?? 0;
+
+  const langs = {} as MandalaTopic['langs'];
+  for (const code of ALL_LANGS) {
+    langs[code] = {
+      href: localizePath(code, `/${spec.slug}/`),
+      name: UI_COPY[code].sections[spec.slug].name,
+      nativeName: LANG_META[code].nativeName,
+      shortLabel: LANG_META[code].shortLabel,
+      hreflang: LANG_META[code].hreflang,
+    };
+  }
+
+  return {
+    slug: spec.slug,
+    angleDeg,
+    xPct,
+    yPct,
+    accent: spec.accent,
+    glow: spec.glow,
+    iconPath: spec.iconPath,
+    count,
+    countLabel: copy.storyCount(count),
+    href: localizePath(lang, `/${spec.slug}/`),
+    name: secCopy.name,
+    subtitle: secCopy.subtitle,
+    ctaLabel: copy.allSectionCoverage(secCopy.name),
+    langs,
+  };
+});
+
+const defaultTopic = mandalaTopics[0];
+const mandalaPayload = JSON.stringify(
+  mandalaTopics.map((t) => ({
+    slug: t.slug,
+    angleDeg: t.angleDeg,
+    accent: t.accent,
+    glow: t.glow,
+    name: t.name,
+    subtitle: t.subtitle,
+    countLabel: t.countLabel,
+    href: t.href,
+    ctaLabel: t.ctaLabel,
+    langs: t.langs,
+  }))
+);
+
 const orbitCategories: OrbitCategory[] = [
   {
     slug: 'local',
     accent: '#FF5A36',
-    glow: 'rgba(255, 90, 54, 0.52)',
-    gradient: 'linear-gradient(135deg, #F97316, #F43F5E, #FBBF24)',
-    sub: 'San Jose · Mendocino',
+    sub: copy.sections.local.subtitle,
     labels: {
       en: UI_COPY.en.sections.local.name,
       es: UI_COPY.es.sections.local.name,
@@ -92,7 +190,6 @@ const orbitCategories: OrbitCategory[] = [
       zh: UI_COPY.zh.sections.local.name,
       tl: UI_COPY.tl.sections.local.name,
     },
-    orbit: { rx: 215, ry: 185, speed: 0.24, phase: 0.0, wobbleR: 26, wobbleFreq: 0.71, zoomSpeed: 0.88, zoomPhase: 0.3 },
     topics: [
       { id: 'schools', name: 'Schools & Sports', hash: '#section-stories', iconPath: ICONS.school },
       { id: 'civic', name: 'City Hall & Civic', hash: '#section-stories', iconPath: ICONS.civic },
@@ -103,9 +200,7 @@ const orbitCategories: OrbitCategory[] = [
   {
     slug: 'regional',
     accent: '#38BDF8',
-    glow: 'rgba(56, 189, 248, 0.52)',
-    gradient: 'linear-gradient(135deg, #38BDF8, #06B6D4, #6366F1)',
-    sub: 'Bay Area · NorCal',
+    sub: copy.sections.regional.subtitle,
     labels: {
       en: UI_COPY.en.sections.regional.name,
       es: UI_COPY.es.sections.regional.name,
@@ -113,7 +208,6 @@ const orbitCategories: OrbitCategory[] = [
       zh: UI_COPY.zh.sections.regional.name,
       tl: UI_COPY.tl.sections.regional.name,
     },
-    orbit: { rx: 232, ry: 196, speed: 0.19, phase: 1.05, wobbleR: 32, wobbleFreq: 0.53, zoomSpeed: 0.74, zoomPhase: 1.4 },
     topics: [
       { id: 'bay', name: 'Bay Area Housing', hash: '#section-stories', iconPath: ICONS.building },
       { id: 'coast', name: 'Coast & High Surf', hash: '#section-weather-heading', iconPath: ICONS.waves },
@@ -123,9 +217,7 @@ const orbitCategories: OrbitCategory[] = [
   {
     slug: 'state',
     accent: '#A855F7',
-    glow: 'rgba(168, 85, 247, 0.52)',
-    gradient: 'linear-gradient(135deg, #A855F7, #D946EF, #EC4899)',
-    sub: 'California',
+    sub: copy.sections.state.subtitle,
     labels: {
       en: UI_COPY.en.sections.state.name,
       es: UI_COPY.es.sections.state.name,
@@ -133,7 +225,6 @@ const orbitCategories: OrbitCategory[] = [
       zh: UI_COPY.zh.sections.state.name,
       tl: UI_COPY.tl.sections.state.name,
     },
-    orbit: { rx: 205, ry: 208, speed: 0.27, phase: 2.09, wobbleR: 25, wobbleFreq: 0.67, zoomSpeed: 0.96, zoomPhase: 2.5 },
     topics: [
       { id: 'capitol', name: 'Capitol & Policy', hash: '#section-stories', iconPath: ICONS.civic },
       { id: 'water', name: 'Water & Climate', hash: '#section-weather-heading', iconPath: ICONS.water },
@@ -143,9 +234,7 @@ const orbitCategories: OrbitCategory[] = [
   {
     slug: 'national',
     accent: '#10B981',
-    glow: 'rgba(16, 185, 129, 0.52)',
-    gradient: 'linear-gradient(135deg, #34D399, #14B8A6, #06B6D4)',
-    sub: 'United States',
+    sub: copy.sections.national.subtitle,
     labels: {
       en: UI_COPY.en.sections.national.name,
       es: UI_COPY.es.sections.national.name,
@@ -153,7 +242,6 @@ const orbitCategories: OrbitCategory[] = [
       zh: UI_COPY.zh.sections.national.name,
       tl: UI_COPY.tl.sections.national.name,
     },
-    orbit: { rx: 236, ry: 192, speed: 0.21, phase: 3.14, wobbleR: 30, wobbleFreq: 0.61, zoomSpeed: 0.81, zoomPhase: 3.6 },
     topics: [
       { id: 'investigative', name: 'Independent Watch', hash: '#section-stories', iconPath: ICONS.search },
       { id: 'rights', name: 'Policy & Courts', hash: '#section-stories', iconPath: ICONS.shield },
@@ -163,9 +251,7 @@ const orbitCategories: OrbitCategory[] = [
   {
     slug: 'global',
     accent: '#F59E0B',
-    glow: 'rgba(245, 158, 11, 0.52)',
-    gradient: 'linear-gradient(135deg, #FBBF24, #F97316, #FDE047)',
-    sub: 'World Desk',
+    sub: copy.sections.global.subtitle,
     labels: {
       en: UI_COPY.en.sections.global.name,
       es: UI_COPY.es.sections.global.name,
@@ -173,7 +259,6 @@ const orbitCategories: OrbitCategory[] = [
       zh: UI_COPY.zh.sections.global.name,
       tl: UI_COPY.tl.sections.global.name,
     },
-    orbit: { rx: 212, ry: 202, speed: 0.25, phase: 4.19, wobbleR: 28, wobbleFreq: 0.79, zoomSpeed: 0.91, zoomPhase: 4.7 },
     topics: [
       { id: 'world', name: 'World Diplomacy', hash: '#section-stories', iconPath: ICONS.globe },
       { id: 'homelands', name: 'MX · VN · PH · CN', hash: '#section-weather-heading', iconPath: ICONS.radio },
@@ -183,8 +268,6 @@ const orbitCategories: OrbitCategory[] = [
   {
     slug: 'weather',
     accent: '#60A5FA',
-    glow: 'rgba(96, 165, 250, 0.56)',
-    gradient: 'linear-gradient(135deg, #60A5FA, #38BDF8, #5EEAD4)',
     sub: primaryLocal ? `${primaryLocal.current.tempF}°F · ${alertCount} NWS` : 'NOAA · WMO',
     labels: {
       en: WEATHER_COPY.en.navLabel,
@@ -193,7 +276,6 @@ const orbitCategories: OrbitCategory[] = [
       zh: WEATHER_COPY.zh.navLabel,
       tl: WEATHER_COPY.tl.navLabel,
     },
-    orbit: { rx: 224, ry: 186, speed: 0.22, phase: 5.24, wobbleR: 29, wobbleFreq: 0.59, zoomSpeed: 0.77, zoomPhase: 5.8 },
     topics: [
       { id: 'alerts', name: `${alertCount} NWS Advisories`, hash: '#alerts', iconPath: ICONS.alert },
       { id: 'local', name: 'Local 5-Day Sky', hash: '#tier-local', iconPath: ICONS.sun },
@@ -204,7 +286,8 @@ const orbitCategories: OrbitCategory[] = [
 
 const outerPetals = Array.from({ length: 24 }, (_, i) => i * 15);
 const midPetals = Array.from({ length: 12 }, (_, i) => i * 30);
-const innerPetals = Array.from({ length: 8 }, (_, i) => i * 45);
+const medallionOuterPetals = Array.from({ length: 20 }, (_, i) => i * 18);
+const medallionInnerPetals = Array.from({ length: 10 }, (_, i) => i * 36);
 const menuIcons: Record<OrbitCatSlug, string> = {
   local: ICONS.pin,
   regional: ICONS.compass,
@@ -213,32 +296,35 @@ const menuIcons: Record<OrbitCatSlug, string> = {
   global: ICONS.globe,
   weather: ICONS.cloud,
 };
-const leadHeadline = storiesData.stories[0]?.headline || copy.topDispatch;
+const allDesksMenuLabel: Record<Lang, string> = {
+  en: 'All desks & weather',
+  es: 'Todas las secciones y clima',
+  vi: 'Tất cả chuyên mục & thời tiết',
+  zh: '全部栏目与天气',
+  tl: 'Lahat ng seksyon at panahon',
+};
+
+const pauseMotionLabel: Record<Lang, { pause: string; play: string }> = {
+  en: { pause: 'Pause motion', play: 'Play motion' },
+  es: { pause: 'Pausar', play: 'Reanudar' },
+  vi: { pause: 'Tạm dừng', play: 'Tiếp tục' },
+  zh: { pause: '暂停动效', play: '继续动效' },
+  tl: { pause: 'Ihinto', play: 'Ituloy' },
+};
 ---
 
 <section
   aria-labelledby="orbital-wheel-heading"
   class="kcxu-mandala-stage relative w-full text-paper"
   data-orbital-stage
+  data-mandala-topics={mandalaPayload}
+  data-active-lang={lang}
 >
-  <!-- FRAMELESS FULL-BLEED BACKGROUND LAYERS (Clipped horizontally so zero overflow on mobile/zoom) -->
+  <!-- FRAMELESS SACRED-GEOMETRY MANDALA BACKDROP (Clean dark canvas — video briefing lives cleanly below the mandala) -->
   <div class="kcxu-mandala-backdrop" aria-hidden="true">
-    <!-- Layer 0: Top News Video Background (muted ambient loop controlled by Pause button & reduced motion) -->
-    {briefingData.available && briefingData.videoPath && (
-      <video
-        muted
-        loop
-        playsinline
-        preload="metadata"
-        data-mandala-bg-video
-        class="kcxu-mandala-bg-video"
-      >
-        <source src={briefingData.videoPath} type="video/mp4" />
-      </video>
-    )}
     <div class="kcxu-mandala-scrim"></div>
 
-    <!-- Layer 1: Sacred-geometry mandala border -->
+    <!-- Sacred-geometry mandala border -->
     <div class="kcxu-border-band kcxu-border-top"></div>
     <div class="kcxu-border-band kcxu-border-bottom"></div>
     <div class="kcxu-border-band kcxu-border-left"></div>
@@ -246,124 +332,283 @@ const leadHeadline = storiesData.stories[0]?.headline || copy.topDispatch;
     {['tl', 'tr', 'bl', 'br'].map((pos) => (
       <svg viewBox="0 0 800 800" class={`kcxu-mandala-corner kcxu-corner-${pos}`}>
         <g class="kcxu-mandala-cw-slow" style="transform-origin: 400px 400px;">
-          <circle cx="400" cy="400" r="385" fill="none" stroke="#FF5A36" stroke-opacity="0.7" stroke-width="3" stroke-dasharray="10 12" />
+          <circle cx="400" cy="400" r="385" fill="none" stroke="#FF5A36" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="10 12" />
           {outerPetals.map((deg) => (
-            <path transform={`rotate(${deg} 400 400)`} d="M 400 26 C 432 88, 440 142, 400 196 C 360 142, 368 88, 400 26 Z" fill="#FF5A36" fill-opacity="0.12" stroke="#FF5A36" stroke-opacity="0.85" stroke-width="3" />
+            <path transform={`rotate(${deg} 400 400)`} d="M 400 26 C 432 88, 440 142, 400 196 C 360 142, 368 88, 400 26 Z" fill="#FF5A36" fill-opacity="0.09" stroke="#FF5A36" stroke-opacity="0.65" stroke-width="3" />
           ))}
         </g>
         <g class="kcxu-orbit-domain-ring" style="transform-origin: 400px 400px;">
-          <circle cx="400" cy="400" r="196" fill="none" stroke="#7DD3FC" stroke-opacity="0.85" stroke-width="3" />
+          <circle cx="400" cy="400" r="196" fill="none" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="3" />
           <path id={`kcxu-domain-path-${lang}-${pos}`} d="M 400, 400 m -168, 0 a 168,168 0 1,1 336,0 a 168,168 0 1,1 -336,0" fill="none" />
-          <text fill="#FDE68A" font-size="30" font-weight="700" letter-spacing="3" font-family="IBM Plex Mono, ui-monospace, monospace">
+          <text fill="#FDE68A" fill-opacity="0.85" font-size="30" font-weight="700" letter-spacing="3" font-family="IBM Plex Mono, ui-monospace, monospace">
             <textPath href={`#kcxu-domain-path-${lang}-${pos}`}>✦ KCXU.NEWS • KCXU.LIVE • KCXU.FM • 92.7 FM •</textPath>
           </text>
         </g>
         <g class="kcxu-mandala-cw-fast" style="transform-origin: 400px 400px;">
           {midPetals.map((deg) => (
-            <path transform={`rotate(${deg} 400 400)`} d="M 400 262 Q 440 330 400 396 Q 360 330 400 262 Z" fill="#7DD3FC" fill-opacity="0.16" stroke="#7DD3FC" stroke-opacity="0.8" stroke-width="3" />
+            <path transform={`rotate(${deg} 400 400)`} d="M 400 262 Q 440 330 400 396 Q 360 330 400 262 Z" fill="#7DD3FC" fill-opacity="0.12" stroke="#7DD3FC" stroke-opacity="0.65" stroke-width="3" />
           ))}
         </g>
       </svg>
     ))}
   </div>
 
-  <!-- FRAMELESS FOREGROUND OVERLAY -->
+  <!-- FRAMELESS FOREGROUND OVERLAY: Mandala + Inner Language Selector is the immediate first-screen focal point -->
   <div class="kcxu-hero-inner relative z-10 mx-auto max-w-6xl">
-    <!-- Minimal Floating Top Bar (No Box!) -->
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div class="flex flex-wrap items-center gap-2">
-        <h2
-          id="orbital-wheel-heading"
-          class="sr-only"
-        >
-          {copy.topDispatch} — {wxCopy.navLabel} &amp; 5-Language News Mandala
-        </h2>
-        <span class="inline-flex items-center gap-1.5 rounded-full bg-black/50 px-3 py-1 font-mono text-[11px] text-sky-200 backdrop-blur-sm">
-          <span class="h-1.5 w-1.5 rounded-full bg-signal-bright" aria-hidden="true"></span>
-          <span>Top News Video · {leadHeadline}</span>
-        </span>
-      </div>
+    <h2 id="orbital-wheel-heading" class="sr-only">
+      {copy.topDispatch} — {wxCopy.navLabel} &amp; 5-Language News Mandala
+    </h2>
 
-      <div class="flex flex-wrap items-center gap-2 font-mono text-[11px]">
-        <button
-          type="button"
-          data-orbit-pause-btn
-          aria-pressed="false"
-          class="inline-flex min-h-[34px] items-center gap-1.5 rounded-full bg-black/55 px-3.5 py-1 text-paper backdrop-blur-sm hover:bg-paper hover:text-ink transition-colors"
-        >
-          <span data-orbit-pause-label>Pause video &amp; mandala</span>
-        </button>
-        <a
-          href={localizePath(lang, '/standards/')}
-          class="inline-flex min-h-[34px] items-center rounded-full bg-emerald-950/70 px-3 py-1 text-emerald-200 backdrop-blur-sm hover:bg-emerald-900/80 transition-colors"
-        >
-          {copy.proofPercentBadge}
-        </a>
-      </div>
+    <!-- Single Slim Utility Line (wraps cleanly on 360px phones without touching the mandala frame) -->
+    <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+      <a
+        href={localizePath(lang, '/standards/')}
+        class="inline-flex min-h-[36px] items-center rounded-full bg-emerald-950/80 px-2.5 py-1 text-emerald-200 backdrop-blur-sm hover:bg-emerald-900/80 transition-colors"
+      >
+        {copy.proofPercentBadge}
+      </a>
+
+      <button
+        type="button"
+        data-orbit-pause-btn
+        data-label-pause={pauseMotionLabel[lang].pause}
+        data-label-play={pauseMotionLabel[lang].play}
+        aria-pressed="false"
+        class="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-white/20 bg-black/55 px-3 py-1 text-paper/90 backdrop-blur-sm hover:bg-paper hover:text-ink transition-colors"
+      >
+        <span data-orbit-pause-label>{pauseMotionLabel[lang].pause}</span>
+      </button>
     </div>
 
-    <p class="kcxu-hero-title">Kcxu<span class="text-signal-bright">.</span>news</p>
+    <!-- CENTRAL ROTATING KCXU MANDALA / MEDALLION TOPIC NAVIGATOR -->
+    <div class="kcxu-medallion-wrap">
+      <nav
+        aria-label={`${copy.topDispatch} — ${stationData.stationName}`}
+        class="kcxu-medallion-wheel"
+        data-mandala-wheel
+        style={`--mandala-accent: ${defaultTopic.accent}; --mandala-glow: ${defaultTopic.glow};`}
+      >
+        <!-- Decorative Sacred-Geometry Rotating Mandala Rings + Active Topic Pointer -->
+        <svg
+          viewBox="0 0 500 500"
+          class="kcxu-medallion-svg"
+          aria-hidden="true"
+        >
+          <defs>
+            <radialGradient id={`kcxu-medallion-halo-${lang}`} cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FF5A36" stop-opacity="0.22" />
+              <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.10" />
+              <stop offset="100%" stop-color="#02050F" stop-opacity="0" />
+            </radialGradient>
+          </defs>
 
-    <!-- Large white icon menu: one button per news section, each with a 5-language dropdown -->
-    <nav aria-label={copy.topDispatch} class="kcxu-icon-menu">
-      {orbitCategories.map((cat) => (
+          <!-- Ambient medallion aura -->
+          <circle cx="250" cy="250" r="240" fill={`url(#kcxu-medallion-halo-${lang})`} />
+
+          <!-- Outer slowly rotating lotus ring (clockwise) -->
+          <g class="kcxu-medallion-ring-outer" style="transform-origin: 250px 250px;">
+            <circle
+              cx="250"
+              cy="250"
+              r="236"
+              fill="none"
+              stroke="#FDE68A"
+              stroke-opacity="0.28"
+              stroke-width="1.5"
+              stroke-dasharray="5 9"
+            />
+            <circle
+              cx="250"
+              cy="250"
+              r="214"
+              fill="none"
+              stroke="#7DD3FC"
+              stroke-opacity="0.34"
+              stroke-width="1.5"
+            />
+            {medallionOuterPetals.map((deg) => (
+              <path
+                transform={`rotate(${deg} 250 250)`}
+                d="M 250 18 C 258 38, 260 52, 250 66 C 240 52, 242 38, 250 18 Z"
+                fill="#FF5A36"
+                fill-opacity="0.16"
+                stroke="#FDE68A"
+                stroke-opacity="0.48"
+                stroke-width="1.2"
+              />
+            ))}
+          </g>
+
+          <!-- Inner counter-rotating sacred-geometry ring framing the language circle -->
+          <g class="kcxu-medallion-ring-inner" style="transform-origin: 250px 250px;">
+            <circle
+              cx="250"
+              cy="250"
+              r="148"
+              fill="none"
+              stroke="#FF5A36"
+              stroke-opacity="0.48"
+              stroke-width="1.5"
+              stroke-dasharray="3 6"
+            />
+            {medallionInnerPetals.map((deg) => (
+              <path
+                transform={`rotate(${deg} 250 250)`}
+                d="M 250 102 Q 266 126 250 148 Q 234 126 250 102 Z"
+                fill="#38BDF8"
+                fill-opacity="0.14"
+                stroke="#7DD3FC"
+                stroke-opacity="0.52"
+                stroke-width="1.2"
+              />
+            ))}
+          </g>
+
+          <!-- Active-topic rotating beam & orbital marker (points straight to active topic) -->
+          <g
+            class="kcxu-medallion-pointer"
+            data-mandala-pointer
+            style="transform-origin: 250px 250px; transform: rotate(0deg);"
+          >
+            <path
+              d="M 250 250 L 214 42 A 214 214 0 0 1 286 42 Z"
+              fill="var(--mandala-accent, #FF5A36)"
+              fill-opacity="0.14"
+            />
+            <line
+              x1="250"
+              y1="148"
+              x2="250"
+              y2="46"
+              stroke="var(--mandala-accent, #FF5A36)"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-opacity="0.9"
+            />
+            <circle
+              cx="250"
+              cy="38"
+              r="7"
+              fill="var(--mandala-accent, #FF5A36)"
+              stroke="#FAF8F4"
+              stroke-width="2"
+            />
+          </g>
+        </svg>
+
+        <!-- Center Inner Circle: KCXU 92.7 FM Medallion + Clearly Labeled 5-Language Selector -->
+        <div class="kcxu-medallion-center" data-mandala-inner-circle>
+          <img
+            src={stationData.logoFullPath}
+            alt={`${stationData.stationName} — ${stationData.slogan} official medallion logo`}
+            width="1024"
+            height="1024"
+            loading="eager"
+            fetchpriority="high"
+            decoding="sync"
+            class="kcxu-medallion-logo"
+          />
+
+          <p id={`mandala-lang-label-${lang}`} class="kcxu-inner-lang-heading">
+            {LANG_SELECTOR_LABEL[lang]}
+          </p>
+
+          <div
+            role="group"
+            aria-labelledby={`mandala-lang-label-${lang}`}
+            aria-label={LANG_SELECTOR_ARIA[lang]}
+            class="kcxu-inner-lang-grid"
+            data-mandala-lang-selector
+          >
+            {ALL_LANGS.map((code) => {
+              const meta = LANG_META[code];
+              const isCurrent = code === lang;
+              return (
+                <a
+                  href={localizePath(code, '/')}
+                  hreflang={meta.hreflang}
+                  lang={meta.htmlLang}
+                  data-lang-select={code}
+                  aria-current={isCurrent ? 'page' : undefined}
+                  class:list={[
+                    'kcxu-inner-lang-btn',
+                    { 'kcxu-inner-lang-btn--active': isCurrent },
+                  ]}
+                >
+                  {meta.nativeName}
+                </a>
+              );
+            })}
+          </div>
+        </div>
+
+        <!-- Five Direct Localized Topic Links around the KCXU Mandala (Local, Regional, State, National, Global) -->
+        <div class="kcxu-mandala-nodes">
+          {mandalaTopics.map((topic, idx) => (
+            <a
+              href={topic.href}
+              class="kcxu-mandala-node"
+              data-mandala-node={topic.slug}
+              data-mandala-index={idx}
+              data-mandala-angle={topic.angleDeg}
+              data-mandala-active={idx === 0 ? 'true' : 'false'}
+              aria-label={`${topic.name} — ${topic.subtitle} (${topic.countLabel})`}
+              style={`left: ${topic.xPct}%; top: ${topic.yPct}%; --node-accent: ${topic.accent}; --node-glow: ${topic.glow};`}
+            >
+              <svg viewBox="0 0 24 24" class="kcxu-mandala-node-icon" aria-hidden="true">
+                <path d={topic.iconPath} />
+              </svg>
+              <span class="kcxu-mandala-node-label">{topic.name}</span>
+            </a>
+          ))}
+        </div>
+      </nav>
+
+      <!-- Quiet Secondary Quick Bar: Weather + Collapsible All-Desks Menu (no duplicate homepage language bars) -->
+      <div class="flex flex-wrap items-center justify-center gap-2 font-mono text-[11px]">
+        <a
+          href={localizePath(lang, '/weather/')}
+          class="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-white/20 bg-black/50 px-3 py-1 text-sky-200 backdrop-blur-sm hover:border-sky-300 hover:text-white transition-colors"
+        >
+          <span>{wxCopy.navLabel}</span>
+          {primaryLocal && <span class="text-white/80">· {primaryLocal.current.tempF}°F</span>}
+        </a>
+
         <details class="kcxu-cat-dropdown relative" data-orbit-dropdown>
-          <summary class="kcxu-menu-btn">
-            <svg viewBox="0 0 24 24" class="kcxu-menu-icon" aria-hidden="true">
-              <path d={menuIcons[cat.slug]} />
-            </svg>
-            <span class="kcxu-menu-label">{cat.labels[lang]} <span aria-hidden="true">▾</span></span>
+          <summary class="kcxu-desk-pill" style="--pill-accent: #FDE68A;">
+            <span>{allDesksMenuLabel[lang]}</span>
+            <span class="opacity-70 text-[10px]" aria-hidden="true">▾</span>
           </summary>
-
-          <div class="kcxu-cat-menu">
-            <div class="flex items-center justify-between border-b border-white/15 pb-1.5 font-mono text-[11px]">
-              <span class="font-semibold uppercase tracking-wider text-amber-300">{cat.labels[lang]}</span>
-              <span class="text-white/70">{cat.sub}</span>
-            </div>
-            <ul class="mt-1.5 space-y-1" role="list">
-              {ALL_LANGS.map((code) => (
-                <li>
-                  <a href={localizePath(code, `/${cat.slug}/`)} hreflang={LANG_META[code].hreflang} class="flex items-center justify-between rounded-sm px-2 py-2 text-sm text-white hover:bg-white/15">
-                    <span class="font-medium">{LANG_META[code].nativeName}</span>
-                    <span class="font-mono text-[11px] text-amber-200">{cat.labels[code]} →</span>
+          <div class="kcxu-cat-menu kcxu-cat-menu--wide">
+            <div class="grid gap-3 sm:grid-cols-2">
+              {orbitCategories.map((cat) => (
+                <div class="rounded-lg border border-white/10 bg-white/5 p-2.5">
+                  <a
+                    href={localizePath(lang, `/${cat.slug}/`)}
+                    class="flex items-center justify-between font-mono text-xs font-semibold text-amber-200 hover:underline"
+                  >
+                    <span>{cat.labels[lang]}</span>
+                    <span aria-hidden="true">→</span>
                   </a>
-                </li>
-              ))}
-            </ul>
-            <div class="mt-2 flex flex-wrap gap-1 border-t border-white/15 pt-2">
-              {cat.topics.map((t) => (
-                <a href={`${localizePath(lang, `/${cat.slug}/`)}${t.hash}`} class="rounded-sm border border-white/25 px-2 py-1 font-mono text-[11px] text-sky-200 hover:bg-white/15">{t.name} →</a>
+                  <div class="mt-1.5 flex flex-wrap gap-1">
+                    {ALL_LANGS.map((code) => (
+                      <a
+                        href={localizePath(code, `/${cat.slug}/`)}
+                        hreflang={LANG_META[code].hreflang}
+                        lang={LANG_META[code].htmlLang}
+                        data-lang-select={code}
+                        class="rounded-full border border-white/15 px-2 py-0.5 font-mono text-[10px] text-white/85 hover:bg-white/15 hover:text-white"
+                      >
+                        {LANG_META[code].shortLabel}
+                      </a>
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </div>
         </details>
-      ))}
-    </nav>
-
-    <!-- Floating Network Domain Pills (No Box!) -->
-    <div class="mt-2 flex flex-wrap items-center justify-center gap-2 font-mono text-[11px]">
-      <a
-        href={localizePath(lang, '/')}
-        class="rounded-full bg-signal/80 px-3 py-1 font-semibold text-paper backdrop-blur-sm hover:bg-signal"
-      >
-        kcxu.news · News Hub
-      </a>
-      <a
-        href={stationData.links.listen}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="rounded-full bg-black/45 px-3 py-1 text-paper/90 backdrop-blur-sm hover:bg-black/70"
-      >
-        kcxu.live · Listen &amp; Community ↗
-      </a>
-      <a
-        href={stationData.links.station}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="rounded-full bg-black/45 px-3 py-1 text-paper/90 backdrop-blur-sm hover:bg-black/70"
-      >
-        kcxu.fm · Station Home ↗
-      </a>
+      </div>
     </div>
   </div>
 </section>

@@ -80,53 +80,28 @@ const focusTags = tierFocusHighlights[section.slug] || [];
       </div>
     </div>
 
-    <!-- Specific Focus Jump Bar & Category Language Switcher -->
-    <div class="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-rule/80 pt-3.5">
-      <div class="flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+    <!-- Clean Anchor Pills (no duplicate language bar or tag clutter) -->
+    <div class="mt-5 flex flex-wrap items-center gap-2 font-mono text-[11px]">
+      <a
+        href="#section-stories"
+        class="rounded-full bg-signal px-3 py-1 font-semibold text-paper transition-colors"
+      >
+        {secCopy.name} ({stories.length})
+      </a>
+      <a
+        href="#section-weather-heading"
+        class="rounded-full border border-rule bg-card px-3 py-1 text-ink hover:border-signal hover:text-signal transition-colors"
+      >
+        {wxCopy.tierWeatherLabel(secCopy.name)}
+      </a>
+      {categoryEpisode && (
         <a
-          href="#section-stories"
-          class="rounded-sm bg-ink px-2.5 py-1 font-semibold text-paper hover:bg-signal transition-colors"
+          href="#section-podcast-heading"
+          class="rounded-full border border-rule bg-card px-3 py-1 text-ink hover:border-signal hover:text-signal transition-colors"
         >
-          {secCopy.name} ({stories.length})
+          {copy.nav.podcast}
         </a>
-        <a
-          href="#section-weather-heading"
-          class="rounded-sm border border-rule bg-card px-2.5 py-1 text-ink hover:border-signal hover:text-signal transition-colors"
-        >
-          {wxCopy.tierWeatherLabel(secCopy.name)}
-        </a>
-        {categoryEpisode && (
-          <a
-            href="#section-podcast-heading"
-            class="rounded-sm border border-rule bg-card px-2.5 py-1 text-ink hover:border-signal hover:text-signal transition-colors"
-          >
-            {copy.nav.podcast}
-          </a>
-        )}
-        {focusTags.map((tag) => (
-          <span class="rounded-sm bg-subtle px-2 py-1 text-[10px] text-muted">
-            {tag}
-          </span>
-        ))}
-      </div>
-
-      <div class="flex flex-wrap items-center gap-1 font-mono text-[11px]" aria-label={`${secCopy.name} languages`}>
-        {ALL_LANGS.map((code) => (
-          <a
-            href={localizePath(code, `/${section.slug}/`)}
-            hreflang={LANG_META[code].hreflang}
-            aria-current={code === lang ? 'page' : undefined}
-            class:list={[
-              'rounded-sm border px-2 py-0.5 transition-colors',
-              code === lang
-                ? 'border-ink bg-ink font-semibold text-paper'
-                : 'border-rule bg-card text-ink hover:border-signal hover:text-signal',
-            ]}
-          >
-            {LANG_META[code].shortLabel}
-          </a>
-        ))}
-      </div>
+      )}
     </div>
   </header>
 
@@ -135,7 +110,7 @@ const focusTags = tierFocusHighlights[section.slug] || [];
   {categoryEpisode && (
     <section
       aria-labelledby="section-podcast-heading"
-      class="mt-7 rounded-sm border border-ink bg-card p-5 sm:p-6"
+      class="mt-7 rounded-xl border border-rule bg-card p-5 sm:p-6"
     >
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
@@ -241,7 +216,7 @@ const focusTags = tierFocusHighlights[section.slug] || [];
         ))}
       </div>
     ) : (
-      <div class="rounded-sm border border-dashed border-rule bg-subtle/50 p-8 text-center">
+      <div class="rounded-xl border border-dashed border-rule bg-card/60 p-8 text-center">
         <h2 class="font-serif text-2xl font-semibold text-ink">
           {secCopy.name}
         </h2>
@@ -270,7 +245,7 @@ const focusTags = tierFocusHighlights[section.slug] || [];
         return (
           <a
             href={localizePath(lang, `/${sec.slug}/`)}
-            class="editorial-card block rounded-sm p-4 hover:border-ink"
+            class="editorial-card block rounded-xl p-4"
           >
             <div class="flex items-center justify-between font-mono text-[11px]">
               <span class="font-semibold uppercase tracking-wider text-signal">{otherCopy.name}</span>

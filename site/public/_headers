@@ -46,6 +46,10 @@
 /podcast/*
   Cache-Control: public, max-age=3600
 
+/audio/stories/*
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+
 /news.json
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300

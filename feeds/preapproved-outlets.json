@@ -1,0 +1,18 @@
+{
+  "owner": "Standards Editor",
+  "policy": "EDITORIAL-STANDARDS.md, section 'Pre-approved outlets'",
+  "updated": "2026-12-21",
+  "note": "A story needs every source on this list or on a .gov site. named_by: owner = named in the owner's directive of 2026-12-21; standards = added by the Standards Editor under 'such as', because the outlet publishes its ethics or editorial standards. automated_reading: false = robots.txt bars automated or AI reading, so the outlet is approved but its pages must not be fetched and cannot carry the proof.",
+  "outlets": [
+    { "outlet": "The New York Times", "host": "nytimes.com", "path": "/", "named_by": "owner", "automated_reading": false },
+    { "outlet": "The Wall Street Journal", "host": "wsj.com", "path": "/", "named_by": "owner", "automated_reading": false },
+    { "outlet": "The Guardian", "host": "theguardian.com", "path": "/", "named_by": "owner", "automated_reading": false },
+    { "outlet": "Legal AF", "host": "michaelpopok.substack.com", "path": "/p/", "named_by": "owner", "automated_reading": true },
+    { "outlet": "NPR", "host": "npr.org", "path": "/", "named_by": "standards", "automated_reading": true, "standards_url": "https://www.npr.org/ethics" },
+    { "outlet": "PBS News", "host": "pbs.org", "path": "/newshour/", "named_by": "standards", "automated_reading": true, "standards_url": "https://www.pbs.org/standards" },
+    { "outlet": "KQED", "host": "kqed.org", "path": "/news/", "named_by": "standards", "automated_reading": true, "standards_url": "https://www.kqed.org/about/code-ethics" },
+    { "outlet": "CalMatters", "host": "calmatters.org", "path": "/", "named_by": "standards", "automated_reading": true, "standards_url": "https://calmatters.org/about/policies-and-standards/" },
+    { "outlet": "LAist", "host": "laist.com", "path": "/", "named_by": "standards", "automated_reading": true, "standards_url": "https://laist.com/editorial-ethics-guidelines" },
+    { "outlet": "San José Spotlight", "host": "sanjosespotlight.com", "path": "/", "named_by": "standards", "automated_reading": true, "standards_url": "https://sanjosespotlight.com/about-us/" }
+  ]
+}

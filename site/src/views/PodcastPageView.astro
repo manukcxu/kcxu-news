@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import DailyAudioDropdown from '../components/DailyAudioDropdown.astro';
 import {
   ALL_SECTION_SLUGS,
   podcastData,
@@ -51,7 +52,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
           alt="KCXU 92.7 FM News podcast cover artwork"
           width="3000"
           height="3000"
-          class="w-full max-w-[260px] mx-auto md:mx-0 aspect-square rounded-sm border border-ink shadow-sm"
+          class="w-full max-w-[260px] mx-auto md:mx-0 aspect-square rounded-xl border border-rule shadow-sm"
         />
       </div>
 
@@ -69,7 +70,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
         <div class="mt-5 flex flex-wrap items-center gap-3">
           <a
             href="/podcast.xml"
-            class="inline-flex items-center gap-2 rounded-sm bg-ink px-4 py-2.5 font-mono text-xs font-semibold text-paper hover:bg-signal transition-colors"
+            class="inline-flex items-center gap-2 rounded-full bg-signal px-4 py-2 font-mono text-xs font-semibold text-paper transition-colors"
           >
             <span>{copy.podcast.subscribeRss}</span>
             <span aria-hidden="true">↗</span>
@@ -80,7 +81,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
               href={stationData.links.applePodcasts}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 rounded-sm border border-rule bg-card px-3.5 py-2.5 font-mono text-xs font-semibold text-ink hover:border-ink"
+              class="inline-flex items-center gap-1.5 rounded-full border border-rule bg-card px-4 py-2 font-mono text-xs font-semibold text-ink hover:border-signal"
             >
               Apple Podcasts ↗
             </a>
@@ -91,7 +92,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
               href={stationData.links.spotify}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 rounded-sm border border-rule bg-card px-3.5 py-2.5 font-mono text-xs font-semibold text-ink hover:border-ink"
+              class="inline-flex items-center gap-1.5 rounded-full border border-rule bg-card px-4 py-2 font-mono text-xs font-semibold text-ink hover:border-signal"
             >
               Spotify ↗
             </a>
@@ -101,7 +102,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
             href={stationData.links.listen}
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 rounded-sm border border-signal bg-card px-3.5 py-2.5 font-mono text-xs font-semibold text-signal hover:bg-signal hover:text-paper transition-colors"
+            class="inline-flex items-center gap-1.5 rounded-full border border-signal bg-card px-4 py-2 font-mono text-xs font-semibold text-signal hover:bg-signal hover:text-paper transition-colors"
           >
             <span>{copy.podcast.listenLiveCta}</span>
             <span aria-hidden="true">↗</span>
@@ -121,10 +122,15 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
       </div>
     </header>
 
+    <!-- Instant Daily Spoken-Language Audio Dropdown -->
+    <div class="mt-8">
+      <DailyAudioDropdown lang={lang} idPrefix="podcast-daily-audio" showPodcastLink={false} />
+    </div>
+
     <!-- AI-Generated Narration Disclosure -->
     <section
       aria-labelledby="podcast-ai-disclosure"
-      class="mt-8 rounded-sm border border-ink bg-subtle/80 p-5"
+      class="mt-8 rounded-xl border border-rule bg-card p-5"
     >
       <h2 id="podcast-ai-disclosure" class="font-mono text-xs font-semibold uppercase tracking-widest text-signal">
         {copy.podcast.aiDisclosureTitle}
@@ -252,7 +258,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
           ))}
         </ol>
       ) : (
-        <div class="mt-5 rounded-sm border border-dashed border-rule bg-subtle/40 p-7 text-center">
+        <div class="mt-5 rounded-xl border border-dashed border-rule bg-card/60 p-7 text-center">
           <p class="text-sm leading-relaxed text-muted max-w-xl mx-auto">
             {copy.podcast.noEpisodes}
           </p>
@@ -285,13 +291,14 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
           const lEp = languageEpisodes[code] || null;
           const rssHref = code === 'en' ? '/podcast.xml' : `/${code}/podcast.xml`;
           return (
-            <div class="rounded-sm border border-rule bg-card p-5 flex flex-col justify-between">
+            <div class="rounded-xl border border-rule bg-card p-5 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between gap-2 font-mono text-[11px]">
                   <a
                     href={localizePath(code, '/')}
                     hreflang={meta.hreflang}
                     lang={meta.htmlLang}
+                    data-lang-select={code}
                     class="font-semibold uppercase tracking-widest text-signal hover:underline"
                   >
                     {meta.shortLabel} · {meta.nativeName}
@@ -358,7 +365,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
           const secCopy = copy.sections[slug];
           const catEp = categoryEpisodes[slug] || null;
           return (
-            <div class="rounded-sm border border-rule bg-card p-5 flex flex-col justify-between">
+            <div class="rounded-xl border border-rule bg-card p-5 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between gap-2 font-mono text-[11px]">
                   <a
@@ -430,7 +437,7 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
     <!-- Broadcast Syndication for Radio.co (KCXU 92.7 FM & kcxu.fm) -->
     <section
       aria-labelledby="radioco-feed-heading"
-      class="mt-10 rounded-sm border border-rule bg-subtle/75 p-5 sm:p-6"
+      class="mt-10 rounded-xl border border-rule bg-card p-5 sm:p-6"
     >
       <h2
         id="radioco-feed-heading"
@@ -448,27 +455,39 @@ const radioCoDirectMp3 = `${siteOrigin}/podcast/latest.mp3`;
       <div class="mt-3 font-mono text-xs space-y-1.5">
         <div>
           <span class="font-semibold text-ink">English (Radio.co Main):</span>{' '}
-          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{radioCoDirectMp3}</code>
+          <a href="/podcast/latest.mp3" download class="underline decoration-signal/60 hover:text-signal">
+            <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{radioCoDirectMp3}</code>
+          </a>
         </div>
         <div>
           <span class="font-semibold text-ink">Español:</span>{' '}
-          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-es.mp3`}</code>
+          <a href="/podcast/latest-es.mp3" download class="underline decoration-signal/60 hover:text-signal">
+            <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-es.mp3`}</code>
+          </a>
         </div>
         <div>
           <span class="font-semibold text-ink">Tiếng Việt:</span>{' '}
-          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-vi.mp3`}</code>
+          <a href="/podcast/latest-vi.mp3" download class="underline decoration-signal/60 hover:text-signal">
+            <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-vi.mp3`}</code>
+          </a>
         </div>
         <div>
           <span class="font-semibold text-ink">中文:</span>{' '}
-          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-zh.mp3`}</code>
+          <a href="/podcast/latest-zh.mp3" download class="underline decoration-signal/60 hover:text-signal">
+            <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-zh.mp3`}</code>
+          </a>
         </div>
         <div>
           <span class="font-semibold text-ink">Tagalog:</span>{' '}
-          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-tl.mp3`}</code>
+          <a href="/podcast/latest-tl.mp3" download class="underline decoration-signal/60 hover:text-signal">
+            <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{`${siteOrigin}/podcast/latest-tl.mp3`}</code>
+          </a>
         </div>
         <div class="pt-1">
           <span class="font-semibold text-ink">Podcast RSS:</span>{' '}
-          <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{rssFullUrl}</code>
+          <a href={lang === 'en' ? '/podcast.xml' : `/${lang}/podcast.xml`} class="underline decoration-signal/60 hover:text-signal">
+            <code class="rounded-sm bg-card border border-rule px-2 py-0.5 text-ink">{rssFullUrl}</code>
+          </a>
         </div>
       </div>
     </section>

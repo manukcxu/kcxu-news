@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import wiki from '../lib/wiki-data.json';
+import type { Lang } from '../lib/i18n';
+
+interface Props { lang?: Lang; slug?: string }
+const { lang = 'en', slug } = Astro.props;
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const page = slug ? wiki.pages.find((p) => p.slug === slug) : undefined;
+const html = page ? page.html.replace(/href="\/wiki\//g, `href="${prefix}/wiki/`) : '';
+---
+
+{page ? (
+  <BaseLayout
+    title={`${page.title} · KCXU wiki`}
+    description={`${page.title}. Source-linked, compiled with AI and checked by the KCXU Standards and Fairness desks.`}
+    activeNav="newsletter"
+    pathSuffix={`/wiki/${page.slug}/`}
+    noHreflang
+    lang={lang}
+  >
+    <article class="mx-auto max-w-3xl">
+      <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-muted">
+        <a href={`${prefix}/wiki/`} class="hover:text-signal hover:underline">KCXU wiki</a> / <span class="font-semibold text-ink" aria-current="page">{page.title}</span>
+      </nav>
+      <h1 class="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-ink">{page.title}</h1>
+      {lang !== 'en' && <p class="mt-2 text-sm text-muted" lang="en">This page is available in English only.</p>}
+      <div class="wiki-body mt-6 font-serif text-lg leading-relaxed text-ink" lang="en" set:html={html} />
+    </article>
+  </BaseLayout>
+) : null}
+
+<style is:global>
+  .wiki-body h2 { margin-top: 1.75rem; font-size: 1.25rem; font-weight: 600; }
+  .wiki-body ul { margin: .5rem 0 0 1.25rem; list-style: disc; }
+  .wiki-body li { margin: .4rem 0; }
+  .wiki-body p { margin: .9rem 0; }
+  .wiki-body a { text-decoration: underline; }
+</style>

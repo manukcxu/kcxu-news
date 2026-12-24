@@ -53,6 +53,10 @@
     {
       "outlet": "CBS News",
       "url": "https://www.cbsnews.com/latest/rss/us"
+    },
+    {
+      "outlet": "Legal AF (Substack)",
+      "url": "https://michaelpopok.substack.com/feed"
     }
   ],
   "Global": [

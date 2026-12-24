@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DailyAudioDropdown from '../components/DailyAudioDropdown.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
+import { NEWSLETTER_COPY } from '../lib/newsletter';
+import {
+  storiesData,
+  getLocalizedStory,
+  formatPacificDateLong,
+} from '../lib/news';
+import { getPrimaryLocalWeather, getConditionLabel } from '../lib/weather';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props { lang?: Lang; pathSuffix?: string }
+const { lang = 'en', pathSuffix = '/newsletter/' } = Astro.props;
+const t = NEWSLETTER_COPY[lang];
+const editionDate = formatPacificDateLong(storiesData.generated_at, lang);
+const stories = storiesData.proof_gate_passed ? storiesData.stories : [];
+const localWeather = getPrimaryLocalWeather();
+const localWeatherCond = localWeather
+  ? getConditionLabel(localWeather.current.conditionKey, localWeather.current.condition, lang)
+  : '';
+---
+
+<BaseLayout title={t.nav} description={t.intro} activeNav="newsletter" pathSuffix={pathSuffix} lang={lang}>
+  <article class="mx-auto max-w-3xl">
+    <header class="double-rule-top pt-5 pb-6 border-b border-rule">
+      <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-signal">
+        {t.audioBadge} · {editionDate}
+      </p>
+      <h1 class="mt-1.5 font-serif text-3xl sm:text-5xl font-semibold tracking-tight text-ink">{t.nav}</h1>
+      <p class="mt-3 max-w-xl text-base leading-relaxed text-muted">{t.intro}</p>
+    </header>
+
+    <!-- Embedded Spoken-Language Audio inside the Newsletter (pre-selected to the reader's language) -->
+    <div id="newsletter-audio" class="mt-6">
+      <p class="mb-2 text-sm text-muted">{t.audioNote}</p>
+      <DailyAudioDropdown lang={lang} idPrefix="newsletter-audio" showPodcastLink={true} />
+    </div>
+
+    <NewsletterSignup lang={lang} />
+
+    <!-- Current Edition Newsletter Preview (in the reader's chosen language, sources first) -->
+    {stories.length > 0 && (
+      <section aria-labelledby="newsletter-edition-preview" class="my-8 rounded-xl border border-rule bg-card p-5 sm:p-6">
+        <header class="border-b border-rule pb-3.5">
+          <h2 id="newsletter-edition-preview" class="font-serif text-xl sm:text-2xl font-semibold text-ink">
+            {t.previewHeading}
+          </h2>
+          <p class="mt-1 text-sm text-muted">{t.previewSubtitle}</p>
+        </header>
+
+        <ol class="mt-4 divide-y divide-rule">
+          {stories.map((story) => {
+            const loc = getLocalizedStory(story, lang);
+            return (
+              <li class="py-4 first:pt-1 last:pb-1">
+                <p class="font-mono text-[11px] text-muted break-words">
+                  <span class="font-semibold uppercase tracking-wider text-signal">{t.sourcesLabel}</span>{' '}
+                  {story.sources.map((src, i) => (
+                    <>
+                      {i > 0 && <span aria-hidden="true"> · </span>}
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="underline decoration-rule hover:text-signal"
+                      >
+                        {src.outlet}
+                      </a>
+                    </>
+                  ))}
+                </p>
+                <h3 class="mt-1.5 font-serif text-lg font-semibold leading-snug text-ink">
+                  <a href={localizePath(lang, `/story/${story.slug}/`)} class="hover:text-signal">
+                    {loc.headline}
+                  </a>
+                </h3>
+                <p class="mt-1.5 text-sm leading-relaxed text-muted">{loc.summary}</p>
+                <p class="mt-2 font-mono text-xs">
+                  <a href={localizePath(lang, `/story/${story.slug}/`)} class="font-semibold text-signal underline">
+                    {t.readMore} →
+                  </a>
+                </p>
+              </li>
+            );
+          })}
+        </ol>
+
+        {localWeather && (
+          <div class="mt-4 border-t border-rule pt-3.5 flex flex-wrap items-center justify-between gap-2 text-sm">
+            <p class="text-ink">
+              <strong class="font-mono text-xs uppercase tracking-wider text-signal">{t.weatherHeading}:</strong>{' '}
+              <span class="font-semibold">{localWeather.current.tempF}°F ({localWeather.current.tempC}°C)</span>
+              {localWeatherCond ? ` · ${localWeatherCond}` : ''}
+            </p>
+            <a href={localizePath(lang, '/weather/')} class="font-mono text-xs font-semibold text-signal underline">
+              {t.readMore} →
+            </a>
+          </div>
+        )}
+
+        <p class="mt-4 border-t border-rule pt-3 font-mono text-[11px] text-muted">
+          {t.audioDisclosure}
+        </p>
+      </section>
+    )}
+  </article>
+</BaseLayout>

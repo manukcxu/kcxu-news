@@ -4,6 +4,7 @@ import {
   storiesData,
   stationData,
   getLocalizedStory,
+  getStoryAudio,
   formatPacificDate,
 } from '../lib/news';
 import { LANG_META, UI_COPY, localizePath, type Lang } from '../lib/i18n';
@@ -31,10 +32,10 @@ const stories = storiesData.stories.slice(0, 8);
     <title>{net.embedHeading} · {stationData.stationName}</title>
     <meta name="robots" content="noindex" />
   </head>
-  <body class="bg-paper text-ink antialiased p-3 sm:p-4">
+  <body class="kcxu-mandala-site antialiased p-3 sm:p-4">
     <section
       aria-labelledby="embed-news-heading"
-      class="mx-auto max-w-2xl overflow-hidden rounded-sm border border-ink bg-card shadow-xs"
+      class="mx-auto max-w-2xl overflow-hidden rounded-xl border border-rule bg-card shadow-xs"
     >
       <!-- Cohesive KCXU 92.7 FM Header -->
       <header class="flex flex-wrap items-center justify-between gap-2 bg-broadcast px-4 py-3 text-paper border-b-2 border-signal">
@@ -79,6 +80,7 @@ const stories = storiesData.stories.slice(0, 8);
         <ol class="divide-y divide-rule">
           {stories.map((story) => {
             const loc = getLocalizedStory(story, lang);
+            const storyAudio = getStoryAudio(story, lang);
             const storyUrl = `${siteOrigin}${localizePath(lang, `/story/${story.slug}/`)}`;
             return (
               <li class="px-4 py-3.5">
@@ -106,6 +108,19 @@ const stories = storiesData.stories.slice(0, 8);
                     {loc.headline}
                   </a>
                 </h2>
+
+                {storyAudio && (
+                  <p class="mt-1.5 font-mono text-[11px] text-muted">
+                    <a
+                      href={`${siteOrigin}${storyAudio.url}`}
+                      target="_top"
+                      class="font-semibold text-signal underline hover:text-signal-dark"
+                    >
+                      ♪ {copy.storyAudio.listenSummary} ({copy.storyAudio.downloadMp3}
+                      {storyAudio.duration_label ? ` · ${storyAudio.duration_label}` : ''})
+                    </a>
+                  </p>
+                )}
               </li>
             );
           })}

@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { attachExistingStoryAudio } from './generate-story-audio.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -300,7 +301,7 @@ export function buildEmptyStoriesPayload({
  * Enforces:
  * - Five tiers (Local, Regional, State, National, Global)
  * - No opinion/editorial URLs
- * - No single-source stories: corroborated === true AND >= 2 independent publishers
+ * - Exactly two references: corroborated === true and two independent publishers
  * - 100% proof quotes: every fact has >= 1 quote (>= 6 words) tied to a listed source URL,
  *   and the main claim (fact 0) has proof quotes from >= 2 distinct publishers.
  * - Never emits sample stories.
@@ -397,10 +398,10 @@ export function transformFeed(
     }
 
     const uniquePublishers = new Set(validSources.map((s) => s.publisher).filter(Boolean));
-    if (raw.corroborated !== true || uniquePublishers.size < 2) {
+    if (raw.corroborated !== true || raw.sources.length !== 2 || uniquePublishers.size !== 2) {
       rejected.push({
         headline,
-        reason: 'Refused single-source or uncorroborated story (requires corroborated: true and >= 2 independent publishers).',
+        reason: 'Refused story: requires corroborated: true and exactly two references from independent publishers.',
       });
       continue;
     }
@@ -509,6 +510,7 @@ export function transformFeed(
       })),
       fact_items: factItems,
       corroborated: true,
+      approval: raw.approval ?? null,
       publisher_count: uniquePublishers.size,
       published_at: latestPublished,
       primary_source_url: firstValidRawUrl || validSources[0].url,
@@ -571,7 +573,8 @@ export function transformFeed(
  * 2) node ../scripts/review.mjs check
  * Never weakens, bypasses, or calls review.mjs pass.
  */
-export function runNewsroomGates({ newsroomRoot = NEWSROOM_ROOT } = {}) {
+// sitePreapproved is for the website import only; podcast, YouTube and notebook callers keep the two-desk default.
+export function runNewsroomGates({ newsroomRoot = NEWSROOM_ROOT, sitePreapproved = false } = {}) {
   const verifyScript = path.join(newsroomRoot, 'scripts', 'verify.mjs');
   const reviewScript = path.join(newsroomRoot, 'scripts', 'review.mjs');
   const checkedAt = new Date().toISOString();
@@ -613,8 +616,16 @@ export function runNewsroomGates({ newsroomRoot = NEWSROOM_ROOT } = {}) {
     }
   }
 
+  let approvals = null;
+  if (sitePreapproved && verifyPassed && !reviewPassed && fs.existsSync(reviewScript)) {
+    const res = spawnSync(process.execPath, [reviewScript, 'check-site'], { cwd: newsroomRoot, encoding: 'utf8', timeout: 30000 });
+    try { approvals = JSON.parse(res.stdout).stories; } catch { errors.push(`check-site failed: ${res.stderr || res.status}`); }
+    for (const [i, a] of (approvals ?? []).entries()) if (!a.approval) errors.push(`Story ${i + 1} waits for both desks: ${a.problems.join('; ')}`);
+  }
+
   return {
-    passed: verifyPassed && reviewPassed,
+    approvals,
+    passed: verifyPassed && (reviewPassed || Boolean(approvals?.some((a) => a.approval))),
     verify_passed: verifyPassed,
     review_passed: reviewPassed,
     verify_output: verifyOutput,
@@ -943,9 +954,12 @@ export function syncPodcastEpisodes({
     }
   }
 
-  // Ensure direct, no-redirect /podcast/latest.mp3 exists whenever any approved episode exists
+  // Always keep newest approved episodes first
+  episodes.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+
+  // Keep direct, no-redirect /podcast/latest.mp3 synced to the newest approved episode
   const latestMp3Dest = path.join(publicPodcastDir, 'latest.mp3');
-  if (episodes.length > 0 && !fs.existsSync(latestMp3Dest)) {
+  if (episodes.length > 0) {
     const firstFile = path.join(SITE_ROOT, 'public', episodes[0].audioPath.replace(/^\//, ''));
     if (fs.existsSync(firstFile)) {
       fs.copyFileSync(firstFile, latestMp3Dest);
@@ -1021,7 +1035,7 @@ function main() {
   const sourceLabel = path.relative(SITE_ROOT, args.input);
 
   // Always run both mandatory newsroom gates first: verify.mjs and review.mjs check.
-  const gates = runNewsroomGates();
+  const gates = runNewsroomGates({ sitePreapproved: true });
   const gateStatus = {
     verify_passed: gates.verify_passed,
     review_passed: gates.review_passed,
@@ -1044,15 +1058,51 @@ function main() {
       console.error(`  - ${err}`);
     }
 
-    // Write a clean empty state so no stale or unverified stories remain in src/data/stories.json
-    const emptyPayload = buildEmptyStoriesPayload({ sourceLabel, gateStatus });
-    fs.mkdirSync(path.dirname(args.output), { recursive: true });
-    fs.writeFileSync(args.output, `${JSON.stringify(emptyPayload, null, 2)}\n`, 'utf8');
-    const { briefing, podcast } = syncMedia(null, false);
+    // Preserve a previously verified & two-desk-approved edition (and its podcast/briefing assets)
+    // instead of wiping the site or deleting tracked public/podcast/* files when a newer draft fails review.
+    let preservedPrior = null;
+    if (fs.existsSync(args.output)) {
+      try {
+        const existing = JSON.parse(fs.readFileSync(args.output, 'utf8'));
+        const validPrior =
+          existing &&
+          existing.proof_gate_passed === true &&
+          existing.is_sample === false &&
+          Array.isArray(existing.stories) &&
+          existing.stories.length > 0 &&
+          existing.stories.every(
+            (s) =>
+              s &&
+              s.is_sample === false &&
+              s.corroborated === true &&
+              (s.approval === 'two-desk' || s.approval === 'preapproved-outlets') &&
+              Array.isArray(s.sources) &&
+              s.sources.length === 2 &&
+              s.sources.every((src) => src && typeof src.url === 'string' && !isOpinionUrl(src.url))
+          );
+        if (validPrior) {
+          preservedPrior = existing;
+        }
+      } catch {
+        preservedPrior = null;
+      }
+    }
 
-    console.log(
-      `[update-stories] Wrote empty state (0 stories) to ${path.relative(SITE_ROOT, args.output)}; briefing: ${briefing.available ? briefing.filename : 'none'}; podcast episodes: ${podcast.episodes.length}.`
-    );
+    if (preservedPrior) {
+      console.log(
+        `[update-stories] Preserved prior approved edition (${preservedPrior.generated_at}, ${preservedPrior.stories.length} proven stories) and existing podcast/briefing assets; unapproved draft was not imported.`
+      );
+    } else {
+      // Write a clean empty state so no stale or unverified stories remain in src/data/stories.json
+      const emptyPayload = buildEmptyStoriesPayload({ sourceLabel, gateStatus });
+      fs.mkdirSync(path.dirname(args.output), { recursive: true });
+      fs.writeFileSync(args.output, `${JSON.stringify(emptyPayload, null, 2)}\n`, 'utf8');
+      const { briefing, podcast } = syncMedia(null, false);
+
+      console.log(
+        `[update-stories] Wrote empty state (0 stories) to ${path.relative(SITE_ROOT, args.output)}; briefing: ${briefing.available ? briefing.filename : 'none'}; podcast episodes: ${podcast.episodes.length}.`
+      );
+    }
 
     if (!args.allowEmptyBuild) {
       process.exit(1);
@@ -1070,7 +1120,9 @@ function main() {
   try {
     const parsed = JSON.parse(fs.readFileSync(args.input, 'utf8'));
     if (parsed && Array.isArray(parsed.stories)) {
-      rawFeed = parsed;
+      // Always overwrite approval so the feed cannot claim one. Stories waiting for the desks are left out.
+      const basis = (i) => (gates.approvals ? gates.approvals[i]?.approval : 'two-desk');
+      rawFeed = { ...parsed, stories: parsed.stories.map((s, i) => ({ ...s, approval: basis(i) })).filter((s) => s.approval) };
     } else {
       throw new Error('Feed file is not in the {"stories": [...]} format.');
     }
@@ -1092,6 +1144,7 @@ function main() {
   }
 
   const result = transformFeed(rawFeed, { sourceLabel, translationsRaw, gateStatus });
+  result.stories = attachExistingStoryAudio(result.stories);
 
   fs.mkdirSync(path.dirname(args.output), { recursive: true });
   fs.writeFileSync(args.output, `${JSON.stringify(result, null, 2)}\n`, 'utf8');

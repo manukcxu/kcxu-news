@@ -1,0 +1,11 @@
+---
+import WikiPageView from '../../views/WikiPageView.astro';
+import wiki from '../../lib/wiki-data.json';
+
+export function getStaticPaths() {
+  return wiki.pages.map((page) => ({ params: { slug: page.slug } }));
+}
+const { slug } = Astro.params as { slug: string };
+---
+
+<WikiPageView lang="en" slug={slug} />

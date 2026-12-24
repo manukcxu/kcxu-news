@@ -1,0 +1,127 @@
+---
+import { ALL_LANGS, LANG_META, UI_COPY, type Lang } from '../lib/i18n';
+import { WEATHER_COPY } from '../lib/weather';
+import { stationData } from '../lib/news';
+import { NEWSLETTER_COPY } from '../lib/newsletter';
+import newsletterQr from '../lib/newsletter-qr.json';
+import { POLITICS_COPY } from '../lib/politics';
+
+interface Props { lang?: Lang }
+const { lang = 'en' } = Astro.props;
+const t = NEWSLETTER_COPY[lang];
+const copy = UI_COPY[lang];
+const scanLabel = {
+  en: 'Scan to subscribe on your phone',
+  es: 'Escanea para suscribirte desde tu teléfono',
+  vi: 'Quét mã để đăng ký trên điện thoại',
+  zh: '用手机扫码订阅',
+  tl: 'I-scan para mag-subscribe gamit ang iyong telepono',
+}[lang];
+const qrAlt = {
+  en: 'QR code to subscribe to the Kcxu.news newsletter on your phone',
+  es: 'Código QR para suscribirse al boletín de Kcxu.news en tu teléfono',
+  vi: 'Mã QR để đăng ký bản tin Kcxu.news trên điện thoại của bạn',
+  zh: '用手机扫码订阅 Kcxu.news 电子报的二维码',
+  tl: 'QR code para mag-subscribe sa newsletter ng Kcxu.news sa iyong telepono',
+}[lang];
+const topics = [
+  ...(['local', 'regional', 'state', 'national', 'global'] as const).map((id) => ({ id, name: copy.sections[id].name })),
+  { id: 'politics', name: POLITICS_COPY[lang].nav },
+  { id: 'weather', name: WEATHER_COPY[lang].navLabel },
+];
+---
+
+<section class="my-10 rounded-xl border border-rule bg-card p-5 sm:p-6 text-ink" aria-label={t.nav} data-newsletter data-newsletter-default-lang={lang}>
+  <form method="post" action="/api/subscribe" class="max-w-xl">
+    <label for="newsletter-email" class="block font-serif text-xl sm:text-2xl font-semibold leading-snug">{t.heading}</label>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+    <input type="text" name="name" maxlength="80" autocomplete="name" placeholder={t.name} aria-label={t.name}
+      class="kcxu-input mt-3 block min-h-[44px] w-full rounded-lg border px-3.5 text-base" />
+
+    <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <div>
+        <label for="newsletter-lang" class="block text-sm font-semibold">{t.langLabel}</label>
+        <select id="newsletter-lang" name="lang" data-newsletter-lang class="kcxu-input mt-1 block min-h-[44px] w-full rounded-lg border px-3.5 text-base">
+          {ALL_LANGS.map((code) => (
+            <option value={code} selected={code === lang}>
+              {LANG_META[code].nativeName} ({LANG_META[code].shortLabel})
+            </option>
+          ))}
+        </select>
+      </div>
+      <div>
+        <label for="newsletter-topic" class="block text-sm font-semibold">{t.ask}</label>
+        <select id="newsletter-topic" name="topic" class="kcxu-input mt-1 block min-h-[44px] w-full rounded-lg border px-3.5 text-base">
+          <option value="">{t.all}</option>
+          {topics.map((topic) => <option value={topic.id}>{topic.name}</option>)}
+        </select>
+      </div>
+    </div>
+
+    <label class="mt-3 flex items-start gap-2 text-sm">
+      <input type="hidden" name="wiki_present" value="1" />
+      <input type="checkbox" name="wiki" value="1" checked class="mt-1 h-5 w-5" />
+      <span>{t.wikiOpt}</span>
+    </label>
+    <div class="mt-3 flex flex-col gap-2 sm:flex-row">
+      <input id="newsletter-email" type="email" name="email" required autocomplete="email" placeholder={t.placeholder} aria-label={t.label}
+        class="kcxu-input min-h-[44px] flex-1 rounded-lg border px-3.5 text-base" />
+      <button type="submit" class="min-h-[44px] rounded-full bg-signal px-5 text-sm font-semibold text-paper cursor-pointer disabled:opacity-60 transition-colors">{t.button}</button>
+    </div>
+    <p class="mt-2.5 text-xs text-muted">{t.privacy} <a class="underline hover:text-ink" href={`mailto:${stationData.email}?subject=Unsubscribe`}>{stationData.email}</a></p>
+    <figure class="mt-4 flex flex-wrap items-center gap-3 border-t border-rule pt-3" data-newsletter-qr>
+      <img src={newsletterQr[lang]} width="144" height="144" class="h-36 w-36 max-w-full" alt={qrAlt} />
+      <figcaption class="text-sm font-semibold">{scanLabel}</figcaption>
+    </figure>
+  </form>
+  <p class="mt-4 border-t border-rule pt-3 text-xs text-muted">
+    {t.sponsors}
+    <a class="underline font-semibold hover:text-ink" href="https://trueprice.club/" target="_blank" rel="sponsored noopener">trueprice.club</a> ·
+    <a class="underline font-semibold hover:text-ink" href="https://adridiscounts.org/" target="_blank" rel="sponsored noopener">adridiscounts.org</a>
+  </p>
+
+  <p data-status role="status" class="mt-2 text-sm font-semibold text-signal" data-done={t.done} data-error={t.error}></p>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-newsletter]').forEach((box) => {
+    const form = box.querySelector('form')!;
+    const status = box.querySelector<HTMLElement>('[data-status]')!;
+    const langSelect = box.querySelector<HTMLSelectElement>('[data-newsletter-lang]');
+
+    // Keep newsletter signup language synced with the visitor's chosen news language
+    if (langSelect) {
+      const defaultLang = box.dataset.newsletterDefaultLang || 'en';
+      if (defaultLang === 'en') {
+        try {
+          const saved = localStorage.getItem('kcxu-lang');
+          if (saved && ['en', 'es', 'vi', 'zh', 'tl'].includes(saved)) {
+            langSelect.value = saved;
+          }
+        } catch {}
+      }
+
+      // Sync with any embedded audio dropdown on the newsletter page
+      langSelect.addEventListener('change', () => {
+        const audioSelect = document.querySelector<HTMLSelectElement>('[data-daily-audio-select]');
+        if (audioSelect && audioSelect.value !== langSelect.value) {
+          audioSelect.value = langSelect.value;
+          audioSelect.dispatchEvent(new Event('change'));
+        }
+      });
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const button = form.querySelector('button')!;
+      button.disabled = true;
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { accept: 'application/json' } }).catch(() => null);
+      if (res?.ok) form.hidden = true;
+      status.textContent = res?.ok ? status.dataset.done! : status.dataset.error!;
+      button.disabled = false;
+    });
+    const q = new URLSearchParams(location.search);
+    if (q.has('joined')) { form.hidden = true; status.textContent = status.dataset.done!; }
+    else if (q.has('error')) status.textContent = status.dataset.error!;
+  });
+</script>

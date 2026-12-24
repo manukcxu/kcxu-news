@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T14:44:22.528Z",
-  "updated_at": "2026-12-17T02:55:14.213Z",
+  "generated_at": "2026-12-23T17:49:00.000Z",
+  "updated_at": "2026-12-24T05:26:10.734Z",
   "is_sample": false,
   "proof_gate_passed": true,
   "gate_status": {
     "verify_passed": true,
     "review_passed": true,
-    "checked_at": "2026-12-17T02:55:12.534Z",
+    "checked_at": "2026-12-24T05:25:47.129Z",
     "errors": []
   },
   "source_feed": "../feeds/latest.json",
   "story_count": 3,
   "translations_meta": {
     "available": true,
-    "generated_at": null,
+    "generated_at": "2026-12-23T17:49:00Z",
     "matched_stories": 3,
     "plain_stories": 3
   },
@@ -24,7 +24,7 @@
       "subtitle": "San Jose / Santa Clara County & Mendocino",
       "description": "Proven local reporting from San Jose, Santa Clara County, Ukiah, and Mendocino County.",
       "tier": "Local",
-      "count": 1
+      "count": 0
     },
     {
       "slug": "regional",
@@ -48,7 +48,7 @@
       "subtitle": "United States",
       "description": "Major U.S. national reporting backed by two or more independent publishers.",
       "tier": "National",
-      "count": 1
+      "count": 2
     },
     {
       "slug": "global",
@@ -61,454 +61,680 @@
   ],
   "stories": [
     {
-      "slug": "local-willow-glen-wins-state-football-title-4a987a",
-      "tier": "Local",
-      "section_slug": "local",
-      "headline": "Willow Glen wins state football title",
-      "summary": "Willow Glen High School won a state football championship, beating Artesia. NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship.",
-      "facts": [
-        "Willow Glen High School won a state football championship, beating Artesia.",
-        "NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship.",
-        "SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36."
-      ],
-      "proof": [
-        {
-          "fact": 0,
-          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-          "outlet": "NBC Bay Area",
-          "published": "2026-12-15T17:32:36.000Z",
-          "quote": "becoming the first San Jose high school to win a state football championship"
-        },
-        {
-          "fact": 0,
-          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-          "outlet": "NBC Bay Area",
-          "published": "2026-12-15T17:32:36.000Z",
-          "quote": "The Willow Glen Rams beat Artesia High School in Southern California"
-        },
-        {
-          "fact": 0,
-          "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
-          "outlet": "SI",
-          "published": "2026-12-13T00:00:00.000Z",
-          "quote": "Willow Glen captured the first state championship in program history"
-        },
-        {
-          "fact": 1,
-          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-          "outlet": "NBC Bay Area",
-          "published": "2026-12-15T17:32:36.000Z",
-          "quote": "becoming the first San Jose high school to win a state football championship"
-        },
-        {
-          "fact": 2,
-          "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
-          "outlet": "SI",
-          "published": "2026-12-13T00:00:00.000Z",
-          "quote": "Division 6-A: Willow Glen-San Jose 55, Artesia-Lakewood 36"
-        }
-      ],
-      "fact_items": [
-        {
-          "index": 0,
-          "text": "Willow Glen High School won a state football championship, beating Artesia.",
-          "proofs": [
-            {
-              "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-              "outlet": "NBC Bay Area",
-              "published": "2026-12-15T17:32:36.000Z",
-              "quote": "becoming the first San Jose high school to win a state football championship"
-            },
-            {
-              "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-              "outlet": "NBC Bay Area",
-              "published": "2026-12-15T17:32:36.000Z",
-              "quote": "The Willow Glen Rams beat Artesia High School in Southern California"
-            },
-            {
-              "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
-              "outlet": "SI",
-              "published": "2026-12-13T00:00:00.000Z",
-              "quote": "Willow Glen captured the first state championship in program history"
-            }
-          ]
-        },
-        {
-          "index": 1,
-          "text": "NBC Bay Area reports Willow Glen is the first San Jose high school to win a state football championship.",
-          "proofs": [
-            {
-              "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-              "outlet": "NBC Bay Area",
-              "published": "2026-12-15T17:32:36.000Z",
-              "quote": "becoming the first San Jose high school to win a state football championship"
-            }
-          ]
-        },
-        {
-          "index": 2,
-          "text": "SI’s scoreboard recap lists the Division 6-A final as Willow Glen 55, Artesia 36.",
-          "proofs": [
-            {
-              "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf",
-              "outlet": "SI",
-              "published": "2026-12-13T00:00:00.000Z",
-              "quote": "Division 6-A: Willow Glen-San Jose 55, Artesia-Lakewood 36"
-            }
-          ]
-        }
-      ],
-      "corroborated": true,
-      "publisher_count": 2,
-      "published_at": "2026-12-15T17:32:36.000Z",
-      "primary_source_url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/",
-      "sources": [
-        {
-          "outlet": "NBC Bay Area",
-          "published": "2026-12-15T17:32:36.000Z",
-          "url": "https://www.nbcbayarea.com/news/local/willow-glen-high-school-football-state-championship/4191732/"
-        },
-        {
-          "outlet": "SI",
-          "published": "2026-12-13T00:00:00.000Z",
-          "url": "https://www.si.com/high-school/california/california-2026-cif-state-football-championship-scoreboard-recap-01m9rh0dmawf"
-        }
-      ],
-      "translations": {
-        "es": {
-          "headline": "Willow Glen gana el título estatal de fútbol americano",
-          "summary": "NBC Bay Area y SI informan que Willow Glen venció a Artesia en la final de División 6-A. SI informa que el marcador fue 55 a 36; NBC Bay Area dice que es el primer título estatal de fútbol americano para una escuela de San José."
-        },
-        "vi": {
-          "headline": "Willow Glen giành chức vô địch bóng đá tiểu bang",
-          "summary": "NBC Bay Area và SI đưa tin Willow Glen đánh bại Artesia trong trận chung kết Division 6-A. SI cho biết tỷ số là 55-36; NBC Bay Area cho biết đây là chức vô địch bóng đá tiểu bang đầu tiên cho một trường trung học ở San Jose."
-        },
-        "zh": {
-          "headline": "Willow Glen夺得州级橄榄球冠军",
-          "summary": "NBC Bay Area和SI报道，Willow Glen在Division 6-A决赛中击败Artesia。SI报道比分为55比36；NBC Bay Area称这是San Jose一所高中首次夺得州级橄榄球冠军。"
-        },
-        "tl": {
-          "headline": "Willow Glen nanalo ng state football title",
-          "summary": "Ayon sa NBC Bay Area at SI, tinalo ng Willow Glen ang Artesia sa Division 6-A final. Iniulat ng SI na ang iskor ay 55 laban sa 36; sinabi ng NBC Bay Area na ito ang unang state football title para sa isang high school sa San Jose."
-        }
-      },
-      "plain": {
-        "headline": "Willow Glen wins state football title",
-        "summary": "NBC Bay Area and SI report Willow Glen beat Artesia in the Division 6-A final. SI reports the score was 55 to 36. NBC Bay Area says it is the first state football title for a San Jose high school.",
-        "facts": []
-      },
-      "is_sample": false
-    },
-    {
-      "slug": "national-g20-declaration-omits-ukraine-war-9d583a",
+      "slug": "national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b",
       "tier": "National",
       "section_slug": "national",
-      "headline": "G20 declaration omits Ukraine war",
-      "summary": "World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour. PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine.",
+      "headline": "GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation",
+      "summary": "The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report.",
       "facts": [
-        "World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour.",
-        "PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine.",
-        "NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included.",
-        "Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry."
+        "The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report.",
+        "GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports.",
+        "PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters.",
+        "NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale."
       ],
       "proof": [
         {
           "fact": 0,
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "outlet": "NPR",
-          "published": "2026-12-15T17:01:00.000Z",
-          "quote": "President Trump was front and center at the G20 summit in Florida this week, which he hosted at his own Miami Doral golf club"
+          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "The building is being sold to the president's library foundation for just $25 million"
         },
         {
           "fact": 0,
-          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "outlet": "NPR",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "told NPR on Tuesday that the agency has entered into an agreement to sell the Red Cross building complex"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "outlet": "NPR",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "valued at over $111 million, according to D.C. public records"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
           "outlet": "PBS NewsHour",
-          "published": "2026-12-15T23:55:24.000Z",
-          "quote": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration"
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "a fraction of its assessed value of $111 million"
         },
         {
           "fact": 1,
-          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
           "outlet": "PBS NewsHour",
-          "published": "2026-12-15T23:55:24.000Z",
-          "quote": "releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia’s war in Ukraine"
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "says that they followed all the applicable laws in this case"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "After more than 100 years of generating no revenue for taxpayers, this unsolicited offer allows GSA to turn this property into $25 million for the American people"
         },
         {
           "fact": 2,
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "outlet": "NPR",
-          "published": "2026-12-15T17:01:00.000Z",
-          "quote": "Putin - who appeared via videoconference - in the summit but not Ukrainian leader Zelenskyy"
-        },
-        {
-          "fact": 3,
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "outlet": "NPR",
-          "published": "2026-12-15T17:01:00.000Z",
-          "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is as bad as you think it is. And it's terrible,\" Trump said."
-        },
-        {
-          "fact": 3,
-          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
           "outlet": "PBS NewsHour",
-          "published": "2026-12-15T23:55:24.000Z",
-          "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is."
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "the Red Cross said they were not consulted during the process"
+        },
+        {
+          "fact": 2,
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "outlet": "NPR",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "no mechanism for selling the Red Cross headquarters that would be consistent with federal law"
+        },
+        {
+          "fact": 3,
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "outlet": "NPR",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "use every power that we've got to block this ridiculous, illegal sale"
         }
       ],
       "fact_items": [
         {
           "index": 0,
-          "text": "World leaders wrapped up the G20 summit in Florida, which Trump hosted at his Miami Doral golf club, per NPR and PBS NewsHour.",
+          "text": "The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report.",
           "proofs": [
             {
-              "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-              "outlet": "NPR",
-              "published": "2026-12-15T17:01:00.000Z",
-              "quote": "President Trump was front and center at the G20 summit in Florida this week, which he hosted at his own Miami Doral golf club"
+              "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "The building is being sold to the president's library foundation for just $25 million"
             },
             {
-              "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+              "outlet": "NPR",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "told NPR on Tuesday that the agency has entered into an agreement to sell the Red Cross building complex"
+            },
+            {
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+              "outlet": "NPR",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "valued at over $111 million, according to D.C. public records"
+            },
+            {
+              "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
               "outlet": "PBS NewsHour",
-              "published": "2026-12-15T23:55:24.000Z",
-              "quote": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration"
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "a fraction of its assessed value of $111 million"
             }
           ]
         },
         {
           "index": 1,
-          "text": "PBS NewsHour reports the joint declaration did not mention AI regulation or Russia’s war in Ukraine.",
+          "text": "GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports.",
           "proofs": [
             {
-              "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+              "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
               "outlet": "PBS NewsHour",
-              "published": "2026-12-15T23:55:24.000Z",
-              "quote": "releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia’s war in Ukraine"
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "says that they followed all the applicable laws in this case"
+            },
+            {
+              "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "After more than 100 years of generating no revenue for taxpayers, this unsolicited offer allows GSA to turn this property into $25 million for the American people"
             }
           ]
         },
         {
           "index": 2,
-          "text": "NPR reports Putin appeared by videoconference at the summit while Ukrainian leader Zelenskyy was not included.",
+          "text": "PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters.",
           "proofs": [
             {
-              "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+              "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "the Red Cross said they were not consulted during the process"
+            },
+            {
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
               "outlet": "NPR",
-              "published": "2026-12-15T17:01:00.000Z",
-              "quote": "Putin - who appeared via videoconference - in the summit but not Ukrainian leader Zelenskyy"
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "no mechanism for selling the Red Cross headquarters that would be consistent with federal law"
             }
           ]
         },
         {
           "index": 3,
-          "text": "Trump said he was here to make peace, a remark NPR and PBS NewsHour both carry.",
+          "text": "NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale.",
           "proofs": [
             {
-              "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+              "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
               "outlet": "NPR",
-              "published": "2026-12-15T17:01:00.000Z",
-              "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is as bad as you think it is. And it's terrible,\" Trump said."
-            },
-            {
-              "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
-              "outlet": "PBS NewsHour",
-              "published": "2026-12-15T23:55:24.000Z",
-              "quote": "I'm here to make peace. If I weren't here, it would be a lot worse than it is."
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "use every power that we've got to block this ridiculous, illegal sale"
             }
           ]
         }
       ],
       "corroborated": true,
+      "approval": "two-desk",
       "publisher_count": 2,
-      "published_at": "2026-12-15T23:55:24.000Z",
-      "primary_source_url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "primary_source_url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
       "sources": [
         {
           "outlet": "PBS NewsHour",
-          "published": "2026-12-15T23:55:24.000Z",
-          "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
+          "published": "2026-12-22T00:00:00.000Z",
+          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny"
         },
         {
           "outlet": "NPR",
-          "published": "2026-12-15T17:01:00.000Z",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+          "published": "2026-12-22T00:00:00.000Z",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
         }
       ],
       "translations": {
         "es": {
-          "headline": "La declaración del G20 omite la guerra en Ucrania",
-          "summary": "NPR y PBS NewsHour informan que Trump dijo que estaba allí para hacer la paz. PBS NewsHour dice que el G20 concluyó en Florida y que la declaración no mencionó la guerra de Rusia; NPR dice que Putin apareció por video mientras Zelenskyy no fue incluido."
+          "headline": "El gobierno acuerda vender la sede de la Cruz Roja",
+          "summary": "PBS NewsHour y NPR informan que la Administración de Servicios Generales (GSA) acordó vender el complejo de la Cruz Roja en Washington a la fundación de la biblioteca presidencial de Trump por 25 millones de dólares, en comparación con su valor tasado de 111 millones de dólares. PBS NewsHour informa que GSA dice que cumplió la ley y aporta 25 millones de dólares para el pueblo estadounidense. PBS NewsHour informa que la Cruz Roja dijo no haber sido consultada, y NPR informa que la organización dice que no existe un mecanismo compatible con la ley federal para venderla mientras Jamie Raskin prometió intentar bloquear la venta."
         },
         "vi": {
-          "headline": "Tuyên bố G20 bỏ qua chiến tranh Ukraine",
-          "summary": "NPR và PBS NewsHour đưa tin Trump nói rằng ông đến đây để lập hòa bình. PBS NewsHour cho biết G20 kết thúc tại Florida và tuyên bố không đề cập đến chiến tranh của Nga; NPR cho biết Putin xuất hiện qua video trong khi Zelenskyy không được tham dự."
+          "headline": "Chính phủ đồng ý bán trụ sở Hội Chữ thập đỏ",
+          "summary": "PBS NewsHour và NPR đưa tin Cơ quan Dịch vụ Tổng hợp (GSA) đã đồng ý bán tổ hợp tòa nhà Hội Chữ thập đỏ ở Washington cho quỹ thư viện tổng thống của ông Trump với giá 25 triệu USD, so với giá trị thẩm định 111 triệu USD. PBS NewsHour cho biết GSA nói họ đã tuân thủ pháp luật và mang lại 25 triệu USD cho người dân Mỹ. PBS NewsHour cho biết Hội Chữ thập đỏ nói họ không được tham vấn, còn NPR đưa tin tổ chức này cho rằng không có cơ chế phù hợp với luật liên bang để bán trụ sở trong khi Hạ nghị sĩ Jamie Raskin tuyên bố sẽ tìm cách chặn thương vụ."
         },
         "zh": {
-          "headline": "G20宣言未提乌克兰战争",
-          "summary": "NPR和PBS新闻时刻报道特朗普表示他来此是为了实现和平。PBS新闻时刻称G20在佛罗里达州结束，宣言未提及俄罗斯的战争；NPR称普京通过视频出席，而泽连斯基未被纳入。"
+          "headline": "政府同意出售美国红十字会总部",
+          "summary": "PBS NewsHour和NPR报道，美国总务管理局（GSA）已同意以2500万美元的价格将位于华盛顿的红十字会大楼出售给特朗普总统的图书馆基金会，相比其1.11亿美元的评估价值。PBS NewsHour报道，GSA表示已遵守法律，此举为美国人民带来2500万美元收入。PBS NewsHour报道，红十字会称在此过程中未获征询，NPR报道，红十字会认为没有符合联邦法律的机制可出售该总部，同时众议员Jamie Raskin誓言竭力阻止该出售。"
         },
         "tl": {
-          "headline": "Deklarasyon ng G20 ay hindi binanggit ang digmaan sa Ukraine",
-          "summary": "Iniulat ng NPR at PBS NewsHour na sinabi ni Trump na narito siya para gumawa ng kapayapaan. Sinabi ng PBS NewsHour na natapos ang G20 sa Florida at hindi binanggit ng deklarasyon ang digmaan ng Russia; sinabi ng NPR na lumitaw si Putin sa pamamagitan ng video habang si Zelenskyy ay hindi kasama."
+          "headline": "Pumayag ang gobyerno na ibenta ang punong-tanggapan ng Red Cross",
+          "summary": "Iniulat ng PBS NewsHour at NPR na pumayag ang General Services Administration (GSA) na ibenta ang gusali ng Red Cross sa Washington sa presidential library foundation ni Pangulong Trump sa halagang $25 milyon, kumpara sa $111 milyong tinayang halaga nito. Ayon sa PBS NewsHour, sinabi ng GSA na sinunod nito ang batas at nagbibigay ito ng $25 milyon para sa mamamayang Amerikano. Iniulat ng PBS NewsHour na sinabi ng Red Cross na hindi ito kinonsulta, at iniulat ng NPR na sinabi ng Red Cross na walang legal na mekanismo sa ilalim ng pederal na batas upang ibenta ang gusali habang nangako si Rep. Jamie Raskin na pipigilan ang bentahan."
         }
       },
       "plain": {
-        "headline": "G20 declaration omits Ukraine war",
-        "summary": "NPR and PBS NewsHour report Trump said he was at the G20 to make peace. PBS NewsHour says the G20 ended in Florida and the declaration did not mention Russia's war. NPR says Putin appeared by video while Ukraine's leader Zelenskyy was not included.",
+        "headline": "Government agrees to sell Red Cross headquarters",
+        "summary": "PBS NewsHour and NPR report the General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with its $111 million assessed value. PBS NewsHour reports GSA says it followed the law and turns the property into $25 million for the American people. PBS NewsHour reports the Red Cross said it was not consulted, and NPR reports the Red Cross sees no legal mechanism for the sale while Rep. Jamie Raskin vowed to try to block it.",
         "facts": []
       },
-      "is_sample": false
+      "is_sample": false,
+      "audio_url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-en.mp3",
+      "audio_files": {
+        "en": {
+          "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-en.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 28,
+          "duration_label": "0:28",
+          "file_size_bytes": 444752,
+          "ai_generated": true,
+          "machine_translated": false
+        },
+        "es": {
+          "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-es.mp3",
+          "voice": "es-US-PalomaNeural",
+          "duration_seconds": 48,
+          "duration_label": "0:48",
+          "file_size_bytes": 761983,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "vi": {
+          "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-vi.mp3",
+          "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 43,
+          "duration_label": "0:43",
+          "file_size_bytes": 682153,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "duration_seconds": 50,
+          "duration_label": "0:50",
+          "file_size_bytes": 803361,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "tl": {
+          "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-tl.mp3",
+          "voice": "fil-PH-BlessicaNeural",
+          "duration_seconds": 58,
+          "duration_label": "0:58",
+          "file_size_bytes": 926659,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "plain": {
+          "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-plain.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 45,
+          "duration_label": "0:45",
+          "file_size_bytes": 716008,
+          "ai_generated": true,
+          "machine_translated": false
+        }
+      }
     },
     {
-      "slug": "global-russia-ukraine-begin-mass-prisoner-exchange-106d6f",
-      "tier": "Global",
-      "section_slug": "global",
-      "headline": "Russia, Ukraine begin mass prisoner exchange",
-      "summary": "Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News. An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News.",
+      "slug": "national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f",
+      "tier": "National",
+      "section_slug": "national",
+      "headline": "Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18",
+      "summary": "President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report. Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports.",
       "facts": [
-        "Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News.",
-        "An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News.",
-        "NPR reports the swap is expected to be completed Wednesday."
+        "President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report.",
+        "Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports.",
+        "A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report."
       ],
       "proof": [
         {
           "fact": 0,
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "outlet": "BBC News",
-          "published": "2026-12-15T21:32:38.000Z",
-          "quote": "Five hundred people on each side were exchanged on Tuesday"
+          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+          "outlet": "CBS News",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "President Trump intends to sign the farm bill"
         },
         {
           "fact": 0,
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-          "outlet": "NPR",
-          "published": "2026-12-16T06:48:18.000Z",
-          "quote": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday"
+          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+          "outlet": "CBS News",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "on Wednesday, enabling higher-ethanol gasoline to be sold year-round"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-18T00:00:00.000Z",
+          "quote": "The bill passed by a vote of 88-9 and now goes to President Donald Trump to be signed into law"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-18T00:00:00.000Z",
+          "quote": "18, 2026 11:09 AM EST WASHINGTON (AP) — The Senate on Friday overwhelmingly passed a five-year farm bill"
         },
         {
           "fact": 1,
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "outlet": "BBC News",
-          "published": "2026-12-15T21:32:38.000Z",
-          "quote": "with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000"
+          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+          "outlet": "CBS News",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program"
         },
         {
           "fact": 2,
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-          "outlet": "NPR",
-          "published": "2026-12-16T06:48:18.000Z",
-          "quote": "The swap is expected to be completed Wednesday"
+          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+          "outlet": "CBS News",
+          "published": "2026-12-22T00:00:00.000Z",
+          "quote": "One provision that allows for the year-round nationwide sale of the ethanol-gas blend E15 was opposed by some senators"
         },
         {
-          "fact": 0,
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "outlet": "BBC News",
-          "published": "2026-12-15T21:32:38.000Z",
-          "quote": "The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place"
+          "fact": 2,
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-18T00:00:00.000Z",
+          "quote": "Senate Majority Leader John Thune, R-S.D., said E15 increases the supply of American fuel, driving down the price at the pump."
         },
         {
-          "fact": 0,
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "outlet": "BBC News",
-          "published": "2026-12-15T21:32:38.000Z",
-          "quote": "Russia and Ukraine begin largest prisoner exchange of the war"
+          "fact": 2,
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-18T00:00:00.000Z",
+          "quote": "Without additional relief for small refiners, E15 and continued ethanol blending mandates may force them to close"
         }
       ],
       "fact_items": [
         {
           "index": 0,
-          "text": "Russia and Ukraine each exchanged five hundred prisoners on Tuesday, the first stage of a large prisoner-of-war swap, according to BBC News.",
+          "text": "President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report.",
           "proofs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-              "outlet": "BBC News",
-              "published": "2026-12-15T21:32:38.000Z",
-              "quote": "Five hundred people on each side were exchanged on Tuesday"
+              "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+              "outlet": "CBS News",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "President Trump intends to sign the farm bill"
             },
             {
-              "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-              "outlet": "NPR",
-              "published": "2026-12-16T06:48:18.000Z",
-              "quote": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday"
+              "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+              "outlet": "CBS News",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "on Wednesday, enabling higher-ethanol gasoline to be sold year-round"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-              "outlet": "BBC News",
-              "published": "2026-12-15T21:32:38.000Z",
-              "quote": "The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place"
+              "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+              "outlet": "PBS NewsHour (AP)",
+              "published": "2026-12-18T00:00:00.000Z",
+              "quote": "The bill passed by a vote of 88-9 and now goes to President Donald Trump to be signed into law"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-              "outlet": "BBC News",
-              "published": "2026-12-15T21:32:38.000Z",
-              "quote": "Russia and Ukraine begin largest prisoner exchange of the war"
+              "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+              "outlet": "PBS NewsHour (AP)",
+              "published": "2026-12-18T00:00:00.000Z",
+              "quote": "18, 2026 11:09 AM EST WASHINGTON (AP) — The Senate on Friday overwhelmingly passed a five-year farm bill"
             }
           ]
         },
         {
           "index": 1,
-          "text": "An expected total of more than 3,000 prisoners is to be exchanged, with hundreds more due on Wednesday, per BBC News.",
+          "text": "Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports.",
           "proofs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-              "outlet": "BBC News",
-              "published": "2026-12-15T21:32:38.000Z",
-              "quote": "with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000"
+              "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+              "outlet": "CBS News",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program"
             }
           ]
         },
         {
           "index": 2,
-          "text": "NPR reports the swap is expected to be completed Wednesday.",
+          "text": "A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report.",
           "proofs": [
             {
-              "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-              "outlet": "NPR",
-              "published": "2026-12-16T06:48:18.000Z",
-              "quote": "The swap is expected to be completed Wednesday"
+              "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+              "outlet": "CBS News",
+              "published": "2026-12-22T00:00:00.000Z",
+              "quote": "One provision that allows for the year-round nationwide sale of the ethanol-gas blend E15 was opposed by some senators"
+            },
+            {
+              "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+              "outlet": "PBS NewsHour (AP)",
+              "published": "2026-12-18T00:00:00.000Z",
+              "quote": "Senate Majority Leader John Thune, R-S.D., said E15 increases the supply of American fuel, driving down the price at the pump."
+            },
+            {
+              "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+              "outlet": "PBS NewsHour (AP)",
+              "published": "2026-12-18T00:00:00.000Z",
+              "quote": "Without additional relief for small refiners, E15 and continued ethanol blending mandates may force them to close"
             }
           ]
         }
       ],
       "corroborated": true,
+      "approval": "two-desk",
       "publisher_count": 2,
-      "published_at": "2026-12-16T06:48:18.000Z",
-      "primary_source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "primary_source_url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
       "sources": [
         {
-          "outlet": "NPR",
-          "published": "2026-12-16T06:48:18.000Z",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+          "outlet": "CBS News",
+          "published": "2026-12-22T00:00:00.000Z",
+          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
         },
         {
-          "outlet": "BBC News",
-          "published": "2026-12-15T21:32:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-18T00:00:00.000Z",
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump"
         }
       ],
       "translations": {
         "es": {
-          "headline": "Rusia y Ucrania realizan intercambio de prisioneros",
-          "summary": "BBC News y NPR informan que Rusia y Ucrania intercambiaron 500 prisioneros cada uno el martes en un canje que, según BBC News, se espera que supere los 3,000. NPR indica que se espera que el canje se complete el miércoles."
+          "headline": "Trump tiene previsto firmar la ley agrícola quinquenal",
+          "summary": "CBS News informa que el presidente Trump tiene la intención de firmar la ley agrícola el miércoles, tras haber sido aprobada por el Senado por 88 votos a favor y 9 en contra el 18 de diciembre según PBS NewsHour (AP). CBS News informa que los demócratas lograron aplazar por dos años ciertas reglas de costos compartidos estatales en SNAP, mientras la medida sobre el etanol E15 dividió a los senadores. PBS NewsHour (AP) informa que el líder de la mayoría John Thune dijo que el E15 aumenta el suministro de combustible y baja los precios en las gasolineras, mientras el senador John Barrasso advirtió que los mandatos de E15 podrían obligar a cerrar a pequeñas refinerías."
         },
         "vi": {
-          "headline": "Nga và Ukraine tiến hành đợt trao đổi tù nhân",
-          "summary": "BBC News và NPR đưa tin Nga và Ukraine mỗi bên trao đổi 500 tù nhân hôm thứ Ba trong một đợt hoán đổi mà BBC News cho biết dự kiến vượt 3.000 người. NPR cho biết đợt trao đổi dự kiến hoàn tất vào thứ Tư."
+          "headline": "Ông Trump dự định ký dự luật nông nghiệp năm năm",
+          "summary": "CBS News đưa tin Tổng thống Trump dự định ký dự luật nông nghiệp vào thứ Tư, sau khi Thượng viện thông qua dự luật năm năm này với tỷ lệ 88-9 vào ngày 18 tháng 12 theo PBS NewsHour (AP). CBS News cho biết đảng Dân chủ đã đạt được việc trì hoãn hai năm một số quy định chia sẻ chi phí của bang trong chương trình SNAP, trong khi điều khoản xăng ethanol E15 gây chia rẽ giữa các thượng nghị sĩ. PBS NewsHour (AP) đưa tin Lãnh đạo đa số Thượng viện John Thune nói E15 tăng nguồn cung nhiên liệu và giảm giá xăng, còn Thượng nghị sĩ John Barrasso cảnh báo các quy định E15 có thể buộc các nhà máy lọc dầu nhỏ đóng cửa."
         },
         "zh": {
-          "headline": "俄乌进行战俘交换",
-          "summary": "据BBC新闻和NPR报道，俄罗斯与乌克兰周二各自交换500名战俘，据BBC新闻称，此次交换预计总人数将超过3,000人。NPR表示，交换预计将于周三完成。"
+          "headline": "特朗普打算签署五年期农业法案",
+          "summary": "CBS News报道，特朗普总统打算于周三签署该农业法案；此前PBS NewsHour（美联社）报道，参议院已于12月18日以88票对9票通过了这项五年期法案。CBS News报道，民主党人争取到将SNAP部分州级成本分摊规定推迟两年，而允许全年销售E15乙醇汽油的条款令参议员产生分歧。PBS NewsHour（美联社）报道，参议院多数党领袖约翰·图恩（John Thune）表示E15能增加燃料供应并拉低油价，而参议员约翰·巴拉索则警告E15强制规定可能迫使小型炼油厂关闭。"
         },
         "tl": {
-          "headline": "Russia at Ukraine nagsimula ng palitan ng bilanggo",
-          "summary": "Ayon sa BBC News at NPR, bawat isa sa Russia at Ukraine ay nagpalitan ng 500 bilanggo noong Martes sa isang palitan na, ayon sa BBC News, inaasahang maaabot ang mahigit 3,000. Sinabi ng NPR na ang palitan ay inaasahang matatapos sa Miyerkules."
+          "headline": "Balak pirmahan ni Trump ang limang-taong farm bill",
+          "summary": "Iniulat ng CBS News na balak pirmahan ni Pangulong Trump ang farm bill sa Miyerkules matapos iulat ng PBS NewsHour (AP) na ipinasa ng Senado ang limang-taong panukala sa botong 88-9 noong Dis. 18. Ayon sa CBS News, nakakuha ang mga Democrat ng dalawang taong pagpapaliban sa ilang panuntunan sa cost-sharing ng estado sa SNAP, habang nahati ang mga senador sa probisyon ng E15 ethanol. Iniulat ng PBS NewsHour (AP) na sinabi ni Senate Majority Leader John Thune na pinapataas ng E15 ang suplay ng gasolina at pinabababa ang presyo sa bomba, habang nagbabala si Sen. John Barrasso na maaaring mapilitang magsara ang maliliit na refinery dahil sa mga utos sa E15."
         }
       },
       "plain": {
-        "headline": "Russia and Ukraine each swap 500 prisoners",
-        "summary": "BBC News and NPR report Russia and Ukraine each released 500 prisoners on Tuesday, as part of a larger swap that BBC News says is expected to include more than 3,000 people total, and NPR reports it should finish Wednesday.",
+        "headline": "Trump intends to sign five-year farm bill",
+        "summary": "CBS News reports President Trump intends to sign the farm bill on Wednesday after PBS NewsHour (AP) reported the Senate passed the five-year measure 88 to 9 on Dec. 18. CBS News reports Democrats secured a two-year delay of some state cost-sharing provisions in SNAP, while the E15 ethanol provision divided senators. PBS NewsHour (AP) reports Senate Majority Leader John Thune said E15 increases fuel supply and lowers pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close.",
         "facts": []
       },
-      "is_sample": false
+      "is_sample": false,
+      "audio_url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-en.mp3",
+      "audio_files": {
+        "en": {
+          "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-en.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 33,
+          "duration_label": "0:33",
+          "file_size_bytes": 531270,
+          "ai_generated": true,
+          "machine_translated": false
+        },
+        "es": {
+          "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-es.mp3",
+          "voice": "es-US-PalomaNeural",
+          "duration_seconds": 50,
+          "duration_label": "0:50",
+          "file_size_bytes": 804615,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "vi": {
+          "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-vi.mp3",
+          "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 45,
+          "duration_label": "0:45",
+          "file_size_bytes": 715172,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "duration_seconds": 55,
+          "duration_label": "0:55",
+          "file_size_bytes": 876922,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "tl": {
+          "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-tl.mp3",
+          "voice": "fil-PH-BlessicaNeural",
+          "duration_seconds": 58,
+          "duration_label": "0:58",
+          "file_size_bytes": 930421,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "plain": {
+          "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-plain.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 45,
+          "duration_label": "0:45",
+          "file_size_bytes": 727293,
+          "ai_generated": true,
+          "machine_translated": false
+        }
+      }
+    },
+    {
+      "slug": "global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef",
+      "tier": "Global",
+      "section_slug": "global",
+      "headline": "Kenya Declared Free of Ebola After 42 Days Without New Infections",
+      "summary": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections. Two of Kenya's nine Ebola patients died and seven recovered, according to AP.",
+      "facts": [
+        "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections.",
+        "Two of Kenya's nine Ebola patients died and seven recovered, according to AP.",
+        "UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region."
+      ],
+      "proof": [
+        {
+          "fact": 0,
+          "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "Kenya's government declared the country Ebola-free Wednesday after 42 days without any new infections"
+        },
+        {
+          "fact": 0,
+          "url": "https://news.un.org/en/story/2026/12/1169060",
+          "outlet": "UN News",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "commended Kenya for being free of Ebola after completing 42 days without a confirmed case"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "Two of Kenya's nine Ebola patients died and seven recovered"
+        },
+        {
+          "fact": 2,
+          "url": "https://news.un.org/en/story/2026/12/1169060",
+          "outlet": "UN News",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "underlining the need to remain alert amid ongoing transmission in the region"
+        }
+      ],
+      "fact_items": [
+        {
+          "index": 0,
+          "text": "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections.",
+          "proofs": [
+            {
+              "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+              "outlet": "PBS NewsHour (AP)",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "Kenya's government declared the country Ebola-free Wednesday after 42 days without any new infections"
+            },
+            {
+              "url": "https://news.un.org/en/story/2026/12/1169060",
+              "outlet": "UN News",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "commended Kenya for being free of Ebola after completing 42 days without a confirmed case"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "Two of Kenya's nine Ebola patients died and seven recovered, according to AP.",
+          "proofs": [
+            {
+              "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+              "outlet": "PBS NewsHour (AP)",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "Two of Kenya's nine Ebola patients died and seven recovered"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region.",
+          "proofs": [
+            {
+              "url": "https://news.un.org/en/story/2026/12/1169060",
+              "outlet": "UN News",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "underlining the need to remain alert amid ongoing transmission in the region"
+            }
+          ]
+        }
+      ],
+      "corroborated": true,
+      "approval": "two-desk",
+      "publisher_count": 2,
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "primary_source_url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour (AP)",
+          "published": "2026-12-23T00:00:00.000Z",
+          "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections"
+        },
+        {
+          "outlet": "UN News",
+          "published": "2026-12-23T00:00:00.000Z",
+          "url": "https://news.un.org/en/story/2026/12/1169060"
+        }
+      ],
+      "translations": {
+        "es": {
+          "headline": "Declaran a Kenia libre de ébola",
+          "summary": "PBS NewsHour (AP) y UN News informan que el gobierno de Kenia declaró al país libre de ébola el miércoles tras 42 días sin nuevas infecciones. AP informa que dos de los nueve pacientes con ébola en Kenia fallecieron y siete se recuperaron. UN News informa que la OMS felicitó a Kenia y subrayó la necesidad de mantenerse alerta ante la transmisión continua en la región."
+        },
+        "vi": {
+          "headline": "Kenya được công bố hết dịch Ebola",
+          "summary": "PBS NewsHour (AP) và UN News đưa tin chính phủ Kenya hôm thứ Tư đã tuyên bố quốc gia này hết dịch Ebola sau 42 ngày không ghi nhận ca nhiễm mới nào. AP cho biết hai trong số chín bệnh nhân Ebola của Kenya đã tử vong và bảy người đã hồi phục. UN News đưa tin Tổ chức Y tế Thế giới (WHO) đã khen ngợi Kenya đồng thời nhấn mạnh sự cần thiết phải duy trì cảnh giác trước tình trạng lây truyền đang tiếp diễn trong khu vực."
+        },
+        "zh": {
+          "headline": "肯尼亚宣布埃博拉疫情结束",
+          "summary": "PBS NewsHour（美联社）和UN News报道，肯尼亚政府周三宣布该国在42天观察期内未出现新增感染病例后，已消除埃博拉疫情。美联社报道，肯尼亚的九名埃博拉患者中有两人死亡、七人康复。UN News报道，世界卫生组织对肯尼亚表示赞赏，同时强调鉴于该地区仍存在传播，有必要保持警惕。"
+        },
+        "tl": {
+          "headline": "Idineklarang malaya sa Ebola ang Kenya",
+          "summary": "Iniulat ng PBS NewsHour (AP) at UN News na idineklara ng gobyerno ng Kenya noong Miyerkules na malaya na sa Ebola ang bansa matapos ang 42 araw na walang bagong impeksyon. Ayon sa AP, dalawa sa siyam na pasyenteng may Ebola sa Kenya ang namatay at pito ang gumaling. Iniulat ng UN News na pinuri ng WHO ang Kenya ngunit binigyang-diin ang pangangailangang manatiling alerto habang may nagpapatuloy na pagkalat sa rehiyon."
+        }
+      },
+      "plain": {
+        "headline": "Kenya declared free of Ebola",
+        "summary": "PBS NewsHour (AP) and UN News report Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections. AP reports two of Kenya's nine Ebola patients died and seven recovered. UN News reports the World Health Organization commended Kenya while underlining the need to stay alert amid ongoing transmission in the region.",
+        "facts": []
+      },
+      "is_sample": false,
+      "audio_url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-en.mp3",
+      "audio_files": {
+        "en": {
+          "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-en.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 24,
+          "duration_label": "0:24",
+          "file_size_bytes": 380804,
+          "ai_generated": true,
+          "machine_translated": false
+        },
+        "es": {
+          "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-es.mp3",
+          "voice": "es-US-PalomaNeural",
+          "duration_seconds": 33,
+          "duration_label": "0:33",
+          "file_size_bytes": 530434,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "vi": {
+          "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-vi.mp3",
+          "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 34,
+          "duration_label": "0:34",
+          "file_size_bytes": 545062,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "duration_seconds": 37,
+          "duration_label": "0:37",
+          "file_size_bytes": 591038,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "tl": {
+          "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-tl.mp3",
+          "voice": "fil-PH-BlessicaNeural",
+          "duration_seconds": 39,
+          "duration_label": "0:39",
+          "file_size_bytes": 620713,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "plain": {
+          "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-plain.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 33,
+          "duration_label": "0:33",
+          "file_size_bytes": 524164,
+          "ai_generated": true,
+          "machine_translated": false
+        }
+      }
     }
   ],
   "rejected": []

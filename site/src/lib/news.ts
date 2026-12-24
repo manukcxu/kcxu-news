@@ -47,6 +47,17 @@ export interface StoryPlain {
   facts?: string[];
 }
 
+export interface StoryAudioTrack {
+  url: string;
+  voice: string;
+  duration_seconds: number;
+  duration_label: string | null;
+  file_size_bytes: number;
+  ai_generated: boolean;
+  machine_translated?: boolean;
+  fallback_to_en?: boolean;
+}
+
 export interface Story {
   slug: string;
   tier: TierName;
@@ -57,12 +68,15 @@ export interface Story {
   proof: ProofQuote[];
   fact_items: FactItem[];
   corroborated: boolean;
+  approval?: 'two-desk' | 'preapproved-outlets' | null;
   publisher_count: number;
   published_at: string;
   primary_source_url?: string;
   sources: StorySource[];
   translations?: Record<NonEnglishLang, StoryTranslation | null>;
   plain?: StoryPlain | null;
+  audio_url?: string | null;
+  audio_files?: Partial<Record<Lang | 'plain', StoryAudioTrack>>;
   is_sample: boolean;
 }
 
@@ -245,6 +259,28 @@ export function getLocalizedStory(story: Story, lang: Lang) {
     isTranslated: false,
     missingTranslation: true,
   };
+}
+
+export function getStoryAudio(story: Story, lang: Lang): StoryAudioTrack | null {
+  const track = story.audio_files?.[lang] || story.audio_files?.en || null;
+  if (track && track.url) return track;
+  if (story.audio_url) {
+    return {
+      url: story.audio_url,
+      voice: 'en-US-JennyNeural',
+      duration_seconds: 0,
+      duration_label: null,
+      file_size_bytes: 0,
+      ai_generated: true,
+      machine_translated: false,
+    };
+  }
+  return null;
+}
+
+export function getStoryPlainAudio(story: Story): StoryAudioTrack | null {
+  const track = story.audio_files?.plain || null;
+  return track && track.url ? track : null;
 }
 
 export function formatPacificDate(isoString: string, lang: Lang = 'en'): string {

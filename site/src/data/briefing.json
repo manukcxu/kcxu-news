@@ -1,34 +1,34 @@
 {
   "available": true,
-  "date": "2026-12-16",
-  "filename": "kcxu-news-2026-12-16.mp4",
-  "videoPath": "/briefings/kcxu-news-2026-12-16.mp4",
-  "vttPath": "/briefings/kcxu-news-2026-12-16.vtt",
-  "srtPath": "/briefings/kcxu-news-2026-12-16.srt",
-  "fileSizeBytes": 1718973,
-  "durationSeconds": 47,
-  "durationLabel": "0:47",
+  "date": "2026-12-23",
+  "filename": "kcxu-news-2026-12-23.mp4",
+  "videoPath": "/briefings/kcxu-news-2026-12-23.mp4",
+  "vttPath": "/briefings/kcxu-news-2026-12-23.vtt",
+  "srtPath": "/briefings/kcxu-news-2026-12-23.srt",
+  "fileSizeBytes": 2040301,
+  "durationSeconds": 54,
+  "durationLabel": "0:54",
   "cues": [
     {
       "index": 1,
       "startSec": 0,
-      "endSec": 17.16,
+      "endSec": 18.27,
       "timestamp": "0:00",
-      "text": "NPR and PBS NewsHour report Trump said he was there to make peace. PBS NewsHour says the G20 wrapped up in Florida and the declaration omitted Russia's war; NPR says Putin appeared by video; Zelenskyy was not included."
+      "text": "PBS NewsHour and NPR report GSA agreed to sell Red Cross's headquarters to President Trump's library foundation for $25 million, compared with $111 million assessed value. GSA says it followed the law; PBS says Red Cross wasn't consulted."
     },
     {
       "index": 2,
-      "startSec": 17.66,
-      "endSec": 32,
-      "timestamp": "0:17",
-      "text": "BBC News and NPR report Russia and Ukraine each exchanged 500 prisoners Tuesday in a swap BBC News says is expected to total more than 3,000. NPR says the swap is expected to be completed Wednesday."
+      "startSec": 18.77,
+      "endSec": 36.56,
+      "timestamp": "0:18",
+      "text": "CBS News says President Trump intends to sign the farm bill Wednesday; PBS NewsHour (AP) reports it passed 88 to 9 Dec. 18 with a SNAP delay. AP says Thune backs E15; Barrasso warns small refiners may close."
     },
     {
       "index": 3,
-      "startSec": 32.5,
-      "endSec": 46.74,
-      "timestamp": "0:32",
-      "text": "NBC Bay Area and SI report Willow Glen beat Artesia in the Division 6-A final. SI reports the score 55 to 36; NBC Bay Area says it is the first state football title for a San Jose school."
+      "startSec": 37.06,
+      "endSec": 53.31,
+      "timestamp": "0:37",
+      "text": "PBS NewsHour (AP) and UN News report Kenya's government declared it Ebola-free Wednesday after 42 days without new infections. AP says two of nine patients died and seven recovered. UN News says WHO urged alertness amid regional transmission."
     }
   ]
 }
