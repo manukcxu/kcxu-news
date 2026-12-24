@@ -1,192 +1,192 @@
 {
-  "generated_at": "2026-12-24T05:26:14.558Z",
+  "generated_at": "2026-12-24T15:30:58.752Z",
   "engine": "edge-tts (free Microsoft Edge neural voices) + ffmpeg loudnorm (-16 LUFS, 44.1kHz stereo, 128kbps)",
   "total_files": 18,
   "stories": {
-    "national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b": {
+    "regional-clint-eastwood-dies-at-96-29e562": {
       "en": {
-        "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-en.mp3",
+        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-en.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 19,
+        "duration_label": "0:19",
+        "file_size_bytes": 308079,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "190828e41292acf6"
+      },
+      "es": {
+        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-es.mp3",
+        "voice": "es-US-PalomaNeural",
+        "duration_seconds": 24,
+        "duration_label": "0:24",
+        "file_size_bytes": 390417,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "806070771d6eff28"
+      },
+      "vi": {
+        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-vi.mp3",
+        "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 23,
+        "duration_label": "0:23",
+        "file_size_bytes": 370773,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "9737b4b6640e3f3f"
+      },
+      "zh": {
+        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "duration_seconds": 28,
+        "duration_label": "0:28",
+        "file_size_bytes": 448096,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "2ab0471cd970ae0b"
+      },
+      "tl": {
+        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-tl.mp3",
+        "voice": "fil-PH-BlessicaNeural",
+        "duration_seconds": 27,
+        "duration_label": "0:27",
+        "file_size_bytes": 432213,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "a87e91250081ce18"
+      },
+      "plain": {
+        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-plain.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 27,
+        "duration_label": "0:27",
+        "file_size_bytes": 432213,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "2b7139a8c64e1b7b"
+      }
+    },
+    "national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa": {
+      "en": {
+        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-en.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 22,
+        "duration_label": "0:22",
+        "file_size_bytes": 359071,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "7468ad66c45502a0"
+      },
+      "es": {
+        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-es.mp3",
+        "voice": "es-US-PalomaNeural",
+        "duration_seconds": 28,
+        "duration_label": "0:28",
+        "file_size_bytes": 454783,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "f67b9e471b6df414"
+      },
+      "vi": {
+        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-vi.mp3",
+        "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 24,
+        "duration_label": "0:24",
+        "file_size_bytes": 389999,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "a17835aa62fede4e"
+      },
+      "zh": {
+        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "duration_seconds": 29,
+        "duration_label": "0:29",
+        "file_size_bytes": 463978,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "159ee0a1b091683b"
+      },
+      "tl": {
+        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-tl.mp3",
+        "voice": "fil-PH-BlessicaNeural",
+        "duration_seconds": 34,
+        "duration_label": "0:34",
+        "file_size_bytes": 539211,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "a0aadf4c3b2ad6c8"
+      },
+      "plain": {
+        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-plain.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 26,
+        "duration_label": "0:26",
+        "file_size_bytes": 410897,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "9607aaf2933f2126"
+      }
+    },
+    "global-us-and-china-extend-trade-truce-by-six-months-a15ab7": {
+      "en": {
+        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-en.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 21,
+        "duration_label": "0:21",
+        "file_size_bytes": 336501,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "87a8d21909443682"
+      },
+      "es": {
+        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-es.mp3",
+        "voice": "es-US-PalomaNeural",
+        "duration_seconds": 29,
+        "duration_label": "0:29",
+        "file_size_bytes": 464814,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "af3f2d6a339edc84"
+      },
+      "vi": {
+        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-vi.mp3",
+        "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 25,
+        "duration_label": "0:25",
+        "file_size_bytes": 407554,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "aabe5307792281bd"
+      },
+      "zh": {
+        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "duration_seconds": 28,
+        "duration_label": "0:28",
+        "file_size_bytes": 445170,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "ed2e3b566032ec14"
+      },
+      "tl": {
+        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-tl.mp3",
+        "voice": "fil-PH-BlessicaNeural",
+        "duration_seconds": 34,
+        "duration_label": "0:34",
+        "file_size_bytes": 547988,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "45ddc9a7a0d5b81a"
+      },
+      "plain": {
+        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-plain.mp3",
         "voice": "en-US-JennyNeural",
         "duration_seconds": 28,
         "duration_label": "0:28",
-        "file_size_bytes": 444752,
+        "file_size_bytes": 453111,
         "ai_generated": true,
         "machine_translated": false,
-        "text_hash": "22bfe2ab973b8ae8"
-      },
-      "es": {
-        "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-es.mp3",
-        "voice": "es-US-PalomaNeural",
-        "duration_seconds": 48,
-        "duration_label": "0:48",
-        "file_size_bytes": 761983,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "5c5d67b30db04ae1"
-      },
-      "vi": {
-        "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-vi.mp3",
-        "voice": "en-US-AvaMultilingualNeural",
-        "duration_seconds": 43,
-        "duration_label": "0:43",
-        "file_size_bytes": 682153,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "a2ff60b9ef34e3f3"
-      },
-      "zh": {
-        "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-zh.mp3",
-        "voice": "zh-CN-XiaoxiaoNeural",
-        "duration_seconds": 50,
-        "duration_label": "0:50",
-        "file_size_bytes": 803361,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "47dbf487d4286c66"
-      },
-      "tl": {
-        "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-tl.mp3",
-        "voice": "fil-PH-BlessicaNeural",
-        "duration_seconds": 58,
-        "duration_label": "0:58",
-        "file_size_bytes": 926659,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "368c39b9f5980592"
-      },
-      "plain": {
-        "url": "/audio/stories/national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b-plain.mp3",
-        "voice": "en-US-JennyNeural",
-        "duration_seconds": 45,
-        "duration_label": "0:45",
-        "file_size_bytes": 716008,
-        "ai_generated": true,
-        "machine_translated": false,
-        "text_hash": "0ffc18eeb2dec9a1"
-      }
-    },
-    "national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f": {
-      "en": {
-        "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-en.mp3",
-        "voice": "en-US-JennyNeural",
-        "duration_seconds": 33,
-        "duration_label": "0:33",
-        "file_size_bytes": 531270,
-        "ai_generated": true,
-        "machine_translated": false,
-        "text_hash": "567e557dfc6560a4"
-      },
-      "es": {
-        "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-es.mp3",
-        "voice": "es-US-PalomaNeural",
-        "duration_seconds": 50,
-        "duration_label": "0:50",
-        "file_size_bytes": 804615,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "c7899f6684d585f9"
-      },
-      "vi": {
-        "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-vi.mp3",
-        "voice": "en-US-AvaMultilingualNeural",
-        "duration_seconds": 45,
-        "duration_label": "0:45",
-        "file_size_bytes": 715172,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "a5245b3071d26361"
-      },
-      "zh": {
-        "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-zh.mp3",
-        "voice": "zh-CN-XiaoxiaoNeural",
-        "duration_seconds": 55,
-        "duration_label": "0:55",
-        "file_size_bytes": 876922,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "8a1f9737dc784b81"
-      },
-      "tl": {
-        "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-tl.mp3",
-        "voice": "fil-PH-BlessicaNeural",
-        "duration_seconds": 58,
-        "duration_label": "0:58",
-        "file_size_bytes": 930421,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "223ae62a21f10ff8"
-      },
-      "plain": {
-        "url": "/audio/stories/national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f-plain.mp3",
-        "voice": "en-US-JennyNeural",
-        "duration_seconds": 45,
-        "duration_label": "0:45",
-        "file_size_bytes": 727293,
-        "ai_generated": true,
-        "machine_translated": false,
-        "text_hash": "7e2db52cb6680a00"
-      }
-    },
-    "global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef": {
-      "en": {
-        "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-en.mp3",
-        "voice": "en-US-JennyNeural",
-        "duration_seconds": 24,
-        "duration_label": "0:24",
-        "file_size_bytes": 380804,
-        "ai_generated": true,
-        "machine_translated": false,
-        "text_hash": "0e90ef97bcb500eb"
-      },
-      "es": {
-        "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-es.mp3",
-        "voice": "es-US-PalomaNeural",
-        "duration_seconds": 33,
-        "duration_label": "0:33",
-        "file_size_bytes": 530434,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "0652419b011bd729"
-      },
-      "vi": {
-        "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-vi.mp3",
-        "voice": "en-US-AvaMultilingualNeural",
-        "duration_seconds": 34,
-        "duration_label": "0:34",
-        "file_size_bytes": 545062,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "8a7133025710e64e"
-      },
-      "zh": {
-        "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-zh.mp3",
-        "voice": "zh-CN-XiaoxiaoNeural",
-        "duration_seconds": 37,
-        "duration_label": "0:37",
-        "file_size_bytes": 591038,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "ccd1a904b98dd289"
-      },
-      "tl": {
-        "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-tl.mp3",
-        "voice": "fil-PH-BlessicaNeural",
-        "duration_seconds": 39,
-        "duration_label": "0:39",
-        "file_size_bytes": 620713,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "412f3509d0fbf520"
-      },
-      "plain": {
-        "url": "/audio/stories/global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef-plain.mp3",
-        "voice": "en-US-JennyNeural",
-        "duration_seconds": 33,
-        "duration_label": "0:33",
-        "file_size_bytes": 524164,
-        "ai_generated": true,
-        "machine_translated": false,
-        "text_hash": "b6fd1f9d8e10c48e"
+        "text_hash": "730cecee7d5af336"
       }
     }
   }

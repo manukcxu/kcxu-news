@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:16,184
+NBC Bay Area and San José Spotlight report Santa Clara County approved a five-year Axon AI contract for its jails. Per Spotlight, Sheriff Jonsen cited a staffing gap; per NBC, Silicon Valley De-Bug cited privacy.
+
+2
+00:00:16,684 --> 00:00:31,080
+The Associated Press reports the Senate passed a five-year farm bill 88 to 9. NPR says it is the first in eight years. If signed, AP says, it would delay some SNAP changes; some Republicans opposed the delay.
+
+3
+00:00:31,580 --> 00:00:47,823
+BBC News and Al Jazeera report Australia's Home Affairs Department is responding to a cyber incident the department says affects a limited number of non-core online services. BBC News reports attacks on Australian organisations in recent weeks.

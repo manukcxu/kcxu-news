@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T17:58:14.907Z",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T15:17:23.323Z",
+  "date": "2026-12-24",
   "engine": "podcastfy (EdgeTTS free two-host neural voices across EN/ES/VI/ZH/TL)",
   "radioCoLatestUrl": "https://kcxu.news/podcast/latest.mp3",
   "radioCoLanguageUrls": {
@@ -11,196 +11,196 @@
     "tl": "https://kcxu.news/podcast/latest-tl.mp3"
   },
   "fullEpisode": {
-    "guid": "kcxu-podcastfy-2026-12-23-en",
+    "guid": "kcxu-podcastfy-2026-12-24-en",
     "lang": "en",
     "nativeName": "English",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "engine": "podcastfy-edge",
-    "title": "KCXU 92.7 FM News — December 23, 2026",
-    "pubDateIso": "2026-12-23T17:58:14.907Z",
-    "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-    "filename": "kcxu-news-2026-12-23-podcast.mp3",
-    "audioPath": "/podcast/kcxu-news-2026-12-23-podcast.mp3",
+    "title": "KCXU 92.7 FM News — December 24, 2026",
+    "pubDateIso": "2026-12-24T15:17:23.323Z",
+    "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+    "filename": "kcxu-news-2026-12-24-podcast.mp3",
+    "audioPath": "/podcast/kcxu-news-2026-12-24-podcast.mp3",
     "latestAudioPath": "/podcast/latest.mp3",
     "rssPath": "/podcast.xml",
-    "fileSizeBytes": 2859720,
-    "durationSeconds": 179,
-    "durationLabel": "2:59",
-    "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (National: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation; National: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18; Global: Kenya Declared Free of Ebola After 42 Days Without New Infections). Source links come first at kcxu.news.",
+    "fileSizeBytes": 1819002,
+    "durationSeconds": 114,
+    "durationLabel": "1:54",
+    "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (Regional: Clint Eastwood dies at 96; National: Holiday storm snarls Christmas Eve travel across US; Global: US and China extend trade truce by six months). Source links come first at kcxu.news.",
     "cuesCount": 8,
     "transcript": [
       {
         "index": 1,
         "speaker": "Host 1",
         "startSec": 0,
-        "endSec": 17.98,
+        "endSec": 18.05,
         "timestamp": "0:00",
-        "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 23, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
       },
       {
         "index": 2,
         "speaker": "Host 2",
-        "startSec": 18.33,
-        "endSec": 44.8,
+        "startSec": 18.4,
+        "endSec": 30.09,
         "timestamp": "0:18",
-        "text": "Host 2: National news: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation. According to PBS NewsHour and NPR, The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report."
+        "text": "Host 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96."
       },
       {
         "index": 3,
         "speaker": "Host 1",
-        "startSec": 45.15,
-        "endSec": 74.81,
-        "timestamp": "0:45",
-        "text": "Host 1: GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports. PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters. NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale."
+        "startSec": 30.44,
+        "endSec": 41.84,
+        "timestamp": "0:30",
+        "text": "Host 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots."
       },
       {
         "index": 4,
         "speaker": "Host 1",
-        "startSec": 75.16,
-        "endSec": 97.82,
-        "timestamp": "1:15",
-        "text": "Host 1: National news: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18. According to CBS News and PBS NewsHour (AP), President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report."
+        "startSec": 42.19,
+        "endSec": 56.01,
+        "timestamp": "0:42",
+        "text": "Host 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve."
       },
       {
         "index": 5,
         "speaker": "Host 2",
-        "startSec": 98.17,
-        "endSec": 130.62,
-        "timestamp": "1:38",
-        "text": "Host 2: Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports. A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report."
+        "startSec": 56.36,
+        "endSec": 70.21,
+        "timestamp": "0:56",
+        "text": "Host 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport."
       },
       {
         "index": 6,
         "speaker": "Host 2",
-        "startSec": 130.97,
-        "endSec": 148.15,
-        "timestamp": "2:10",
-        "text": "Host 2: Global news: Kenya Declared Free of Ebola After 42 Days Without New Infections. According to PBS NewsHour (AP) and UN News, Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections."
+        "startSec": 70.56,
+        "endSec": 84.17,
+        "timestamp": "1:10",
+        "text": "Host 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months."
       },
       {
         "index": 7,
         "speaker": "Host 1",
-        "startSec": 148.5,
-        "endSec": 161.24,
-        "timestamp": "2:28",
-        "text": "Host 1: Two of Kenya's nine Ebola patients died and seven recovered, according to AP. UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region."
+        "startSec": 84.52,
+        "endSec": 96.2,
+        "timestamp": "1:24",
+        "text": "Host 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January."
       },
       {
         "index": 8,
         "speaker": "Host 2",
-        "startSec": 161.59,
-        "endSec": 178.66,
-        "timestamp": "2:41",
+        "startSec": 96.55,
+        "endSec": 113.62,
+        "timestamp": "1:36",
         "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
       }
     ],
-    "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 23, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: National news: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation. According to PBS NewsHour and NPR, The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report.\nHost 1: GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports. PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters. NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale.\nHost 1: National news: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18. According to CBS News and PBS NewsHour (AP), President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report.\nHost 2: Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports. A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report.\nHost 2: Global news: Kenya Declared Free of Ebola After 42 Days Without New Infections. According to PBS NewsHour (AP) and UN News, Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections.\nHost 1: Two of Kenya's nine Ebola patients died and seven recovered, according to AP. UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-    "transcriptPath": "/podcast/kcxu-news-2026-12-23-podcast-transcript.txt"
+    "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96.\nHost 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots.\nHost 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.\nHost 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport.\nHost 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months.\nHost 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+    "transcriptPath": "/podcast/kcxu-news-2026-12-24-podcast-transcript.txt"
   },
   "languageEpisodes": {
     "en": {
-      "guid": "kcxu-podcastfy-2026-12-23-en",
+      "guid": "kcxu-podcastfy-2026-12-24-en",
       "lang": "en",
       "nativeName": "English",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM News — December 23, 2026",
-      "pubDateIso": "2026-12-23T17:58:14.907Z",
-      "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-      "filename": "kcxu-news-2026-12-23-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-23-podcast.mp3",
+      "title": "KCXU 92.7 FM News — December 24, 2026",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-podcast.mp3",
       "latestAudioPath": "/podcast/latest.mp3",
       "rssPath": "/podcast.xml",
-      "fileSizeBytes": 2859720,
-      "durationSeconds": 179,
-      "durationLabel": "2:59",
-      "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (National: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation; National: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18; Global: Kenya Declared Free of Ebola After 42 Days Without New Infections). Source links come first at kcxu.news.",
+      "fileSizeBytes": 1819002,
+      "durationSeconds": 114,
+      "durationLabel": "1:54",
+      "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (Regional: Clint Eastwood dies at 96; National: Holiday storm snarls Christmas Eve travel across US; Global: US and China extend trade truce by six months). Source links come first at kcxu.news.",
       "cuesCount": 8,
       "transcript": [
         {
           "index": 1,
           "speaker": "Host 1",
           "startSec": 0,
-          "endSec": 17.98,
+          "endSec": 18.05,
           "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 23, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Host 2",
-          "startSec": 18.33,
-          "endSec": 44.8,
+          "startSec": 18.4,
+          "endSec": 30.09,
           "timestamp": "0:18",
-          "text": "Host 2: National news: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation. According to PBS NewsHour and NPR, The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report."
+          "text": "Host 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96."
         },
         {
           "index": 3,
           "speaker": "Host 1",
-          "startSec": 45.15,
-          "endSec": 74.81,
-          "timestamp": "0:45",
-          "text": "Host 1: GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports. PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters. NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale."
+          "startSec": 30.44,
+          "endSec": 41.84,
+          "timestamp": "0:30",
+          "text": "Host 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots."
         },
         {
           "index": 4,
           "speaker": "Host 1",
-          "startSec": 75.16,
-          "endSec": 97.82,
-          "timestamp": "1:15",
-          "text": "Host 1: National news: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18. According to CBS News and PBS NewsHour (AP), President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report."
+          "startSec": 42.19,
+          "endSec": 56.01,
+          "timestamp": "0:42",
+          "text": "Host 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve."
         },
         {
           "index": 5,
           "speaker": "Host 2",
-          "startSec": 98.17,
-          "endSec": 130.62,
-          "timestamp": "1:38",
-          "text": "Host 2: Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports. A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report."
+          "startSec": 56.36,
+          "endSec": 70.21,
+          "timestamp": "0:56",
+          "text": "Host 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport."
         },
         {
           "index": 6,
           "speaker": "Host 2",
-          "startSec": 130.97,
-          "endSec": 148.15,
-          "timestamp": "2:10",
-          "text": "Host 2: Global news: Kenya Declared Free of Ebola After 42 Days Without New Infections. According to PBS NewsHour (AP) and UN News, Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections."
+          "startSec": 70.56,
+          "endSec": 84.17,
+          "timestamp": "1:10",
+          "text": "Host 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months."
         },
         {
           "index": 7,
           "speaker": "Host 1",
-          "startSec": 148.5,
-          "endSec": 161.24,
-          "timestamp": "2:28",
-          "text": "Host 1: Two of Kenya's nine Ebola patients died and seven recovered, according to AP. UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region."
+          "startSec": 84.52,
+          "endSec": 96.2,
+          "timestamp": "1:24",
+          "text": "Host 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January."
         },
         {
           "index": 8,
           "speaker": "Host 2",
-          "startSec": 161.59,
-          "endSec": 178.66,
-          "timestamp": "2:41",
+          "startSec": 96.55,
+          "endSec": 113.62,
+          "timestamp": "1:36",
           "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
         }
       ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 23, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: National news: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation. According to PBS NewsHour and NPR, The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report.\nHost 1: GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports. PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters. NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale.\nHost 1: National news: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18. According to CBS News and PBS NewsHour (AP), President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report.\nHost 2: Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports. A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report.\nHost 2: Global news: Kenya Declared Free of Ebola After 42 Days Without New Infections. According to PBS NewsHour (AP) and UN News, Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections.\nHost 1: Two of Kenya's nine Ebola patients died and seven recovered, according to AP. UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-23-podcast-transcript.txt"
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96.\nHost 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots.\nHost 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.\nHost 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport.\nHost 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months.\nHost 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-podcast-transcript.txt"
     },
     "es": {
-      "guid": "kcxu-podcastfy-2026-12-23-es",
+      "guid": "kcxu-podcastfy-2026-12-24-es",
       "lang": "es",
       "nativeName": "Español",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Noticias (Español) — 23 de diciembre de 2026",
-      "pubDateIso": "2026-12-23T17:58:14.907Z",
-      "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-      "filename": "kcxu-news-2026-12-23-es-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-23-es-podcast.mp3",
+      "title": "KCXU 92.7 FM Noticias (Español) — 24 de diciembre de 2026",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-es-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-es-podcast.mp3",
       "latestAudioPath": "/podcast/latest-es.mp3",
       "rssPath": "/es/podcast.xml",
-      "fileSizeBytes": 2819178,
-      "durationSeconds": 176,
-      "durationLabel": "2:56",
+      "fileSizeBytes": 1989947,
+      "durationSeconds": 124,
+      "durationLabel": "2:04",
       "summary": "Español AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
       "cuesCount": 5,
       "transcript": [
@@ -208,62 +208,62 @@
           "index": 1,
           "speaker": "Presentadora 1",
           "startSec": 0,
-          "endSec": 18.62,
+          "endSec": 18.72,
           "timestamp": "0:00",
-          "text": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 23 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news."
+          "text": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 24 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Presentador 2",
-          "startSec": 18.97,
-          "endSec": 71.99,
-          "timestamp": "0:18",
-          "text": "Presentador 2: Noticias de categoría Nacional: El gobierno acuerda vender la sede de la Cruz Roja. Fuentes originales: PBS NewsHour y NPR. PBS NewsHour y NPR informan que la Administración de Servicios Generales (GSA) acordó vender el complejo de la Cruz Roja en Washington a la fundación de la biblioteca presidencial de Trump por 25 millones de dólares, en comparación con su valor tasado de 111 millones de dólares. PBS NewsHour informa que GSA dice que cumplió la ley y aporta 25 millones de dólares para el pueblo estadounidense. PBS NewsHour informa que la Cruz Roja dijo no haber sido consultada, y NPR informa que la organización dice que no existe un mecanismo compatible con la ley federal para venderla mientras Jamie Raskin prometió intentar bloquear la venta."
+          "startSec": 19.07,
+          "endSec": 45.97,
+          "timestamp": "0:19",
+          "text": "Presentador 2: Noticias de categoría Regional: Clint Eastwood muere a los 96 años. Fuentes originales: KQED y AP via NBC Bay Area. KQED y AP vía NBC Bay Area informan que Clint Eastwood murió a los 96 años. KQED señala que pasó su juventud en Piedmont y asistió a la Oakland Technical High School, y que muchas de sus películas reflejaron sus raíces en el Área de la Bahía."
         },
         {
           "index": 3,
           "speaker": "Presentadora 1",
-          "startSec": 72.34,
-          "endSec": 121.8,
-          "timestamp": "1:12",
-          "text": "Presentadora 1: Noticias de categoría Nacional: Trump tiene previsto firmar la ley agrícola quinquenal. Fuentes originales: CBS News y PBS NewsHour (AP). CBS News informa que el presidente Trump tiene la intención de firmar la ley agrícola el miércoles, tras haber sido aprobada por el Senado por 88 votos a favor y 9 en contra el 18 de diciembre según PBS NewsHour (AP). CBS News informa que los demócratas lograron aplazar por dos años ciertas reglas de costos compartidos estatales en SNAP, mientras la medida sobre el etanol E15 dividió a los senadores. PBS NewsHour (AP) informa que el líder de la mayoría John Thune dijo que el E15 aumenta el suministro de combustible y baja los precios en las gasolineras, mientras el senador John Barrasso advirtió que los mandatos de E15 podrían obligar a cerrar a pequeñas refinerías."
+          "startSec": 46.32,
+          "endSec": 73.97,
+          "timestamp": "0:46",
+          "text": "Presentadora 1: Noticias de categoría Nacional: Tormenta navideña retrasa vuelos en Nochebuena. Fuentes originales: BBC News y Al Jazeera. Al Jazeera y BBC News informan que tormentas interrumpen los viajes de Nochebuena en Estados Unidos. Al Jazeera dice que más de 10,000 vuelos sufrieron retrasos y más de 400 fueron cancelados. BBC News indica que la FAA pidió a los pasajeros verificar el estado de su vuelo antes de ir al aeropuerto."
         },
         {
           "index": 4,
           "speaker": "Presentador 2",
-          "startSec": 122.15,
-          "endSec": 158.35,
-          "timestamp": "2:02",
-          "text": "Presentador 2: Noticias de categoría Global: Declaran a Kenia libre de ébola. Fuentes originales: PBS NewsHour (AP) y UN News. PBS NewsHour (AP) y UN News informan que el gobierno de Kenia declaró al país libre de ébola el miércoles tras 42 días sin nuevas infecciones. AP informa que dos de los nueve pacientes con ébola en Kenia fallecieron y siete se recuperaron. UN News informa que la OMS felicitó a Kenia y subrayó la necesidad de mantenerse alerta ante la transmisión continua en la región."
+          "startSec": 74.32,
+          "endSec": 106.53,
+          "timestamp": "1:14",
+          "text": "Presentador 2: Noticias de categoría Global: EEUU y China extienden tregua comercial seis meses. Fuentes originales: BBC News y AP via NPR. BBC News y AP vía NPR informan que Estados Unidos y China acordaron extender su tregua comercial seis meses. AP vía NPR dice que la tregua durará hasta el 10 de julio de 2027. BBC News señala que la tregua anterior estaba programada para expirar el 10 de enero."
         },
         {
           "index": 5,
           "speaker": "Presentador 2",
-          "startSec": 158.7,
-          "endSec": 176.12,
-          "timestamp": "2:38",
+          "startSec": 106.88,
+          "endSec": 124.3,
+          "timestamp": "1:46",
           "text": "Presentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live."
         }
       ],
-      "transcriptText": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 23 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news.\nPresentador 2: Noticias de categoría Nacional: El gobierno acuerda vender la sede de la Cruz Roja. Fuentes originales: PBS NewsHour y NPR. PBS NewsHour y NPR informan que la Administración de Servicios Generales (GSA) acordó vender el complejo de la Cruz Roja en Washington a la fundación de la biblioteca presidencial de Trump por 25 millones de dólares, en comparación con su valor tasado de 111 millones de dólares. PBS NewsHour informa que GSA dice que cumplió la ley y aporta 25 millones de dólares para el pueblo estadounidense. PBS NewsHour informa que la Cruz Roja dijo no haber sido consultada, y NPR informa que la organización dice que no existe un mecanismo compatible con la ley federal para venderla mientras Jamie Raskin prometió intentar bloquear la venta.\nPresentadora 1: Noticias de categoría Nacional: Trump tiene previsto firmar la ley agrícola quinquenal. Fuentes originales: CBS News y PBS NewsHour (AP). CBS News informa que el presidente Trump tiene la intención de firmar la ley agrícola el miércoles, tras haber sido aprobada por el Senado por 88 votos a favor y 9 en contra el 18 de diciembre según PBS NewsHour (AP). CBS News informa que los demócratas lograron aplazar por dos años ciertas reglas de costos compartidos estatales en SNAP, mientras la medida sobre el etanol E15 dividió a los senadores. PBS NewsHour (AP) informa que el líder de la mayoría John Thune dijo que el E15 aumenta el suministro de combustible y baja los precios en las gasolineras, mientras el senador John Barrasso advirtió que los mandatos de E15 podrían obligar a cerrar a pequeñas refinerías.\nPresentador 2: Noticias de categoría Global: Declaran a Kenia libre de ébola. Fuentes originales: PBS NewsHour (AP) y UN News. PBS NewsHour (AP) y UN News informan que el gobierno de Kenia declaró al país libre de ébola el miércoles tras 42 días sin nuevas infecciones. AP informa que dos de los nueve pacientes con ébola en Kenia fallecieron y siete se recuperaron. UN News informa que la OMS felicitó a Kenia y subrayó la necesidad de mantenerse alerta ante la transmisión continua en la región.\nPresentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-23-es-podcast-transcript.txt"
+      "transcriptText": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 24 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news.\nPresentador 2: Noticias de categoría Regional: Clint Eastwood muere a los 96 años. Fuentes originales: KQED y AP via NBC Bay Area. KQED y AP vía NBC Bay Area informan que Clint Eastwood murió a los 96 años. KQED señala que pasó su juventud en Piedmont y asistió a la Oakland Technical High School, y que muchas de sus películas reflejaron sus raíces en el Área de la Bahía.\nPresentadora 1: Noticias de categoría Nacional: Tormenta navideña retrasa vuelos en Nochebuena. Fuentes originales: BBC News y Al Jazeera. Al Jazeera y BBC News informan que tormentas interrumpen los viajes de Nochebuena en Estados Unidos. Al Jazeera dice que más de 10,000 vuelos sufrieron retrasos y más de 400 fueron cancelados. BBC News indica que la FAA pidió a los pasajeros verificar el estado de su vuelo antes de ir al aeropuerto.\nPresentador 2: Noticias de categoría Global: EEUU y China extienden tregua comercial seis meses. Fuentes originales: BBC News y AP via NPR. BBC News y AP vía NPR informan que Estados Unidos y China acordaron extender su tregua comercial seis meses. AP vía NPR dice que la tregua durará hasta el 10 de julio de 2027. BBC News señala que la tregua anterior estaba programada para expirar el 10 de enero.\nPresentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-es-podcast-transcript.txt"
     },
     "vi": {
-      "guid": "kcxu-podcastfy-2026-12-23-vi",
+      "guid": "kcxu-podcastfy-2026-12-24-vi",
       "lang": "vi",
       "nativeName": "Tiếng Việt",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Tin Tức (Tiếng Việt) — 23 tháng 12, 2026",
-      "pubDateIso": "2026-12-23T17:58:14.907Z",
-      "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-      "filename": "kcxu-news-2026-12-23-vi-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-23-vi-podcast.mp3",
+      "title": "KCXU 92.7 FM Tin Tức (Tiếng Việt) — 24 tháng 12, 2026",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-vi-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-vi-podcast.mp3",
       "latestAudioPath": "/podcast/latest-vi.mp3",
       "rssPath": "/vi/podcast.xml",
-      "fileSizeBytes": 2449702,
-      "durationSeconds": 153,
-      "durationLabel": "2:33",
+      "fileSizeBytes": 1718274,
+      "durationSeconds": 107,
+      "durationLabel": "1:47",
       "summary": "Tiếng Việt AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
       "cuesCount": 5,
       "transcript": [
@@ -271,62 +271,62 @@
           "index": 1,
           "speaker": "Biên tập viên 1",
           "startSec": 0,
-          "endSec": 16.61,
+          "endSec": 17.21,
           "timestamp": "0:00",
-          "text": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 23 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news."
+          "text": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 24 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Biên tập viên 2",
-          "startSec": 16.96,
-          "endSec": 59.2,
-          "timestamp": "0:16",
-          "text": "Biên tập viên 2: Tin Quốc gia: Chính phủ đồng ý bán trụ sở Hội Chữ thập đỏ. Nguồn tin gốc: PBS NewsHour và NPR. PBS NewsHour và NPR đưa tin Cơ quan Dịch vụ Tổng hợp (GSA) đã đồng ý bán tổ hợp tòa nhà Hội Chữ thập đỏ ở Washington cho quỹ thư viện tổng thống của ông Trump với giá 25 triệu USD, so với giá trị thẩm định 111 triệu USD. PBS NewsHour cho biết GSA nói họ đã tuân thủ pháp luật và mang lại 25 triệu USD cho người dân Mỹ. PBS NewsHour cho biết Hội Chữ thập đỏ nói họ không được tham vấn, còn NPR đưa tin tổ chức này cho rằng không có cơ chế phù hợp với luật liên bang để bán trụ sở trong khi Hạ nghị sĩ Jamie Raskin tuyên bố sẽ tìm cách chặn thương vụ."
+          "startSec": 17.56,
+          "endSec": 42.01,
+          "timestamp": "0:17",
+          "text": "Biên tập viên 2: Tin Khu vực: Clint Eastwood qua đời ở tuổi 96. Nguồn tin gốc: KQED và AP via NBC Bay Area. KQED và AP qua NBC Bay Area đưa tin Clint Eastwood đã qua đời ở tuổi 96. KQED cho biết ông trải qua tuổi trẻ ở Piedmont, học tại Oakland Technical High School, và nhiều bộ phim của ông phản ánh nguồn gốc Bay Area của ông."
         },
         {
           "index": 3,
           "speaker": "Biên tập viên 1",
-          "startSec": 59.55,
-          "endSec": 104.04,
-          "timestamp": "0:59",
-          "text": "Biên tập viên 1: Tin Quốc gia: Ông Trump dự định ký dự luật nông nghiệp năm năm. Nguồn tin gốc: CBS News và PBS NewsHour (AP). CBS News đưa tin Tổng thống Trump dự định ký dự luật nông nghiệp vào thứ Tư, sau khi Thượng viện thông qua dự luật năm năm này với tỷ lệ 88-9 vào ngày 18 tháng 12 theo PBS NewsHour (AP). CBS News cho biết đảng Dân chủ đã đạt được việc trì hoãn hai năm một số quy định chia sẻ chi phí của bang trong chương trình SNAP, trong khi điều khoản xăng ethanol E15 gây chia rẽ giữa các thượng nghị sĩ. PBS NewsHour (AP) đưa tin Lãnh đạo đa số Thượng viện John Thune nói E15 tăng nguồn cung nhiên liệu và giảm giá xăng, còn Thượng nghị sĩ John Barrasso cảnh báo các quy định E15 có thể buộc các nhà máy lọc dầu nhỏ đóng cửa."
+          "startSec": 42.36,
+          "endSec": 66.84,
+          "timestamp": "0:42",
+          "text": "Biên tập viên 1: Tin Quốc gia: Bão ngày lễ làm chậm chuyến bay vào Đêm Giáng sinh. Nguồn tin gốc: BBC News và Al Jazeera. Al Jazeera và BBC News đưa tin các cơn bão gây gián đoạn giao thông vào Đêm Giáng sinh tại Mỹ. Al Jazeera cho biết hơn 10,000 chuyến bay bị trì hoãn và hơn 400 chuyến bị hủy. BBC News nói rằng FAA kêu gọi hành khách kiểm tra tình trạng chuyến bay trước khi ra sân bay."
         },
         {
           "index": 4,
           "speaker": "Biên tập viên 2",
-          "startSec": 104.39,
-          "endSec": 137.83,
-          "timestamp": "1:44",
-          "text": "Biên tập viên 2: Tin Thế giới: Kenya được công bố hết dịch Ebola. Nguồn tin gốc: PBS NewsHour (AP) và UN News. PBS NewsHour (AP) và UN News đưa tin chính phủ Kenya hôm thứ Tư đã tuyên bố quốc gia này hết dịch Ebola sau 42 ngày không ghi nhận ca nhiễm mới nào. AP cho biết hai trong số chín bệnh nhân Ebola của Kenya đã tử vong và bảy người đã hồi phục. UN News đưa tin Tổ chức Y tế Thế giới (WHO) đã khen ngợi Kenya đồng thời nhấn mạnh sự cần thiết phải duy trì cảnh giác trước tình trạng lây truyền đang tiếp diễn trong khu vực."
+          "startSec": 67.19,
+          "endSec": 92.13,
+          "timestamp": "1:07",
+          "text": "Biên tập viên 2: Tin Thế giới: Mỹ và Trung Quốc kéo dài thỏa thuận thương mại thêm sáu tháng. Nguồn tin gốc: BBC News và AP via NPR. BBC News và AP qua NPR đưa tin Mỹ và Trung Quốc đồng ý gia hạn thỏa thuận thương mại thêm sáu tháng. AP qua NPR cho biết thỏa thuận sẽ kéo dài đến ngày 10 tháng 7 năm 2027. BBC News nói thỏa thuận cũ dự kiến hết hạn vào ngày 10 tháng 1."
         },
         {
           "index": 5,
           "speaker": "Biên tập viên 2",
-          "startSec": 138.18,
-          "endSec": 153.03,
-          "timestamp": "2:18",
+          "startSec": 92.48,
+          "endSec": 107.34,
+          "timestamp": "1:32",
           "text": "Biên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live."
         }
       ],
-      "transcriptText": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 23 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news.\nBiên tập viên 2: Tin Quốc gia: Chính phủ đồng ý bán trụ sở Hội Chữ thập đỏ. Nguồn tin gốc: PBS NewsHour và NPR. PBS NewsHour và NPR đưa tin Cơ quan Dịch vụ Tổng hợp (GSA) đã đồng ý bán tổ hợp tòa nhà Hội Chữ thập đỏ ở Washington cho quỹ thư viện tổng thống của ông Trump với giá 25 triệu USD, so với giá trị thẩm định 111 triệu USD. PBS NewsHour cho biết GSA nói họ đã tuân thủ pháp luật và mang lại 25 triệu USD cho người dân Mỹ. PBS NewsHour cho biết Hội Chữ thập đỏ nói họ không được tham vấn, còn NPR đưa tin tổ chức này cho rằng không có cơ chế phù hợp với luật liên bang để bán trụ sở trong khi Hạ nghị sĩ Jamie Raskin tuyên bố sẽ tìm cách chặn thương vụ.\nBiên tập viên 1: Tin Quốc gia: Ông Trump dự định ký dự luật nông nghiệp năm năm. Nguồn tin gốc: CBS News và PBS NewsHour (AP). CBS News đưa tin Tổng thống Trump dự định ký dự luật nông nghiệp vào thứ Tư, sau khi Thượng viện thông qua dự luật năm năm này với tỷ lệ 88-9 vào ngày 18 tháng 12 theo PBS NewsHour (AP). CBS News cho biết đảng Dân chủ đã đạt được việc trì hoãn hai năm một số quy định chia sẻ chi phí của bang trong chương trình SNAP, trong khi điều khoản xăng ethanol E15 gây chia rẽ giữa các thượng nghị sĩ. PBS NewsHour (AP) đưa tin Lãnh đạo đa số Thượng viện John Thune nói E15 tăng nguồn cung nhiên liệu và giảm giá xăng, còn Thượng nghị sĩ John Barrasso cảnh báo các quy định E15 có thể buộc các nhà máy lọc dầu nhỏ đóng cửa.\nBiên tập viên 2: Tin Thế giới: Kenya được công bố hết dịch Ebola. Nguồn tin gốc: PBS NewsHour (AP) và UN News. PBS NewsHour (AP) và UN News đưa tin chính phủ Kenya hôm thứ Tư đã tuyên bố quốc gia này hết dịch Ebola sau 42 ngày không ghi nhận ca nhiễm mới nào. AP cho biết hai trong số chín bệnh nhân Ebola của Kenya đã tử vong và bảy người đã hồi phục. UN News đưa tin Tổ chức Y tế Thế giới (WHO) đã khen ngợi Kenya đồng thời nhấn mạnh sự cần thiết phải duy trì cảnh giác trước tình trạng lây truyền đang tiếp diễn trong khu vực.\nBiên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-23-vi-podcast-transcript.txt"
+      "transcriptText": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 24 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news.\nBiên tập viên 2: Tin Khu vực: Clint Eastwood qua đời ở tuổi 96. Nguồn tin gốc: KQED và AP via NBC Bay Area. KQED và AP qua NBC Bay Area đưa tin Clint Eastwood đã qua đời ở tuổi 96. KQED cho biết ông trải qua tuổi trẻ ở Piedmont, học tại Oakland Technical High School, và nhiều bộ phim của ông phản ánh nguồn gốc Bay Area của ông.\nBiên tập viên 1: Tin Quốc gia: Bão ngày lễ làm chậm chuyến bay vào Đêm Giáng sinh. Nguồn tin gốc: BBC News và Al Jazeera. Al Jazeera và BBC News đưa tin các cơn bão gây gián đoạn giao thông vào Đêm Giáng sinh tại Mỹ. Al Jazeera cho biết hơn 10,000 chuyến bay bị trì hoãn và hơn 400 chuyến bị hủy. BBC News nói rằng FAA kêu gọi hành khách kiểm tra tình trạng chuyến bay trước khi ra sân bay.\nBiên tập viên 2: Tin Thế giới: Mỹ và Trung Quốc kéo dài thỏa thuận thương mại thêm sáu tháng. Nguồn tin gốc: BBC News và AP via NPR. BBC News và AP qua NPR đưa tin Mỹ và Trung Quốc đồng ý gia hạn thỏa thuận thương mại thêm sáu tháng. AP qua NPR cho biết thỏa thuận sẽ kéo dài đến ngày 10 tháng 7 năm 2027. BBC News nói thỏa thuận cũ dự kiến hết hạn vào ngày 10 tháng 1.\nBiên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-vi-podcast-transcript.txt"
     },
     "zh": {
-      "guid": "kcxu-podcastfy-2026-12-23-zh",
+      "guid": "kcxu-podcastfy-2026-12-24-zh",
       "lang": "zh",
       "nativeName": "中文",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM 新闻播客（中文）— 2026年12月23日",
-      "pubDateIso": "2026-12-23T17:58:14.907Z",
-      "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-      "filename": "kcxu-news-2026-12-23-zh-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-23-zh-podcast.mp3",
+      "title": "KCXU 92.7 FM 新闻播客（中文）— 2026年12月24日",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-zh-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-zh-podcast.mp3",
       "latestAudioPath": "/podcast/latest-zh.mp3",
       "rssPath": "/zh/podcast.xml",
-      "fileSizeBytes": 2747707,
-      "durationSeconds": 172,
-      "durationLabel": "2:52",
+      "fileSizeBytes": 1895906,
+      "durationSeconds": 118,
+      "durationLabel": "1:58",
       "summary": "中文 AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
       "cuesCount": 5,
       "transcript": [
@@ -334,62 +334,62 @@
           "index": 1,
           "speaker": "主播 1",
           "startSec": 0,
-          "endSec": 20.21,
+          "endSec": 20.23,
           "timestamp": "0:00",
-          "text": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月23日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。"
+          "text": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月24日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。"
         },
         {
           "index": 2,
           "speaker": "主播 2",
-          "startSec": 20.56,
-          "endSec": 65.89,
+          "startSec": 20.58,
+          "endSec": 46.79,
           "timestamp": "0:20",
-          "text": "主播 2: 全美新闻：政府同意出售美国红十字会总部。消息来源：PBS NewsHour 和 NPR。PBS NewsHour和NPR报道，美国总务管理局（GSA）已同意以2500万美元的价格将位于华盛顿的红十字会大楼出售给特朗普总统的图书馆基金会，相比其1.11亿美元的评估价值。PBS NewsHour报道，GSA表示已遵守法律，此举为美国人民带来2500万美元收入。PBS NewsHour报道，红十字会称在此过程中未获征询，NPR报道，红十字会认为没有符合联邦法律的机制可出售该总部，同时众议员Jamie Raskin誓言竭力阻止该出售。"
+          "text": "主播 2: 湾区与北加新闻：克林特·伊斯特伍德96岁去世。消息来源：KQED 和 AP via NBC Bay Area。KQED和AP via NBC Bay Area报道，克林特·伊斯特伍德于96岁去世。KQED称他在皮埃蒙特度过了童年，曾就读于奥克兰技术高中，其许多影片展现了他的湾区渊源。"
         },
         {
           "index": 3,
           "speaker": "主播 1",
-          "startSec": 66.24,
-          "endSec": 120.99,
-          "timestamp": "1:06",
-          "text": "主播 1: 全美新闻：特朗普打算签署五年期农业法案。消息来源：CBS News 和 PBS NewsHour (AP)。CBS News报道，特朗普总统打算于周三签署该农业法案；此前PBS NewsHour（美联社）报道，参议院已于12月18日以88票对9票通过了这项五年期法案。CBS News报道，民主党人争取到将SNAP部分州级成本分摊规定推迟两年，而允许全年销售E15乙醇汽油的条款令参议员产生分歧。PBS NewsHour（美联社）报道，参议院多数党领袖约翰·图恩（John Thune）表示E15能增加燃料供应并拉低油价，而参议员约翰·巴拉索则警告E15强制规定可能迫使小型炼油厂关闭。"
+          "startSec": 47.14,
+          "endSec": 76.06,
+          "timestamp": "0:47",
+          "text": "主播 1: 全美新闻：圣诞前夕节日风暴导致航班延误。消息来源：BBC News 和 Al Jazeera。半岛电视台和BBC新闻报道，圣诞前夕的风暴扰乱了美国的出行。半岛电视台称超过10,000个航班延误，逾400个航班取消。BBC新闻报道，美国联邦航空管理局（FAA）敦促乘客在前往机场前查看航班状态。"
         },
         {
           "index": 4,
           "speaker": "主播 2",
-          "startSec": 121.34,
-          "endSec": 156.69,
-          "timestamp": "2:01",
-          "text": "主播 2: 国际新闻：肯尼亚宣布埃博拉疫情结束。消息来源：PBS NewsHour (AP) 和 UN News。PBS NewsHour（美联社）和UN News报道，肯尼亚政府周三宣布该国在42天观察期内未出现新增感染病例后，已消除埃博拉疫情。美联社报道，肯尼亚的九名埃博拉患者中有两人死亡、七人康复。UN News报道，世界卫生组织对肯尼亚表示赞赏，同时强调鉴于该地区仍存在传播，有必要保持警惕。"
+          "startSec": 76.41,
+          "endSec": 103.46,
+          "timestamp": "1:16",
+          "text": "主播 2: 国际新闻：美中延长贸易休战协议六个月。消息来源：BBC News 和 AP via NPR。BBC新闻和AP经NPR报道，美国和中国同意将贸易休战协议延长六个月。AP经NPR称，休战将持续到2027年7月10日。BBC新闻报道，原休战协议原定于1月10日到期。"
         },
         {
           "index": 5,
           "speaker": "主播 2",
-          "startSec": 157.04,
-          "endSec": 171.66,
-          "timestamp": "2:37",
+          "startSec": 103.81,
+          "endSec": 118.42,
+          "timestamp": "1:43",
           "text": "主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。"
         }
       ],
-      "transcriptText": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月23日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。\n主播 2: 全美新闻：政府同意出售美国红十字会总部。消息来源：PBS NewsHour 和 NPR。PBS NewsHour和NPR报道，美国总务管理局（GSA）已同意以2500万美元的价格将位于华盛顿的红十字会大楼出售给特朗普总统的图书馆基金会，相比其1.11亿美元的评估价值。PBS NewsHour报道，GSA表示已遵守法律，此举为美国人民带来2500万美元收入。PBS NewsHour报道，红十字会称在此过程中未获征询，NPR报道，红十字会认为没有符合联邦法律的机制可出售该总部，同时众议员Jamie Raskin誓言竭力阻止该出售。\n主播 1: 全美新闻：特朗普打算签署五年期农业法案。消息来源：CBS News 和 PBS NewsHour (AP)。CBS News报道，特朗普总统打算于周三签署该农业法案；此前PBS NewsHour（美联社）报道，参议院已于12月18日以88票对9票通过了这项五年期法案。CBS News报道，民主党人争取到将SNAP部分州级成本分摊规定推迟两年，而允许全年销售E15乙醇汽油的条款令参议员产生分歧。PBS NewsHour（美联社）报道，参议院多数党领袖约翰·图恩（John Thune）表示E15能增加燃料供应并拉低油价，而参议员约翰·巴拉索则警告E15强制规定可能迫使小型炼油厂关闭。\n主播 2: 国际新闻：肯尼亚宣布埃博拉疫情结束。消息来源：PBS NewsHour (AP) 和 UN News。PBS NewsHour（美联社）和UN News报道，肯尼亚政府周三宣布该国在42天观察期内未出现新增感染病例后，已消除埃博拉疫情。美联社报道，肯尼亚的九名埃博拉患者中有两人死亡、七人康复。UN News报道，世界卫生组织对肯尼亚表示赞赏，同时强调鉴于该地区仍存在传播，有必要保持警惕。\n主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-23-zh-podcast-transcript.txt"
+      "transcriptText": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月24日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。\n主播 2: 湾区与北加新闻：克林特·伊斯特伍德96岁去世。消息来源：KQED 和 AP via NBC Bay Area。KQED和AP via NBC Bay Area报道，克林特·伊斯特伍德于96岁去世。KQED称他在皮埃蒙特度过了童年，曾就读于奥克兰技术高中，其许多影片展现了他的湾区渊源。\n主播 1: 全美新闻：圣诞前夕节日风暴导致航班延误。消息来源：BBC News 和 Al Jazeera。半岛电视台和BBC新闻报道，圣诞前夕的风暴扰乱了美国的出行。半岛电视台称超过10,000个航班延误，逾400个航班取消。BBC新闻报道，美国联邦航空管理局（FAA）敦促乘客在前往机场前查看航班状态。\n主播 2: 国际新闻：美中延长贸易休战协议六个月。消息来源：BBC News 和 AP via NPR。BBC新闻和AP经NPR报道，美国和中国同意将贸易休战协议延长六个月。AP经NPR称，休战将持续到2027年7月10日。BBC新闻报道，原休战协议原定于1月10日到期。\n主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-zh-podcast-transcript.txt"
     },
     "tl": {
-      "guid": "kcxu-podcastfy-2026-12-23-tl",
+      "guid": "kcxu-podcastfy-2026-12-24-tl",
       "lang": "tl",
       "nativeName": "Tagalog",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Balita (Tagalog) — Disyembre 23, 2026",
-      "pubDateIso": "2026-12-23T17:58:14.907Z",
-      "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-      "filename": "kcxu-news-2026-12-23-tl-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-23-tl-podcast.mp3",
+      "title": "KCXU 92.7 FM Balita (Tagalog) — Disyembre 24, 2026",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-tl-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-tl-podcast.mp3",
       "latestAudioPath": "/podcast/latest-tl.mp3",
       "rssPath": "/tl/podcast.xml",
-      "fileSizeBytes": 2973405,
-      "durationSeconds": 186,
-      "durationLabel": "3:06",
+      "fileSizeBytes": 2048044,
+      "durationSeconds": 128,
+      "durationLabel": "2:08",
       "summary": "Tagalog AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
       "cuesCount": 5,
       "transcript": [
@@ -397,69 +397,184 @@
           "index": 1,
           "speaker": "Tagapagbalita 1",
           "startSec": 0,
-          "endSec": 20.47,
+          "endSec": 20.38,
           "timestamp": "0:00",
-          "text": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 23, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news."
+          "text": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 24, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Tagapagbalita 2",
-          "startSec": 20.82,
-          "endSec": 75.11,
+          "startSec": 20.73,
+          "endSec": 45.88,
           "timestamp": "0:20",
-          "text": "Tagapagbalita 2: Balitang Pambansa: Pumayag ang gobyerno na ibenta ang punong-tanggapan ng Red Cross. Mga sanggunian: PBS NewsHour at NPR. Iniulat ng PBS NewsHour at NPR na pumayag ang General Services Administration (GSA) na ibenta ang gusali ng Red Cross sa Washington sa presidential library foundation ni Pangulong Trump sa halagang $25 milyon, kumpara sa $111 milyong tinayang halaga nito. Ayon sa PBS NewsHour, sinabi ng GSA na sinunod nito ang batas at nagbibigay ito ng $25 milyon para sa mamamayang Amerikano. Iniulat ng PBS NewsHour na sinabi ng Red Cross na hindi ito kinonsulta, at iniulat ng NPR na sinabi ng Red Cross na walang legal na mekanismo sa ilalim ng pederal na batas upang ibenta ang gusali habang nangako si Rep. Jamie Raskin na pipigilan ang bentahan."
+          "text": "Tagapagbalita 2: Balitang Rehiyonal: Pumanaw si Clint Eastwood sa edad 96. Mga sanggunian: KQED at AP via NBC Bay Area. Ayon sa KQED at AP via NBC Bay Area, namatay si Clint Eastwood sa edad na 96. Sinabi ng KQED na lumaki siya sa Piedmont at nag-aral sa Oakland Technical High School, at na marami sa kanyang mga pelikula ay nagpakita ng kanyang mga ugat sa Bay Area."
         },
         {
           "index": 3,
           "speaker": "Tagapagbalita 1",
-          "startSec": 75.46,
-          "endSec": 133.2,
-          "timestamp": "1:15",
-          "text": "Tagapagbalita 1: Balitang Pambansa: Balak pirmahan ni Trump ang limang-taong farm bill. Mga sanggunian: CBS News at PBS NewsHour (AP). Iniulat ng CBS News na balak pirmahan ni Pangulong Trump ang farm bill sa Miyerkules matapos iulat ng PBS NewsHour (AP) na ipinasa ng Senado ang limang-taong panukala sa botong 88-9 noong Dis. 18. Ayon sa CBS News, nakakuha ang mga Democrat ng dalawang taong pagpapaliban sa ilang panuntunan sa cost-sharing ng estado sa SNAP, habang nahati ang mga senador sa probisyon ng E15 ethanol. Iniulat ng PBS NewsHour (AP) na sinabi ni Senate Majority Leader John Thune na pinapataas ng E15 ang suplay ng gasolina at pinabababa ang presyo sa bomba, habang nagbabala si Sen. John Barrasso na maaaring mapilitang magsara ang maliliit na refinery dahil sa mga utos sa E15."
+          "startSec": 46.23,
+          "endSec": 79.18,
+          "timestamp": "0:46",
+          "text": "Tagapagbalita 1: Balitang Pambansa: Mga bagyo sa panahon ng Pasko nagdulot ng abala sa Bisperas ng Pasko. Mga sanggunian: BBC News at Al Jazeera. Ayon sa Al Jazeera at BBC News, ang mga bagyo ay nagdulot ng abala sa pagbiyahe ngayong Bisperas ng Pasko sa Estados Unidos. Sinabi ng Al Jazeera na mahigit 10,000 na lipad ang naantala at mahigit 400 ang nakansela. Sinabi ng BBC News na hinimok ng FAA ang mga pasahero na suriin ang kanilang lipad bago pumunta sa paliparan."
         },
         {
           "index": 4,
           "speaker": "Tagapagbalita 2",
-          "startSec": 133.55,
-          "endSec": 169.51,
-          "timestamp": "2:13",
-          "text": "Tagapagbalita 2: Balitang Pandaigdig: Idineklarang malaya sa Ebola ang Kenya. Mga sanggunian: PBS NewsHour (AP) at UN News. Iniulat ng PBS NewsHour (AP) at UN News na idineklara ng gobyerno ng Kenya noong Miyerkules na malaya na sa Ebola ang bansa matapos ang 42 araw na walang bagong impeksyon. Ayon sa AP, dalawa sa siyam na pasyenteng may Ebola sa Kenya ang namatay at pito ang gumaling. Iniulat ng UN News na pinuri ng WHO ang Kenya ngunit binigyang-diin ang pangangailangang manatiling alerto habang may nagpapatuloy na pagkalat sa rehiyon."
+          "startSec": 79.53,
+          "endSec": 111.67,
+          "timestamp": "1:19",
+          "text": "Tagapagbalita 2: Balitang Pandaigdig: Pinalawig ng US at China ang kasunduan sa kalakalan ng anim na buwan. Mga sanggunian: BBC News at AP via NPR. Ayon sa BBC News at AP via NPR, ang Estados Unidos at China ay sumang-ayon na pahabain ang kanilang kasunduan sa kalakalan ng anim na buwan. Sinabi ng AP via NPR na ang kasunduan ay tatagal hanggang Hulyo 10, 2027. Sinabi ng BBC News na ang lumang kasunduan ay nakatakdang mag-expire noong Enero 10."
         },
         {
           "index": 5,
           "speaker": "Tagapagbalita 2",
-          "startSec": 169.86,
-          "endSec": 185.77,
-          "timestamp": "2:49",
+          "startSec": 112.02,
+          "endSec": 127.93,
+          "timestamp": "1:52",
           "text": "Tagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live."
         }
       ],
-      "transcriptText": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 23, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news.\nTagapagbalita 2: Balitang Pambansa: Pumayag ang gobyerno na ibenta ang punong-tanggapan ng Red Cross. Mga sanggunian: PBS NewsHour at NPR. Iniulat ng PBS NewsHour at NPR na pumayag ang General Services Administration (GSA) na ibenta ang gusali ng Red Cross sa Washington sa presidential library foundation ni Pangulong Trump sa halagang $25 milyon, kumpara sa $111 milyong tinayang halaga nito. Ayon sa PBS NewsHour, sinabi ng GSA na sinunod nito ang batas at nagbibigay ito ng $25 milyon para sa mamamayang Amerikano. Iniulat ng PBS NewsHour na sinabi ng Red Cross na hindi ito kinonsulta, at iniulat ng NPR na sinabi ng Red Cross na walang legal na mekanismo sa ilalim ng pederal na batas upang ibenta ang gusali habang nangako si Rep. Jamie Raskin na pipigilan ang bentahan.\nTagapagbalita 1: Balitang Pambansa: Balak pirmahan ni Trump ang limang-taong farm bill. Mga sanggunian: CBS News at PBS NewsHour (AP). Iniulat ng CBS News na balak pirmahan ni Pangulong Trump ang farm bill sa Miyerkules matapos iulat ng PBS NewsHour (AP) na ipinasa ng Senado ang limang-taong panukala sa botong 88-9 noong Dis. 18. Ayon sa CBS News, nakakuha ang mga Democrat ng dalawang taong pagpapaliban sa ilang panuntunan sa cost-sharing ng estado sa SNAP, habang nahati ang mga senador sa probisyon ng E15 ethanol. Iniulat ng PBS NewsHour (AP) na sinabi ni Senate Majority Leader John Thune na pinapataas ng E15 ang suplay ng gasolina at pinabababa ang presyo sa bomba, habang nagbabala si Sen. John Barrasso na maaaring mapilitang magsara ang maliliit na refinery dahil sa mga utos sa E15.\nTagapagbalita 2: Balitang Pandaigdig: Idineklarang malaya sa Ebola ang Kenya. Mga sanggunian: PBS NewsHour (AP) at UN News. Iniulat ng PBS NewsHour (AP) at UN News na idineklara ng gobyerno ng Kenya noong Miyerkules na malaya na sa Ebola ang bansa matapos ang 42 araw na walang bagong impeksyon. Ayon sa AP, dalawa sa siyam na pasyenteng may Ebola sa Kenya ang namatay at pito ang gumaling. Iniulat ng UN News na pinuri ng WHO ang Kenya ngunit binigyang-diin ang pangangailangang manatiling alerto habang may nagpapatuloy na pagkalat sa rehiyon.\nTagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-23-tl-podcast-transcript.txt"
+      "transcriptText": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 24, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news.\nTagapagbalita 2: Balitang Rehiyonal: Pumanaw si Clint Eastwood sa edad 96. Mga sanggunian: KQED at AP via NBC Bay Area. Ayon sa KQED at AP via NBC Bay Area, namatay si Clint Eastwood sa edad na 96. Sinabi ng KQED na lumaki siya sa Piedmont at nag-aral sa Oakland Technical High School, at na marami sa kanyang mga pelikula ay nagpakita ng kanyang mga ugat sa Bay Area.\nTagapagbalita 1: Balitang Pambansa: Mga bagyo sa panahon ng Pasko nagdulot ng abala sa Bisperas ng Pasko. Mga sanggunian: BBC News at Al Jazeera. Ayon sa Al Jazeera at BBC News, ang mga bagyo ay nagdulot ng abala sa pagbiyahe ngayong Bisperas ng Pasko sa Estados Unidos. Sinabi ng Al Jazeera na mahigit 10,000 na lipad ang naantala at mahigit 400 ang nakansela. Sinabi ng BBC News na hinimok ng FAA ang mga pasahero na suriin ang kanilang lipad bago pumunta sa paliparan.\nTagapagbalita 2: Balitang Pandaigdig: Pinalawig ng US at China ang kasunduan sa kalakalan ng anim na buwan. Mga sanggunian: BBC News at AP via NPR. Ayon sa BBC News at AP via NPR, ang Estados Unidos at China ay sumang-ayon na pahabain ang kanilang kasunduan sa kalakalan ng anim na buwan. Sinabi ng AP via NPR na ang kasunduan ay tatagal hanggang Hulyo 10, 2027. Sinabi ng BBC News na ang lumang kasunduan ay nakatakdang mag-expire noong Enero 10.\nTagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-tl-podcast-transcript.txt"
     }
   },
   "categoryEpisodes": {
     "local": null,
-    "regional": null,
+    "regional": {
+      "guid": "kcxu-podcastfy-2026-12-24-regional",
+      "date": "2026-12-24",
+      "tier": "Regional",
+      "sectionSlug": "regional",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Regional News — December 24, 2026",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-regional-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-regional-podcast.mp3",
+      "latestAudioPath": "/podcast/regional-latest.mp3",
+      "rssPath": "/podcast/regional.xml",
+      "fileSizeBytes": 956334,
+      "durationSeconds": 60,
+      "durationLabel": "1:00",
+      "summary": "KCXU 92.7 FM Regional Podcastfy briefing: Clint Eastwood dies at 96. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.5,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, Regional news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.85,
+          "endSec": 30.54,
+          "timestamp": "0:18",
+          "text": "Host 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 30.89,
+          "endSec": 42.29,
+          "timestamp": "0:30",
+          "text": "Host 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 2",
+          "startSec": 42.64,
+          "endSec": 59.71,
+          "timestamp": "0:42",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Regional news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96.\nHost 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-regional-transcript.txt",
+      "storySlugs": [
+        "regional-clint-eastwood-dies-at-96-29e562"
+      ]
+    },
     "state": null,
     "national": {
-      "guid": "kcxu-podcastfy-2026-12-23-national",
-      "date": "2026-12-23",
+      "guid": "kcxu-podcastfy-2026-12-24-national",
+      "date": "2026-12-24",
       "tier": "National",
       "sectionSlug": "national",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM National News — December 23, 2026",
-      "pubDateIso": "2026-12-23T17:58:14.907Z",
-      "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-      "filename": "kcxu-news-2026-12-23-national-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-23-national-podcast.mp3",
+      "title": "KCXU 92.7 FM National News — December 24, 2026",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-national-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-national-podcast.mp3",
       "latestAudioPath": "/podcast/national-latest.mp3",
       "rssPath": "/podcast/national.xml",
-      "fileSizeBytes": 2377813,
-      "durationSeconds": 149,
-      "durationLabel": "2:29",
-      "summary": "KCXU 92.7 FM National Podcastfy briefing: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation; Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18. Narration is AI-generated strictly from proven sources.",
-      "cuesCount": 6,
+      "fileSizeBytes": 1028223,
+      "durationSeconds": 64,
+      "durationLabel": "1:04",
+      "summary": "KCXU 92.7 FM National Podcastfy briefing: Holiday storm snarls Christmas Eve travel across US. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.55,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.9,
+          "endSec": 33.37,
+          "timestamp": "0:18",
+          "text": "Host 2: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 33.72,
+          "endSec": 46.78,
+          "timestamp": "0:33",
+          "text": "Host 1: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 2",
+          "startSec": 47.13,
+          "endSec": 64.19,
+          "timestamp": "0:47",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.\nHost 1: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-national-transcript.txt",
+      "storySlugs": [
+        "national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa"
+      ]
+    },
+    "global": {
+      "guid": "kcxu-podcastfy-2026-12-24-global",
+      "date": "2026-12-24",
+      "tier": "Global",
+      "sectionSlug": "global",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Global News — December 24, 2026",
+      "pubDateIso": "2026-12-24T15:17:23.323Z",
+      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
+      "filename": "kcxu-news-2026-12-24-global-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24-global-podcast.mp3",
+      "latestAudioPath": "/podcast/global-latest.mp3",
+      "rssPath": "/podcast/global.xml",
+      "fileSizeBytes": 991443,
+      "durationSeconds": 62,
+      "durationLabel": "1:02",
+      "summary": "KCXU 92.7 FM Global Podcastfy briefing: US and China extend trade truce by six months. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
       "transcript": [
         {
           "index": 1,
@@ -467,112 +582,37 @@
           "startSec": 0,
           "endSec": 18.48,
           "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 23, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Host 2",
           "startSec": 18.83,
-          "endSec": 45.3,
+          "endSec": 32.44,
           "timestamp": "0:18",
-          "text": "Host 2: National news: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation. According to PBS NewsHour and NPR, The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report."
+          "text": "Host 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months."
         },
         {
           "index": 3,
           "speaker": "Host 1",
-          "startSec": 45.65,
-          "endSec": 75.32,
-          "timestamp": "0:45",
-          "text": "Host 1: GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports. PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters. NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale."
-        },
-        {
-          "index": 4,
-          "speaker": "Host 1",
-          "startSec": 75.67,
-          "endSec": 98.32,
-          "timestamp": "1:15",
-          "text": "Host 1: National news: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18. According to CBS News and PBS NewsHour (AP), President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report."
-        },
-        {
-          "index": 5,
-          "speaker": "Host 2",
-          "startSec": 98.67,
-          "endSec": 131.12,
-          "timestamp": "1:38",
-          "text": "Host 2: Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports. A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report."
-        },
-        {
-          "index": 6,
-          "speaker": "Host 2",
-          "startSec": 131.47,
-          "endSec": 148.53,
-          "timestamp": "2:11",
-          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
-        }
-      ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 23, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: National news: GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation. According to PBS NewsHour and NPR, The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report.\nHost 1: GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports. PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters. NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale.\nHost 1: National news: Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18. According to CBS News and PBS NewsHour (AP), President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report.\nHost 2: Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports. A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-23-national-transcript.txt",
-      "storySlugs": [
-        "national-gsa-agrees-to-sell-american-red-cross-headquarters-to-presidenti-e8289b",
-        "national-trump-intends-to-sign-five-year-farm-bill-passed-88-9-on-dec-18-45bc6f"
-      ]
-    },
-    "global": {
-      "guid": "kcxu-podcastfy-2026-12-23-global",
-      "date": "2026-12-23",
-      "tier": "Global",
-      "sectionSlug": "global",
-      "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Global News — December 23, 2026",
-      "pubDateIso": "2026-12-23T17:58:14.907Z",
-      "pubDateRfc2822": "Wed, 23 Dec 2026 17:58:14 GMT",
-      "filename": "kcxu-news-2026-12-23-global-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-23-global-podcast.mp3",
-      "latestAudioPath": "/podcast/global-latest.mp3",
-      "rssPath": "/podcast/global.xml",
-      "fileSizeBytes": 1063332,
-      "durationSeconds": 66,
-      "durationLabel": "1:06",
-      "summary": "KCXU 92.7 FM Global Podcastfy briefing: Kenya Declared Free of Ebola After 42 Days Without New Infections. Narration is AI-generated strictly from proven sources.",
-      "cuesCount": 4,
-      "transcript": [
-        {
-          "index": 1,
-          "speaker": "Host 1",
-          "startSec": 0,
-          "endSec": 18.36,
-          "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 23, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
-        },
-        {
-          "index": 2,
-          "speaker": "Host 2",
-          "startSec": 18.71,
-          "endSec": 35.89,
-          "timestamp": "0:18",
-          "text": "Host 2: Global news: Kenya Declared Free of Ebola After 42 Days Without New Infections. According to PBS NewsHour (AP) and UN News, Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections."
-        },
-        {
-          "index": 3,
-          "speaker": "Host 1",
-          "startSec": 36.24,
-          "endSec": 48.99,
-          "timestamp": "0:36",
-          "text": "Host 1: Two of Kenya's nine Ebola patients died and seven recovered, according to AP. UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region."
+          "startSec": 32.79,
+          "endSec": 44.48,
+          "timestamp": "0:32",
+          "text": "Host 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January."
         },
         {
           "index": 4,
           "speaker": "Host 2",
-          "startSec": 49.34,
-          "endSec": 66.4,
-          "timestamp": "0:49",
+          "startSec": 44.83,
+          "endSec": 61.89,
+          "timestamp": "0:44",
           "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
         }
       ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 23, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Global news: Kenya Declared Free of Ebola After 42 Days Without New Infections. According to PBS NewsHour (AP) and UN News, Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections.\nHost 1: Two of Kenya's nine Ebola patients died and seven recovered, according to AP. UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-23-global-transcript.txt",
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months.\nHost 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-global-transcript.txt",
       "storySlugs": [
-        "global-kenya-declared-free-of-ebola-after-42-days-without-new-infection-2835ef"
+        "global-us-and-china-extend-trade-truce-by-six-months-a15ab7"
       ]
     }
   }

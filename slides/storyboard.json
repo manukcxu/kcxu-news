@@ -1,50 +1,50 @@
 [
   {
     "slide_number": 1,
-    "tier": "National",
-    "headline": "Government to sell Red Cross HQ",
+    "tier": "Regional",
+    "headline": "Clint Eastwood, 96, dies",
     "bullets": [
-      "PBS NewsHour and NPR: $25 million vs. $111 million value",
-      "PBS NewsHour: GSA says it followed law, brings $25 million",
-      "PBS: Red Cross wasn't consulted; NPR: Raskin vows to block"
+      "KQED, AP via NBC Bay Area: Eastwood dies at age 96",
+      "KQED: grew up in Piedmont, attended Oakland Technical High",
+      "KQED: many films showcased his Bay Area roots"
     ],
-    "citation": "PBS NewsHour December 22, NPR December 22, 2026",
+    "citation": "KQED Dec 23, AP via NBC Bay Area Dec 23, 2026",
     "source_urls": [
-      "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
-      "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+      "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+      "https://www.nbcbayarea.com/news/california/clint-eastwood-golf-pebble-beach/4194885/"
     ],
-    "narration_text": "PBS NewsHour and NPR report GSA agreed to sell Red Cross's headquarters to President Trump's library foundation for $25 million, compared with $111 million assessed value. GSA says it followed the law; PBS says Red Cross wasn't consulted."
+    "narration_text": "KQED and AP via NBC Bay Area report that Clint Eastwood died at age 96. KQED says he spent his youth in Piedmont and attended Oakland Technical High School, and that his films showcased his Bay Area roots."
   },
   {
     "slide_number": 2,
     "tier": "National",
-    "headline": "Trump to sign farm bill",
+    "headline": "Holiday storm snarls Christmas Eve travel",
     "bullets": [
-      "CBS News: Trump to sign Wednesday; AP: passed 88-9 Dec. 18",
-      "CBS News: two-year SNAP delay included; E15 divided senators",
-      "PBS NewsHour (AP): Thune backs E15; Barrasso warns of refinery closures"
+      "Al Jazeera, BBC News: storms disrupt Christmas Eve travel",
+      "Al Jazeera: more than 10,000 flights delayed, 400+ cancelled",
+      "BBC News: FAA urged passengers to check flight status"
     ],
-    "citation": "PBS NewsHour (AP) December 18, CBS News December 22, 2026",
+    "citation": "Al Jazeera Dec 24, BBC News Dec 24, 2026",
     "source_urls": [
-      "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
-      "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+      "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+      "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
     ],
-    "narration_text": "CBS News says President Trump intends to sign the farm bill Wednesday; PBS NewsHour (AP) reports it passed 88 to 9 Dec. 18 with a SNAP delay. AP says Thune backs E15; Barrasso warns small refiners may close."
+    "narration_text": "Al Jazeera and BBC News report holiday storms are disrupting Christmas Eve travel. Al Jazeera says more than 10,000 flights were delayed and over 400 cancelled. BBC News says the FAA urged passengers to check flight status."
   },
   {
     "slide_number": 3,
     "tier": "Global",
-    "headline": "Kenya declared free of Ebola",
+    "headline": "US, China extend trade truce",
     "bullets": [
-      "PBS NewsHour (AP) and UN News: Kenya declared Ebola-free Wednesday",
-      "42 days passed without new infections; seven recovered, two died",
-      "UN News: WHO urged vigilance amid ongoing regional transmission"
+      "BBC News, AP via NPR: trade truce extended six months",
+      "AP via NPR: truce now lasts until July 10, 2027",
+      "BBC News: existing truce was set to expire January 10"
     ],
-    "citation": "PBS NewsHour (AP) December 23, UN News December 23, 2026",
+    "citation": "BBC News Dec 24, AP via NPR Dec 24, 2026",
     "source_urls": [
-      "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
-      "https://news.un.org/en/story/2026/12/1169060"
+      "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
     ],
-    "narration_text": "PBS NewsHour (AP) and UN News report Kenya's government declared it Ebola-free Wednesday after 42 days without new infections. AP says two of nine patients died and seven recovered. UN News says WHO urged alertness amid regional transmission."
+    "narration_text": "BBC News and AP via NPR report the US and China extended their trade truce six months. AP via NPR says the deadline is now July 10, 2027. BBC News says the truce was to expire January 10."
   }
 ]

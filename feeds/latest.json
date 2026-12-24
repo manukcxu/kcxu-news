@@ -1,181 +1,135 @@
 {
-  "generated_at": "2026-12-23T17:49:00Z",
+  "generated_at": "2026-12-24T14:34:50.133Z",
   "stories": [
     {
       "tier": "Global",
-      "headline": "Kenya Declared Free of Ebola After 42 Days Without New Infections",
+      "headline": "US and China extend trade truce by six months",
       "facts": [
-        "Kenya's government declared the country Ebola-free on Wednesday after 42 days without any new infections.",
-        "Two of Kenya's nine Ebola patients died and seven recovered, according to AP.",
-        "UN News reports that the WHO commended Kenya but underlined the need to remain alert amid ongoing transmission in the region."
+        "The US and China agreed to extend their trade truce by six months.",
+        "The extended truce lasts until July 10, 2027, according to AP via NPR.",
+        "BBC reports the existing truce was set to expire on 10 January."
       ],
       "proof": [
         {
           "fact": 0,
-          "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
-          "quote": "Kenya's government declared the country Ebola-free Wednesday after 42 days without any new infections"
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "quote": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday."
         },
         {
           "fact": 0,
-          "url": "https://news.un.org/en/story/2026/12/1169060",
-          "quote": "commended Kenya for being free of Ebola after completing 42 days without a confirmed case"
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "quote": "announced they are extending their trade truce by six months, until July"
         },
         {
           "fact": 1,
-          "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
-          "quote": "Two of Kenya's nine Ebola patients died and seven recovered"
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "quote": "The truce, which will last until July 10, 2027, came after Trump waged a trade war with China"
         },
         {
           "fact": 2,
-          "url": "https://news.un.org/en/story/2026/12/1169060",
-          "quote": "underlining the need to remain alert amid ongoing transmission in the region"
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "quote": "was set to expire on 10 January."
         }
       ],
       "corroborated": true,
       "sources": [
         {
-          "outlet": "PBS NewsHour (AP)",
-          "published": "2026-12-23",
-          "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections"
+          "outlet": "BBC News",
+          "published": "2026-12-24T14:25:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "outlet": "UN News",
-          "published": "2026-12-23",
-          "url": "https://news.un.org/en/story/2026/12/1169060"
+          "outlet": "AP via NPR",
+          "published": "2026-12-24T06:33:05.000Z",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
         }
       ]
     },
     {
       "tier": "National",
-      "headline": "GSA Agrees to Sell American Red Cross Headquarters to Presidential Library Foundation",
+      "headline": "Holiday storm snarls Christmas Eve travel across US",
       "facts": [
-        "The General Services Administration agreed to sell the Red Cross building complex in Washington to President Trump's library foundation for $25 million, compared with an assessed value of $111 million, PBS NewsHour and NPR report.",
-        "GSA says it followed all applicable laws and that the unsolicited offer turns the property into $25 million for the American people, PBS NewsHour reports.",
-        "PBS NewsHour reports the Red Cross said it was not consulted during the process, and NPR reports the organization said there is no mechanism consistent with federal law to sell the headquarters.",
-        "NPR reports Rep. Jamie Raskin said Democrats will use every power they have to block the sale."
+        "Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.",
+        "Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled.",
+        "BBC reports the FAA urged passengers to check their flight status before heading to the airport."
       ],
       "proof": [
         {
           "fact": 0,
-          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
-          "quote": "The building is being sold to the president's library foundation for just $25 million"
+          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+          "quote": "Travellers across the United States are facing disruptions on Christmas Eve after severe weather delayed thousands of flights nationwide."
         },
         {
           "fact": 0,
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-          "quote": "told NPR on Tuesday that the agency has entered into an agreement to sell the Red Cross building complex"
-        },
-        {
-          "fact": 0,
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-          "quote": "valued at over $111 million, according to D.C. public records"
-        },
-        {
-          "fact": 0,
-          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
-          "quote": "a fraction of its assessed value of $111 million"
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "quote": "A stormy Christmas Eve is in store for tens of millions of Americans who will wake on Thursday to high winds, rain and more flight cancellations."
         },
         {
           "fact": 1,
-          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
-          "quote": "says that they followed all the applicable laws in this case"
-        },
-        {
-          "fact": 1,
-          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
-          "quote": "After more than 100 years of generating no revenue for taxpayers, this unsolicited offer allows GSA to turn this property into $25 million for the American people"
+          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+          "quote": "More than 10,000 flights had been delayed across the country by Wednesday night, with over 400 cancelled."
         },
         {
           "fact": 2,
-          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
-          "quote": "the Red Cross said they were not consulted during the process"
-        },
-        {
-          "fact": 2,
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-          "quote": "no mechanism for selling the Red Cross headquarters that would be consistent with federal law"
-        },
-        {
-          "fact": 3,
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-          "quote": "use every power that we've got to block this ridiculous, illegal sale"
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "quote": "The Federal Aviation Administration (FAA) urged passengers to check their flight status before heading to the airport."
         }
       ],
       "corroborated": true,
       "sources": [
         {
-          "outlet": "PBS NewsHour",
-          "published": "2026-12-22",
-          "url": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny"
+          "outlet": "Al Jazeera",
+          "published": "2026-12-24T09:59:33.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss"
         },
         {
-          "outlet": "NPR",
-          "published": "2026-12-22",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
+          "outlet": "BBC News",
+          "published": "2026-12-24T11:15:33.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "tier": "National",
-      "headline": "Trump Intends to Sign Five-Year Farm Bill Passed 88-9 on Dec. 18",
+      "tier": "Regional",
+      "headline": "Clint Eastwood dies at 96",
       "facts": [
-        "President Trump intends to sign the farm bill on Wednesday after the Senate passed the five-year measure 88-9 on Dec. 18, CBS News and PBS NewsHour (AP) report.",
-        "Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program, CBS News reports.",
-        "A provision allowing year-round nationwide sale of the E15 ethanol blend divided senators: Senate Majority Leader John Thune said E15 increases fuel supply and drives down pump prices, while Sen. John Barrasso warned E15 mandates may force small refiners to close, PBS NewsHour (AP) and CBS News report."
+        "Clint Eastwood died at age 96.",
+        "KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School.",
+        "KQED reports many of Eastwood films showcased his Bay Area roots."
       ],
       "proof": [
         {
           "fact": 0,
-          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-          "quote": "President Trump intends to sign the farm bill"
+          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+          "quote": "Clint Eastwood, San Francisco-Born Hollywood Icon, Dies at 96"
         },
         {
           "fact": 0,
-          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-          "quote": "on Wednesday, enabling higher-ethanol gasoline to be sold year-round"
-        },
-        {
-          "fact": 0,
-          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
-          "quote": "The bill passed by a vote of 88-9 and now goes to President Donald Trump to be signed into law"
-        },
-        {
-          "fact": 0,
-          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
-          "quote": "18, 2026 11:09 AM EST WASHINGTON (AP) — The Senate on Friday overwhelmingly passed a five-year farm bill"
+          "url": "https://www.nbcbayarea.com/news/california/clint-eastwood-golf-pebble-beach/4194885/",
+          "quote": "Eastwood, who died Tuesday at age 96, is remembered as"
         },
         {
           "fact": 1,
-          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-          "quote": "Democrats also secured a two-year delay of some state cost-sharing provisions in the Supplemental Nutrition Assistance Program"
+          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+          "quote": "Eastwood spent much of his youth in Piedmont, before attending Oakland Technical High School."
         },
         {
           "fact": 2,
-          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
-          "quote": "One provision that allows for the year-round nationwide sale of the ethanol-gas blend E15 was opposed by some senators"
-        },
-        {
-          "fact": 2,
-          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
-          "quote": "Senate Majority Leader John Thune, R-S.D., said E15 increases the supply of American fuel, driving down the price at the pump."
-        },
-        {
-          "fact": 2,
-          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
-          "quote": "Without additional relief for small refiners, E15 and continued ethanol blending mandates may force them to close"
+          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+          "quote": "Many of Eastwood’s films showcased his Bay Area roots."
         }
       ],
       "corroborated": true,
       "sources": [
         {
-          "outlet": "PBS NewsHour (AP)",
-          "published": "2026-12-18",
-          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump"
+          "outlet": "KQED",
+          "published": "2026-12-23T18:43:27.000Z",
+          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/"
         },
         {
-          "outlet": "CBS News",
-          "published": "2026-12-22",
-          "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+          "outlet": "AP via NBC Bay Area",
+          "published": "2026-12-23T09:27:30.000Z",
+          "url": "https://www.nbcbayarea.com/news/california/clint-eastwood-golf-pebble-beach/4194885/"
         }
       ]
     }
