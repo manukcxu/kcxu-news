@@ -1,12 +1,12 @@
 {
   "generated_at": "2026-12-25T14:30:00.000Z",
-  "updated_at": "2026-12-25T15:45:35.728Z",
+  "updated_at": "2026-12-25T19:45:28.906Z",
   "is_sample": false,
   "proof_gate_passed": true,
   "gate_status": {
     "verify_passed": true,
     "review_passed": true,
-    "checked_at": "2026-12-25T15:45:32.312Z",
+    "checked_at": "2026-12-25T19:45:25.273Z",
     "errors": []
   },
   "source_feed": "../feeds/latest.json",

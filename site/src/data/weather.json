@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:45:44.444Z",
+  "updated_at": "2026-12-25T19:45:37.496Z",
   "live_fetched_count": 18,
   "total_locations": 18,
   "sources": [
@@ -135,13 +135,13 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=32.7157&lon=-117.1611"
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.85daee2f6e521dae7dfc62f375680e0f1afa762d.002.1",
+      "id": "urn:oid:2.49.0.1.840.0.b4a813f6d06ef831b2eb3ebf86434d8b2a66c9bc.002.1",
       "event": "Rip Current Statement",
       "severity": "Moderate",
       "urgency": "Expected",
-      "headline": "Rip Current Statement issued December 25 at 1:28AM EST until December 26 at 7:00PM EST by NWS Miami FL",
+      "headline": "Rip Current Statement issued December 25 at 2:25PM EST until December 26 at 7:00PM EST by NWS Miami FL",
       "areaDesc": "Coastal Broward County; Coastal Miami Dade County",
-      "expires": "2026-12-25T15:00:00-05:00",
+      "expires": "2026-12-26T04:30:00-05:00",
       "senderName": "NWS Miami FL",
       "tier": "national",
       "locationName": "Miami",
@@ -166,21 +166,21 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=37.3382&lon=-121.8863",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:42.485Z"
+        "fetchedAt": "2026-12-25T19:45:36.431Z"
       },
       "current": {
-        "tempF": 46,
-        "tempC": 8,
-        "feelsLikeF": 46,
-        "feelsLikeC": 8,
-        "condition": "Patchy Fog",
-        "conditionKey": "fog",
+        "tempF": 56,
+        "tempC": 13,
+        "feelsLikeF": 56,
+        "feelsLikeC": 13,
+        "condition": "Sunny",
+        "conditionKey": "sunny",
         "isDay": true,
-        "humidity": 100,
+        "humidity": 86,
         "windMph": 1,
         "windKph": 2,
         "windDir": "SE",
-        "precipChance": 11
+        "precipChance": 0
       },
       "today": {
         "highF": 62,
@@ -189,46 +189,6 @@
         "lowC": 8
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 46,
-          "tempC": 8,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Patchy Fog",
-          "precipChance": 11
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 46,
-          "tempC": 8,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Patchy Fog",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 49,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Patchy Fog",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 53,
-          "tempC": 12,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Patchy Fog",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
@@ -268,6 +228,46 @@
           "conditionKey": "sunny",
           "condition": "Sunny",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 62,
+          "tempC": 17,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 61,
+          "tempC": 16,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 58,
+          "tempC": 14,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Mostly Cloudy",
+          "precipChance": 1
         }
       ],
       "daily": [
@@ -276,11 +276,11 @@
           "dayLabel": "Fri",
           "highF": 62,
           "highC": 17,
-          "lowF": 47,
+          "lowF": 46,
           "lowC": 8,
-          "condition": "Chance Rain Showers then Mostly Sunny",
-          "conditionKey": "rain",
-          "precipChance": 46
+          "condition": "Patchy Fog then Sunny",
+          "conditionKey": "fog",
+          "precipChance": 40
         },
         {
           "date": "2026-12-26",
@@ -289,8 +289,8 @@
           "highC": 16,
           "lowF": 36,
           "lowC": 2,
-          "condition": "Rain",
-          "conditionKey": "rain",
+          "condition": "Showers And Thunderstorms",
+          "conditionKey": "storm",
           "precipChance": 100
         },
         {
@@ -298,33 +298,33 @@
           "dayLabel": "Sun",
           "highF": 62,
           "highC": 17,
-          "lowF": 41,
-          "lowC": 5,
-          "condition": "Patchy Fog then Sunny",
-          "conditionKey": "fog",
-          "precipChance": 35
+          "lowF": 43,
+          "lowC": 6,
+          "condition": "Patchy Frost then Sunny",
+          "conditionKey": "sunny",
+          "precipChance": 58
         },
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
           "highF": 60,
           "highC": 16,
-          "lowF": 42,
-          "lowC": 6,
-          "condition": "Light Rain",
-          "conditionKey": "rain",
-          "precipChance": 81
+          "lowF": 41,
+          "lowC": 5,
+          "condition": "Showers And Thunderstorms",
+          "conditionKey": "storm",
+          "precipChance": 94
         },
         {
           "date": "2026-12-29",
           "dayLabel": "Tue",
           "highF": 58,
           "highC": 14,
-          "lowF": 46,
+          "lowF": 47,
           "lowC": 8,
           "condition": "Light Rain then Showers And Thunderstorms",
           "conditionKey": "storm",
-          "precipChance": 99
+          "precipChance": 98
         }
       ],
       "alertCount": 0
@@ -346,69 +346,29 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=39.1502&lon=-123.2078",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:42.482Z"
+        "fetchedAt": "2026-12-25T19:45:36.495Z"
       },
       "current": {
-        "tempF": 39,
-        "tempC": 4,
-        "feelsLikeF": 39,
-        "feelsLikeC": 4,
-        "condition": "Areas Of Fog",
+        "tempF": 46,
+        "tempC": 8,
+        "feelsLikeF": 46,
+        "feelsLikeC": 8,
+        "condition": "Patchy Fog",
         "conditionKey": "fog",
         "isDay": true,
-        "humidity": 100,
-        "windMph": 1,
-        "windKph": 2,
-        "windDir": "W",
-        "precipChance": 5
+        "humidity": 93,
+        "windMph": 2,
+        "windKph": 3,
+        "windDir": "ESE",
+        "precipChance": 0
       },
       "today": {
         "highF": 54,
         "highC": 12,
-        "lowF": 39,
-        "lowC": 4
+        "lowF": 43,
+        "lowC": 6
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 39,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Areas Of Fog",
-          "precipChance": 5
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 39,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Areas Of Fog",
-          "precipChance": 5
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 40,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Areas Of Fog",
-          "precipChance": 5
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 43,
-          "tempC": 6,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Patchy Fog",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
@@ -448,6 +408,46 @@
           "conditionKey": "partly-cloudy",
           "condition": "Partly Sunny",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 54,
+          "tempC": 12,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 53,
+          "tempC": 12,
+          "isDay": true,
+          "conditionKey": "cloudy",
+          "condition": "Mostly Cloudy",
+          "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 51,
+          "tempC": 11,
+          "isDay": true,
+          "conditionKey": "cloudy",
+          "condition": "Mostly Cloudy",
+          "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 49,
+          "tempC": 9,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Mostly Cloudy",
+          "precipChance": 1
         }
       ],
       "daily": [
@@ -458,7 +458,7 @@
           "highC": 12,
           "lowF": 43,
           "lowC": 6,
-          "condition": "Areas Of Fog",
+          "condition": "Patchy Fog",
           "conditionKey": "fog",
           "precipChance": 100
         },
@@ -526,73 +526,33 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=37.7749&lon=-122.4194",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:42.464Z"
+        "fetchedAt": "2026-12-25T19:45:36.416Z"
       },
       "current": {
-        "tempF": 50,
-        "tempC": 10,
-        "feelsLikeF": 50,
-        "feelsLikeC": 10,
+        "tempF": 56,
+        "tempC": 13,
+        "feelsLikeF": 56,
+        "feelsLikeC": 13,
         "condition": "Sunny",
         "conditionKey": "sunny",
         "isDay": true,
-        "humidity": 94,
-        "windMph": 3,
-        "windKph": 5,
+        "humidity": 93,
+        "windMph": 5,
+        "windKph": 8,
         "windDir": "E",
-        "precipChance": 4
+        "precipChance": 0
       },
       "today": {
         "highF": 59,
         "highC": 15,
-        "lowF": 50,
-        "lowC": 10
+        "lowF": 51,
+        "lowC": 11
       },
       "hourly": [
         {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 50,
-          "tempC": 10,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 4
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 50,
-          "tempC": 10,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 52,
-          "tempC": 11,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 54,
-          "tempC": 12,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
-          "tempF": 55,
+          "tempF": 56,
           "tempC": 13,
           "isDay": true,
           "conditionKey": "sunny",
@@ -602,8 +562,8 @@
         {
           "timeIso": "2026-12-25T12:00:00-08:00",
           "label": "12 PM",
-          "tempF": 56,
-          "tempC": 13,
+          "tempF": 57,
+          "tempC": 14,
           "isDay": true,
           "conditionKey": "sunny",
           "condition": "Sunny",
@@ -615,8 +575,8 @@
           "tempF": 57,
           "tempC": 14,
           "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
           "precipChance": 0
         },
         {
@@ -627,6 +587,46 @@
           "isDay": true,
           "conditionKey": "partly-cloudy",
           "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 58,
+          "tempC": 14,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 58,
+          "tempC": 14,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 54,
+          "tempC": 12,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Mostly Cloudy",
           "precipChance": 0
         }
       ],
@@ -640,49 +640,49 @@
           "lowC": 11,
           "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 72
+          "precipChance": 54
         },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
           "highF": 61,
           "highC": 16,
-          "lowF": 45,
+          "lowF": 44,
           "lowC": 7,
-          "condition": "Rain",
-          "conditionKey": "rain",
+          "condition": "Showers And Thunderstorms then Rain",
+          "conditionKey": "storm",
           "precipChance": 100
         },
         {
           "date": "2026-12-27",
           "dayLabel": "Sun",
-          "highF": 56,
-          "highC": 13,
-          "lowF": 46,
-          "lowC": 8,
-          "condition": "Sunny",
-          "conditionKey": "sunny",
-          "precipChance": 58
+          "highF": 57,
+          "highC": 14,
+          "lowF": 48,
+          "lowC": 9,
+          "condition": "Mostly Sunny",
+          "conditionKey": "partly-cloudy",
+          "precipChance": 77
         },
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 59,
-          "highC": 15,
+          "highF": 60,
+          "highC": 16,
           "lowF": 49,
           "lowC": 9,
-          "condition": "Light Rain",
-          "conditionKey": "rain",
-          "precipChance": 92
+          "condition": "Showers And Thunderstorms",
+          "conditionKey": "storm",
+          "precipChance": 99
         },
         {
           "date": "2026-12-29",
           "dayLabel": "Tue",
-          "highF": 58,
-          "highC": 14,
+          "highF": 59,
+          "highC": 15,
           "lowF": 52,
           "lowC": 11,
-          "condition": "Rain then Showers And Thunderstorms",
+          "condition": "Light Rain then Showers And Thunderstorms",
           "conditionKey": "storm",
           "precipChance": 100
         }
@@ -706,21 +706,21 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=37.8044&lon=-122.2712",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:42.352Z"
+        "fetchedAt": "2026-12-25T19:45:36.500Z"
       },
       "current": {
-        "tempF": 48,
-        "tempC": 9,
-        "feelsLikeF": 48,
-        "feelsLikeC": 9,
-        "condition": "Patchy Fog",
-        "conditionKey": "fog",
+        "tempF": 56,
+        "tempC": 13,
+        "feelsLikeF": 56,
+        "feelsLikeC": 13,
+        "condition": "Sunny",
+        "conditionKey": "sunny",
         "isDay": true,
-        "humidity": 99,
-        "windMph": 2,
-        "windKph": 3,
+        "humidity": 91,
+        "windMph": 3,
+        "windKph": 5,
         "windDir": "E",
-        "precipChance": 4
+        "precipChance": 0
       },
       "today": {
         "highF": 59,
@@ -730,49 +730,9 @@
       },
       "hourly": [
         {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 48,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "fog",
-          "condition": "Patchy Fog",
-          "precipChance": 4
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 48,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 50,
-          "tempC": 10,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 53,
-          "tempC": 12,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
-          "tempF": 55,
+          "tempF": 56,
           "tempC": 13,
           "isDay": true,
           "conditionKey": "sunny",
@@ -795,8 +755,8 @@
           "tempF": 58,
           "tempC": 14,
           "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
           "precipChance": 0
         },
         {
@@ -808,6 +768,46 @@
           "conditionKey": "partly-cloudy",
           "condition": "Mostly Sunny",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 59,
+          "tempC": 15,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 58,
+          "tempC": 14,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 53,
+          "tempC": 12,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Mostly Cloudy",
+          "precipChance": 0
         }
       ],
       "daily": [
@@ -816,11 +816,11 @@
           "dayLabel": "Fri",
           "highF": 59,
           "highC": 15,
-          "lowF": 49,
+          "lowF": 48,
           "lowC": 9,
-          "condition": "Patchy Fog then Sunny",
-          "conditionKey": "fog",
-          "precipChance": 65
+          "condition": "Mostly Sunny",
+          "conditionKey": "partly-cloudy",
+          "precipChance": 46
         },
         {
           "date": "2026-12-26",
@@ -831,38 +831,38 @@
           "lowC": 5,
           "condition": "Rain",
           "conditionKey": "rain",
-          "precipChance": 99
+          "precipChance": 100
         },
         {
           "date": "2026-12-27",
           "dayLabel": "Sun",
           "highF": 57,
           "highC": 14,
-          "lowF": 43,
-          "lowC": 6,
-          "condition": "Sunny",
-          "conditionKey": "sunny",
-          "precipChance": 50
+          "lowF": 45,
+          "lowC": 7,
+          "condition": "Mostly Sunny",
+          "conditionKey": "partly-cloudy",
+          "precipChance": 71
         },
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 58,
-          "highC": 14,
+          "highF": 59,
+          "highC": 15,
           "lowF": 45,
           "lowC": 7,
-          "condition": "Light Rain",
-          "conditionKey": "rain",
-          "precipChance": 90
+          "condition": "Showers And Thunderstorms",
+          "conditionKey": "storm",
+          "precipChance": 98
         },
         {
           "date": "2026-12-29",
           "dayLabel": "Tue",
           "highF": 58,
           "highC": 14,
-          "lowF": 48,
+          "lowF": 49,
           "lowC": 9,
-          "condition": "Rain then Showers And Thunderstorms",
+          "condition": "Light Rain then Showers And Thunderstorms",
           "conditionKey": "storm",
           "precipChance": 100
         }
@@ -886,78 +886,38 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=38.5816&lon=-121.4944",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:43.504Z"
+        "fetchedAt": "2026-12-25T19:45:36.628Z"
       },
       "current": {
-        "tempF": 44,
-        "tempC": 7,
-        "feelsLikeF": 44,
-        "feelsLikeC": 7,
+        "tempF": 51,
+        "tempC": 11,
+        "feelsLikeF": 51,
+        "feelsLikeC": 11,
         "condition": "Partly Sunny",
         "conditionKey": "partly-cloudy",
         "isDay": true,
-        "humidity": 93,
-        "windMph": 7,
-        "windKph": 11,
-        "windDir": "SSE",
-        "precipChance": 4
+        "humidity": 90,
+        "windMph": 3,
+        "windKph": 5,
+        "windDir": "S",
+        "precipChance": 0
       },
       "today": {
         "highF": 56,
         "highC": 13,
-        "lowF": 44,
+        "lowF": 45,
         "lowC": 7
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 44,
-          "tempC": 7,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 4
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 45,
-          "tempC": 7,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 3
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 46,
-          "tempC": 8,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 3
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 49,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Mostly Cloudy",
-          "precipChance": 2
-        },
         {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
           "tempF": 51,
           "tempC": 11,
           "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Mostly Cloudy",
-          "precipChance": 2
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
         },
         {
           "timeIso": "2026-12-25T12:00:00-08:00",
@@ -965,9 +925,9 @@
           "tempF": 53,
           "tempC": 12,
           "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Mostly Cloudy",
-          "precipChance": 2
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
         },
         {
           "timeIso": "2026-12-25T13:00:00-08:00",
@@ -975,9 +935,9 @@
           "tempF": 54,
           "tempC": 12,
           "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Mostly Cloudy",
-          "precipChance": 1
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
         },
         {
           "timeIso": "2026-12-25T14:00:00-08:00",
@@ -985,9 +945,49 @@
           "tempF": 55,
           "tempC": 13,
           "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 56,
+          "tempC": 13,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 52,
+          "tempC": 11,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 50,
+          "tempC": 10,
+          "isDay": false,
           "conditionKey": "cloudy",
           "condition": "Mostly Cloudy",
-          "precipChance": 0
+          "precipChance": 1
         }
       ],
       "daily": [
@@ -1000,15 +1000,15 @@
           "lowC": 7,
           "condition": "Partly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 55
+          "precipChance": 36
         },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
-          "highF": 55,
-          "highC": 13,
-          "lowF": 40,
-          "lowC": 4,
+          "highF": 54,
+          "highC": 12,
+          "lowF": 41,
+          "lowC": 5,
           "condition": "Showers And Thunderstorms",
           "conditionKey": "storm",
           "precipChance": 100
@@ -1018,22 +1018,22 @@
           "dayLabel": "Sun",
           "highF": 53,
           "highC": 12,
-          "lowF": 40,
-          "lowC": 4,
+          "lowF": 41,
+          "lowC": 5,
           "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 32
+          "precipChance": 52
         },
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 53,
+          "highF": 54,
           "highC": 12,
-          "lowF": 43,
-          "lowC": 6,
-          "condition": "Light Rain",
-          "conditionKey": "rain",
-          "precipChance": 78
+          "lowF": 44,
+          "lowC": 7,
+          "condition": "Showers And Thunderstorms",
+          "conditionKey": "storm",
+          "precipChance": 91
         },
         {
           "date": "2026-12-29",
@@ -1042,9 +1042,9 @@
           "highC": 12,
           "lowF": 47,
           "lowC": 8,
-          "condition": "Light Rain then Showers And Thunderstorms",
-          "conditionKey": "storm",
-          "precipChance": 100
+          "condition": "Rain",
+          "conditionKey": "rain",
+          "precipChance": 99
         }
       ],
       "alertCount": 1
@@ -1066,79 +1066,29 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=34.0522&lon=-118.2437",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:43.419Z"
+        "fetchedAt": "2026-12-25T19:45:36.823Z"
       },
       "current": {
-        "tempF": 43,
-        "tempC": 6,
-        "feelsLikeF": 43,
-        "feelsLikeC": 6,
+        "tempF": 63,
+        "tempC": 17,
+        "feelsLikeF": 63,
+        "feelsLikeC": 17,
         "condition": "Sunny",
         "conditionKey": "sunny",
         "isDay": true,
-        "humidity": 45,
-        "windMph": 0,
-        "windKph": 0,
-        "windDir": "",
-        "precipChance": 2
+        "humidity": 37,
+        "windMph": 5,
+        "windKph": 8,
+        "windDir": "WSW",
+        "precipChance": 1
       },
       "today": {
         "highF": 69,
         "highC": 21,
-        "lowF": 43,
-        "lowC": 6
+        "lowF": 46,
+        "lowC": 8
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T06:00:00-08:00",
-          "label": "6 AM",
-          "tempF": 43,
-          "tempC": 6,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 2
-        },
-        {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 43,
-          "tempC": 6,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 2
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 48,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 2
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 53,
-          "tempC": 12,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 2
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 59,
-          "tempC": 15,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 1
-        },
         {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
@@ -1162,12 +1112,62 @@
         {
           "timeIso": "2026-12-25T13:00:00-08:00",
           "label": "1 PM",
+          "tempF": 67,
+          "tempC": 19,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Sunny",
+          "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-25T14:00:00-08:00",
+          "label": "2 PM",
           "tempF": 68,
           "tempC": 20,
           "isDay": true,
           "conditionKey": "sunny",
           "condition": "Sunny",
           "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 69,
+          "tempC": 21,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Sunny",
+          "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 68,
+          "tempC": 20,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 63,
+          "tempC": 17,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 61,
+          "tempC": 16,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Mostly Clear",
+          "precipChance": 0
         }
       ],
       "daily": [
@@ -1180,7 +1180,7 @@
           "lowC": 8,
           "condition": "Sunny",
           "conditionKey": "sunny",
-          "precipChance": 2
+          "precipChance": 1
         },
         {
           "date": "2026-12-26",
@@ -1198,8 +1198,8 @@
           "dayLabel": "Sun",
           "highF": 76,
           "highC": 24,
-          "lowF": 50,
-          "lowC": 10,
+          "lowF": 49,
+          "lowC": 9,
           "condition": "Sunny",
           "conditionKey": "sunny",
           "precipChance": 0
@@ -1209,22 +1209,22 @@
           "dayLabel": "Mon",
           "highF": 72,
           "highC": 22,
-          "lowF": 51,
-          "lowC": 11,
-          "condition": "Mostly Sunny then Chance Light Rain",
+          "lowF": 50,
+          "lowC": 10,
+          "condition": "Mostly Sunny then Slight Chance Light Rain",
           "conditionKey": "rain",
-          "precipChance": 65
+          "precipChance": 42
         },
         {
           "date": "2026-12-29",
           "dayLabel": "Tue",
-          "highF": 65,
+          "highF": 64,
           "highC": 18,
           "lowF": 52,
           "lowC": 11,
-          "condition": "Light Rain Likely",
+          "condition": "Chance Light Rain",
           "conditionKey": "rain",
-          "precipChance": 75
+          "precipChance": 76
         }
       ],
       "alertCount": 1
@@ -1246,20 +1246,20 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=32.7157&lon=-117.1611",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:43.481Z"
+        "fetchedAt": "2026-12-25T19:45:36.929Z"
       },
       "current": {
-        "tempF": 47,
-        "tempC": 8,
-        "feelsLikeF": 47,
-        "feelsLikeC": 8,
+        "tempF": 62,
+        "tempC": 17,
+        "feelsLikeF": 62,
+        "feelsLikeC": 17,
         "condition": "Sunny",
         "conditionKey": "sunny",
         "isDay": true,
-        "humidity": 61,
+        "humidity": 50,
         "windMph": 5,
         "windKph": 8,
-        "windDir": "NE",
+        "windDir": "NW",
         "precipChance": 0
       },
       "today": {
@@ -1270,49 +1270,9 @@
       },
       "hourly": [
         {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 47,
-          "tempC": 8,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 49,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 55,
-          "tempC": 13,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 59,
-          "tempC": 15,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
-          "tempF": 63,
+          "tempF": 62,
           "tempC": 17,
           "isDay": true,
           "conditionKey": "sunny",
@@ -1348,6 +1308,46 @@
           "conditionKey": "sunny",
           "condition": "Sunny",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 64,
+          "tempC": 18,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 64,
+          "tempC": 18,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 63,
+          "tempC": 17,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 60,
+          "tempC": 16,
+          "isDay": false,
+          "conditionKey": "clear-night",
+          "condition": "Clear",
+          "precipChance": 0
         }
       ],
       "daily": [
@@ -1356,8 +1356,8 @@
           "dayLabel": "Fri",
           "highF": 66,
           "highC": 19,
-          "lowF": 48,
-          "lowC": 9,
+          "lowF": 47,
+          "lowC": 8,
           "condition": "Sunny",
           "conditionKey": "sunny",
           "precipChance": 0
@@ -1367,17 +1367,17 @@
           "dayLabel": "Sat",
           "highF": 69,
           "highC": 21,
-          "lowF": 50,
-          "lowC": 10,
+          "lowF": 49,
+          "lowC": 9,
           "condition": "Sunny",
           "conditionKey": "sunny",
-          "precipChance": 0
+          "precipChance": 11
         },
         {
           "date": "2026-12-27",
           "dayLabel": "Sun",
-          "highF": 73,
-          "highC": 23,
+          "highF": 72,
+          "highC": 22,
           "lowF": 52,
           "lowC": 11,
           "condition": "Sunny",
@@ -1387,24 +1387,24 @@
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 72,
+          "highF": 71,
           "highC": 22,
           "lowF": 54,
           "lowC": 12,
           "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 60
+          "precipChance": 44
         },
         {
           "date": "2026-12-29",
           "dayLabel": "Tue",
           "highF": 66,
           "highC": 19,
-          "lowF": 54,
-          "lowC": 12,
-          "condition": "Rain Showers Likely",
+          "lowF": 55,
+          "lowC": 13,
+          "condition": "Chance Rain Showers",
           "conditionKey": "rain",
-          "precipChance": 60
+          "precipChance": 49
         }
       ],
       "alertCount": 2
@@ -1426,21 +1426,21 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=36.7378&lon=-119.7871",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:43.472Z"
+        "fetchedAt": "2026-12-25T19:45:36.781Z"
       },
       "current": {
-        "tempF": 44,
-        "tempC": 7,
-        "feelsLikeF": 44,
-        "feelsLikeC": 7,
-        "condition": "Light Rain",
-        "conditionKey": "rain",
+        "tempF": 47,
+        "tempC": 8,
+        "feelsLikeF": 47,
+        "feelsLikeC": 8,
+        "condition": "Mostly Cloudy",
+        "conditionKey": "cloudy",
         "isDay": true,
-        "humidity": 86,
+        "humidity": 100,
         "windMph": 5,
         "windKph": 8,
-        "windDir": "ENE",
-        "precipChance": 94
+        "windDir": "SE",
+        "precipChance": 14
       },
       "today": {
         "highF": 55,
@@ -1450,84 +1450,84 @@
       },
       "hourly": [
         {
-          "timeIso": "2026-12-25T07:00:00-08:00",
-          "label": "7 AM",
-          "tempF": 44,
-          "tempC": 7,
-          "isDay": true,
-          "conditionKey": "rain",
-          "condition": "Light Rain",
-          "precipChance": 94
-        },
-        {
-          "timeIso": "2026-12-25T08:00:00-08:00",
-          "label": "8 AM",
-          "tempF": 44,
-          "tempC": 7,
-          "isDay": true,
-          "conditionKey": "rain",
-          "condition": "Light Rain",
-          "precipChance": 94
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-08:00",
-          "label": "9 AM",
-          "tempF": 45,
-          "tempC": 7,
-          "isDay": true,
-          "conditionKey": "rain",
-          "condition": "Light Rain",
-          "precipChance": 94
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-08:00",
-          "label": "10 AM",
-          "tempF": 45,
-          "tempC": 7,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Cloudy",
-          "precipChance": 38
-        },
-        {
           "timeIso": "2026-12-25T11:00:00-08:00",
           "label": "11 AM",
           "tempF": 47,
           "tempC": 8,
           "isDay": true,
           "conditionKey": "cloudy",
-          "condition": "Cloudy",
-          "precipChance": 38
+          "condition": "Mostly Cloudy",
+          "precipChance": 14
         },
         {
           "timeIso": "2026-12-25T12:00:00-08:00",
           "label": "12 PM",
-          "tempF": 49,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Mostly Cloudy",
-          "precipChance": 38
-        },
-        {
-          "timeIso": "2026-12-25T13:00:00-08:00",
-          "label": "1 PM",
-          "tempF": 52,
+          "tempF": 51,
           "tempC": 11,
           "isDay": true,
           "conditionKey": "partly-cloudy",
           "condition": "Partly Sunny",
-          "precipChance": 38
+          "precipChance": 14
         },
         {
-          "timeIso": "2026-12-25T14:00:00-08:00",
-          "label": "2 PM",
+          "timeIso": "2026-12-25T13:00:00-08:00",
+          "label": "1 PM",
           "tempF": 53,
           "tempC": 12,
           "isDay": true,
           "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 38
+          "condition": "Mostly Sunny",
+          "precipChance": 14
+        },
+        {
+          "timeIso": "2026-12-25T14:00:00-08:00",
+          "label": "2 PM",
+          "tempF": 54,
+          "tempC": 12,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 14
+        },
+        {
+          "timeIso": "2026-12-25T15:00:00-08:00",
+          "label": "3 PM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 14
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-08:00",
+          "label": "4 PM",
+          "tempF": 53,
+          "tempC": 12,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-08:00",
+          "label": "5 PM",
+          "tempF": 51,
+          "tempC": 11,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-08:00",
+          "label": "6 PM",
+          "tempF": 49,
+          "tempC": 9,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
         }
       ],
       "daily": [
@@ -1538,27 +1538,27 @@
           "highC": 13,
           "lowF": 41,
           "lowC": 5,
-          "condition": "Light Rain then Partly Sunny",
-          "conditionKey": "rain",
-          "precipChance": 94
+          "condition": "Mostly Sunny",
+          "conditionKey": "partly-cloudy",
+          "precipChance": 14
         },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
           "highF": 57,
           "highC": 14,
-          "lowF": 42,
-          "lowC": 6,
-          "condition": "Light Rain",
-          "conditionKey": "rain",
-          "precipChance": 88
+          "lowF": 44,
+          "lowC": 7,
+          "condition": "Chance Light Rain then Showers And Thunderstorms",
+          "conditionKey": "storm",
+          "precipChance": 100
         },
         {
           "date": "2026-12-27",
           "dayLabel": "Sun",
-          "highF": 55,
+          "highF": 56,
           "highC": 13,
-          "lowF": 42,
+          "lowF": 43,
           "lowC": 6,
           "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
@@ -1569,22 +1569,22 @@
           "dayLabel": "Mon",
           "highF": 57,
           "highC": 14,
-          "lowF": 44,
+          "lowF": 45,
           "lowC": 7,
-          "condition": "Mostly Cloudy then Light Rain Likely",
-          "conditionKey": "rain",
-          "precipChance": 68
+          "condition": "Chance Light Rain then Showers And Thunderstorms",
+          "conditionKey": "storm",
+          "precipChance": 79
         },
         {
           "date": "2026-12-29",
           "dayLabel": "Tue",
           "highF": 54,
           "highC": 12,
-          "lowF": 47,
-          "lowC": 8,
+          "lowF": 48,
+          "lowC": 9,
           "condition": "Light Rain Likely",
           "conditionKey": "rain",
-          "precipChance": 89
+          "precipChance": 85
         }
       ],
       "alertCount": 0
@@ -1606,69 +1606,29 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=38.9072&lon=-77.0369",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:43.579Z"
+        "fetchedAt": "2026-12-25T19:45:37.317Z"
       },
       "current": {
-        "tempF": 37,
-        "tempC": 3,
-        "feelsLikeF": 37,
-        "feelsLikeC": 3,
-        "condition": "Sunny",
-        "conditionKey": "sunny",
+        "tempF": 40,
+        "tempC": 4,
+        "feelsLikeF": 40,
+        "feelsLikeC": 4,
+        "condition": "Partly Sunny",
+        "conditionKey": "partly-cloudy",
         "isDay": true,
-        "humidity": 50,
-        "windMph": 13,
-        "windKph": 21,
+        "humidity": 46,
+        "windMph": 14,
+        "windKph": 23,
         "windDir": "W",
         "precipChance": 0
       },
       "today": {
-        "highF": 40,
-        "highC": 4,
-        "lowF": 27,
-        "lowC": -3
+        "highF": 47,
+        "highC": 8,
+        "lowF": 28,
+        "lowC": -2
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T10:00:00-05:00",
-          "label": "10 AM",
-          "tempF": 37,
-          "tempC": 3,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T11:00:00-05:00",
-          "label": "11 AM",
-          "tempF": 39,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Mostly Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T12:00:00-05:00",
-          "label": "12 PM",
-          "tempF": 40,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Mostly Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T13:00:00-05:00",
-          "label": "1 PM",
-          "tempF": 40,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 1
-        },
         {
           "timeIso": "2026-12-25T14:00:00-05:00",
           "label": "2 PM",
@@ -1676,7 +1636,7 @@
           "tempC": 4,
           "isDay": true,
           "conditionKey": "partly-cloudy",
-          "condition": "Mostly Sunny",
+          "condition": "Partly Sunny",
           "precipChance": 0
         },
         {
@@ -1695,8 +1655,8 @@
           "tempF": 39,
           "tempC": 4,
           "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Sunny",
           "precipChance": 0
         },
         {
@@ -1708,6 +1668,46 @@
           "conditionKey": "sunny",
           "condition": "Sunny",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-05:00",
+          "label": "6 PM",
+          "tempF": 37,
+          "tempC": 3,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Mostly Clear",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T19:00:00-05:00",
+          "label": "7 PM",
+          "tempF": 37,
+          "tempC": 3,
+          "isDay": false,
+          "conditionKey": "clear-night",
+          "condition": "Clear",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T20:00:00-05:00",
+          "label": "8 PM",
+          "tempF": 36,
+          "tempC": 2,
+          "isDay": false,
+          "conditionKey": "clear-night",
+          "condition": "Clear",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T21:00:00-05:00",
+          "label": "9 PM",
+          "tempF": 36,
+          "tempC": 2,
+          "isDay": false,
+          "conditionKey": "clear-night",
+          "condition": "Clear",
+          "precipChance": 0
         }
       ],
       "daily": [
@@ -1716,22 +1716,22 @@
           "dayLabel": "Fri",
           "highF": 40,
           "highC": 4,
-          "lowF": 27,
-          "lowC": -3,
+          "lowF": 28,
+          "lowC": -2,
           "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 1
+          "precipChance": 0
         },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
           "highF": 48,
           "highC": 9,
-          "lowF": 33,
-          "lowC": 1,
+          "lowF": 32,
+          "lowC": 0,
           "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 0
+          "precipChance": 1
         },
         {
           "date": "2026-12-27",
@@ -1740,20 +1740,20 @@
           "highC": 9,
           "lowF": 36,
           "lowC": 2,
-          "condition": "Mostly Cloudy then Chance Light Rain",
+          "condition": "Cloudy then Chance Light Rain",
           "conditionKey": "rain",
-          "precipChance": 64
+          "precipChance": 80
         },
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 48,
-          "highC": 9,
-          "lowF": 30,
+          "highF": 46,
+          "highC": 8,
+          "lowF": 31,
           "lowC": -1,
-          "condition": "Light Rain Likely",
+          "condition": "Rain Likely",
           "conditionKey": "rain",
-          "precipChance": 56
+          "precipChance": 62
         },
         {
           "date": "2026-12-29",
@@ -1764,7 +1764,7 @@
           "lowC": -2,
           "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 4
+          "precipChance": 1
         }
       ],
       "alertCount": 0
@@ -1786,69 +1786,29 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=40.7128&lon=-74.0060",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:44.239Z"
+        "fetchedAt": "2026-12-25T19:45:37.170Z"
       },
       "current": {
-        "tempF": 41,
-        "tempC": 5,
-        "feelsLikeF": 41,
-        "feelsLikeC": 5,
-        "condition": "Cloudy",
-        "conditionKey": "cloudy",
+        "tempF": 38,
+        "tempC": 3,
+        "feelsLikeF": 38,
+        "feelsLikeC": 3,
+        "condition": "Partly Sunny",
+        "conditionKey": "partly-cloudy",
         "isDay": true,
-        "humidity": 62,
+        "humidity": 52,
         "windMph": 21,
         "windKph": 34,
         "windDir": "W",
-        "precipChance": 4
+        "precipChance": 5
       },
       "today": {
-        "highF": 43,
-        "highC": 6,
+        "highF": 44,
+        "highC": 7,
         "lowF": 37,
         "lowC": 3
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T10:00:00-05:00",
-          "label": "10 AM",
-          "tempF": 41,
-          "tempC": 5,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Cloudy",
-          "precipChance": 4
-        },
-        {
-          "timeIso": "2026-12-25T11:00:00-05:00",
-          "label": "11 AM",
-          "tempF": 41,
-          "tempC": 5,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Cloudy",
-          "precipChance": 4
-        },
-        {
-          "timeIso": "2026-12-25T12:00:00-05:00",
-          "label": "12 PM",
-          "tempF": 40,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Mostly Cloudy",
-          "precipChance": 4
-        },
-        {
-          "timeIso": "2026-12-25T13:00:00-05:00",
-          "label": "1 PM",
-          "tempF": 39,
-          "tempC": 4,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 1
-        },
         {
           "timeIso": "2026-12-25T14:00:00-05:00",
           "label": "2 PM",
@@ -1857,7 +1817,7 @@
           "isDay": true,
           "conditionKey": "partly-cloudy",
           "condition": "Partly Sunny",
-          "precipChance": 1
+          "precipChance": 5
         },
         {
           "timeIso": "2026-12-25T15:00:00-05:00",
@@ -1867,7 +1827,7 @@
           "isDay": true,
           "conditionKey": "partly-cloudy",
           "condition": "Partly Sunny",
-          "precipChance": 1
+          "precipChance": 0
         },
         {
           "timeIso": "2026-12-25T16:00:00-05:00",
@@ -1877,7 +1837,7 @@
           "isDay": true,
           "conditionKey": "partly-cloudy",
           "condition": "Partly Sunny",
-          "precipChance": 1
+          "precipChance": 0
         },
         {
           "timeIso": "2026-12-25T17:00:00-05:00",
@@ -1887,7 +1847,47 @@
           "isDay": true,
           "conditionKey": "partly-cloudy",
           "condition": "Partly Sunny",
-          "precipChance": 1
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-05:00",
+          "label": "6 PM",
+          "tempF": 41,
+          "tempC": 5,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T19:00:00-05:00",
+          "label": "7 PM",
+          "tempF": 43,
+          "tempC": 6,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T20:00:00-05:00",
+          "label": "8 PM",
+          "tempF": 43,
+          "tempC": 6,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T21:00:00-05:00",
+          "label": "9 PM",
+          "tempF": 43,
+          "tempC": 6,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
         }
       ],
       "daily": [
@@ -1898,9 +1898,9 @@
           "highC": 6,
           "lowF": 37,
           "lowC": 3,
-          "condition": "Mostly Cloudy",
-          "conditionKey": "cloudy",
-          "precipChance": 4
+          "condition": "Partly Sunny",
+          "conditionKey": "partly-cloudy",
+          "precipChance": 5
         },
         {
           "date": "2026-12-26",
@@ -1966,84 +1966,34 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=41.8781&lon=-87.6298",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:44.320Z"
+        "fetchedAt": "2026-12-25T19:45:37.061Z"
       },
       "current": {
-        "tempF": 22,
-        "tempC": -6,
-        "feelsLikeF": 22,
-        "feelsLikeC": -6,
+        "tempF": 31,
+        "tempC": -1,
+        "feelsLikeF": 31,
+        "feelsLikeC": -1,
         "condition": "Sunny",
         "conditionKey": "sunny",
         "isDay": true,
-        "humidity": 73,
+        "humidity": 46,
         "windMph": 15,
         "windKph": 24,
         "windDir": "WSW",
         "precipChance": 0
       },
       "today": {
-        "highF": 38,
-        "highC": 3,
-        "lowF": 22,
-        "lowC": -6
+        "highF": 43,
+        "highC": 6,
+        "lowF": 31,
+        "lowC": -1
       },
       "hourly": [
         {
-          "timeIso": "2026-12-25T08:00:00-06:00",
-          "label": "8 AM",
-          "tempF": 22,
-          "tempC": -6,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T09:00:00-06:00",
-          "label": "9 AM",
-          "tempF": 23,
-          "tempC": -5,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T10:00:00-06:00",
-          "label": "10 AM",
-          "tempF": 25,
-          "tempC": -4,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T11:00:00-06:00",
-          "label": "11 AM",
-          "tempF": 27,
-          "tempC": -3,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T12:00:00-06:00",
-          "label": "12 PM",
-          "tempF": 30,
-          "tempC": -1,
-          "isDay": true,
-          "conditionKey": "sunny",
-          "condition": "Sunny",
-          "precipChance": 0
-        },
-        {
           "timeIso": "2026-12-25T13:00:00-06:00",
           "label": "1 PM",
-          "tempF": 32,
-          "tempC": 0,
+          "tempF": 31,
+          "tempC": -1,
           "isDay": true,
           "conditionKey": "sunny",
           "condition": "Sunny",
@@ -2052,7 +2002,7 @@
         {
           "timeIso": "2026-12-25T14:00:00-06:00",
           "label": "2 PM",
-          "tempF": 34,
+          "tempF": 33,
           "tempC": 1,
           "isDay": true,
           "conditionKey": "sunny",
@@ -2068,50 +2018,100 @@
           "conditionKey": "partly-cloudy",
           "condition": "Mostly Sunny",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T16:00:00-06:00",
+          "label": "4 PM",
+          "tempF": 34,
+          "tempC": 1,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T17:00:00-06:00",
+          "label": "5 PM",
+          "tempF": 35,
+          "tempC": 2,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-06:00",
+          "label": "6 PM",
+          "tempF": 35,
+          "tempC": 2,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T19:00:00-06:00",
+          "label": "7 PM",
+          "tempF": 35,
+          "tempC": 2,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T20:00:00-06:00",
+          "label": "8 PM",
+          "tempF": 36,
+          "tempC": 2,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
+          "precipChance": 0
         }
       ],
       "daily": [
         {
           "date": "2026-12-25",
           "dayLabel": "Fri",
-          "highF": 38,
-          "highC": 3,
+          "highF": 36,
+          "highC": 2,
           "lowF": 35,
           "lowC": 2,
-          "condition": "Sunny",
-          "conditionKey": "sunny",
+          "condition": "Mostly Sunny",
+          "conditionKey": "partly-cloudy",
           "precipChance": 0
         },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
-          "highF": 43,
-          "highC": 6,
-          "lowF": 33,
-          "lowC": 1,
-          "condition": "Mostly Cloudy",
+          "highF": 44,
+          "highC": 7,
+          "lowF": 35,
+          "lowC": 2,
+          "condition": "Cloudy",
           "conditionKey": "cloudy",
           "precipChance": 48
         },
         {
           "date": "2026-12-27",
           "dayLabel": "Sun",
-          "highF": 41,
-          "highC": 5,
-          "lowF": 29,
-          "lowC": -2,
-          "condition": "Mostly Sunny",
+          "highF": 42,
+          "highC": 6,
+          "lowF": 31,
+          "lowC": -1,
+          "condition": "Partly Sunny",
           "conditionKey": "partly-cloudy",
           "precipChance": 5
         },
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 40,
-          "highC": 4,
+          "highF": 42,
+          "highC": 6,
           "lowF": 32,
           "lowC": 0,
-          "condition": "Partly Sunny",
+          "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
           "precipChance": 4
         },
@@ -2146,59 +2146,29 @@
         "shortName": "NOAA NWS",
         "url": "https://forecast.weather.gov/MapClick.php?lat=25.7617&lon=-80.1918",
         "radarUrl": "https://radar.weather.gov/",
-        "fetchedAt": "2026-12-25T15:45:44.292Z"
+        "fetchedAt": "2026-12-25T19:45:37.054Z"
       },
       "current": {
-        "tempF": 59,
-        "tempC": 15,
-        "feelsLikeF": 59,
-        "feelsLikeC": 15,
-        "condition": "Partly Sunny",
+        "tempF": 62,
+        "tempC": 17,
+        "feelsLikeF": 62,
+        "feelsLikeC": 17,
+        "condition": "Mostly Sunny",
         "conditionKey": "partly-cloudy",
         "isDay": true,
-        "humidity": 64,
-        "windMph": 20,
-        "windKph": 32,
+        "humidity": 44,
+        "windMph": 18,
+        "windKph": 29,
         "windDir": "N",
         "precipChance": 0
       },
       "today": {
-        "highF": 70,
-        "highC": 21,
+        "highF": 73,
+        "highC": 23,
         "lowF": 59,
         "lowC": 15
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T10:00:00-05:00",
-          "label": "10 AM",
-          "tempF": 59,
-          "tempC": 15,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T11:00:00-05:00",
-          "label": "11 AM",
-          "tempF": 60,
-          "tempC": 16,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T12:00:00-05:00",
-          "label": "12 PM",
-          "tempF": 63,
-          "tempC": 17,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Mostly Sunny",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-25T13:00:00-05:00",
           "label": "1 PM",
@@ -2206,7 +2176,7 @@
           "tempC": 17,
           "isDay": true,
           "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
+          "condition": "Mostly Sunny",
           "precipChance": 0
         },
         {
@@ -2216,7 +2186,7 @@
           "tempC": 17,
           "isDay": true,
           "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
+          "condition": "Mostly Sunny",
           "precipChance": 0
         },
         {
@@ -2225,18 +2195,18 @@
           "tempF": 62,
           "tempC": 17,
           "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Mostly Sunny",
+          "conditionKey": "sunny",
+          "condition": "Sunny",
           "precipChance": 0
         },
         {
           "timeIso": "2026-12-25T16:00:00-05:00",
           "label": "4 PM",
-          "tempF": 61,
-          "tempC": 16,
+          "tempF": 62,
+          "tempC": 17,
           "isDay": true,
           "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
+          "condition": "Mostly Sunny",
           "precipChance": 0
         },
         {
@@ -2246,7 +2216,37 @@
           "tempC": 16,
           "isDay": true,
           "conditionKey": "partly-cloudy",
-          "condition": "Partly Sunny",
+          "condition": "Mostly Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T18:00:00-05:00",
+          "label": "6 PM",
+          "tempF": 61,
+          "tempC": 16,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Mostly Clear",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T19:00:00-05:00",
+          "label": "7 PM",
+          "tempF": 60,
+          "tempC": 16,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Mostly Clear",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-25T20:00:00-05:00",
+          "label": "8 PM",
+          "tempF": 60,
+          "tempC": 16,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Partly Cloudy",
           "precipChance": 0
         }
       ],
@@ -2258,42 +2258,42 @@
           "highC": 18,
           "lowF": 59,
           "lowC": 15,
-          "condition": "Partly Sunny",
+          "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 2
+          "precipChance": 0
         },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
-          "highF": 76,
+          "highF": 75,
           "highC": 24,
-          "lowF": 72,
+          "lowF": 71,
           "lowC": 22,
-          "condition": "Partly Sunny",
+          "condition": "Mostly Sunny",
           "conditionKey": "partly-cloudy",
-          "precipChance": 10
+          "precipChance": 0
         },
         {
           "date": "2026-12-27",
           "dayLabel": "Sun",
           "highF": 79,
           "highC": 26,
-          "lowF": 66,
-          "lowC": 19,
-          "condition": "Chance Rain Showers",
+          "lowF": 65,
+          "lowC": 18,
+          "condition": "Mostly Sunny then Chance Rain Showers",
           "conditionKey": "rain",
-          "precipChance": 32
+          "precipChance": 31
         },
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 76,
+          "highF": 75,
           "highC": 24,
-          "lowF": 64,
-          "lowC": 18,
+          "lowF": 62,
+          "lowC": 17,
           "condition": "Sunny",
           "conditionKey": "sunny",
-          "precipChance": 7
+          "precipChance": 3
         },
         {
           "date": "2026-12-29",
@@ -2302,9 +2302,9 @@
           "highC": 23,
           "lowF": 61,
           "lowC": 16,
-          "condition": "Mostly Sunny then Slight Chance Rain Showers",
-          "conditionKey": "rain",
-          "precipChance": 16
+          "condition": "Mostly Sunny",
+          "conditionKey": "partly-cloudy",
+          "precipChance": 10
         }
       ],
       "alertCount": 1
@@ -2326,21 +2326,21 @@
         "shortName": "Open-Meteo · WMO",
         "url": "https://worldweather.wmo.int/en/home.html",
         "radarUrl": "https://open-meteo.com/en/docs",
-        "fetchedAt": "2026-12-25T15:45:44.409Z"
+        "fetchedAt": "2026-12-25T19:45:37.443Z"
       },
       "current": {
-        "tempF": 51,
-        "tempC": 11,
-        "feelsLikeF": 48,
-        "feelsLikeC": 9,
-        "condition": "Mostly Clear",
-        "conditionKey": "partly-cloudy",
+        "tempF": 64,
+        "tempC": 18,
+        "feelsLikeF": 63,
+        "feelsLikeC": 17,
+        "condition": "Light Drizzle",
+        "conditionKey": "drizzle",
         "isDay": true,
-        "humidity": 71,
+        "humidity": 46,
         "windMph": 1,
         "windKph": 2,
         "windDir": "SW",
-        "precipChance": 0
+        "precipChance": 10
       },
       "today": {
         "highF": 69,
@@ -2349,46 +2349,6 @@
         "lowC": 8
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T09:00",
-          "label": "9 AM",
-          "tempF": 49,
-          "tempC": 9,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Overcast",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T10:00",
-          "label": "10 AM",
-          "tempF": 51,
-          "tempC": 11,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Mostly Clear",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T11:00",
-          "label": "11 AM",
-          "tempF": 55,
-          "tempC": 13,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Mostly Clear",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T12:00",
-          "label": "12 PM",
-          "tempF": 59,
-          "tempC": 15,
-          "isDay": true,
-          "conditionKey": "partly-cloudy",
-          "condition": "Mostly Clear",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-25T13:00",
           "label": "1 PM",
@@ -2428,6 +2388,46 @@
           "conditionKey": "drizzle",
           "condition": "Light Drizzle",
           "precipChance": 35
+        },
+        {
+          "timeIso": "2026-12-25T17:00",
+          "label": "5 PM",
+          "tempF": 69,
+          "tempC": 21,
+          "isDay": true,
+          "conditionKey": "drizzle",
+          "condition": "Light Drizzle",
+          "precipChance": 32
+        },
+        {
+          "timeIso": "2026-12-25T18:00",
+          "label": "6 PM",
+          "tempF": 66,
+          "tempC": 19,
+          "isDay": true,
+          "conditionKey": "drizzle",
+          "condition": "Light Drizzle",
+          "precipChance": 27
+        },
+        {
+          "timeIso": "2026-12-25T19:00",
+          "label": "7 PM",
+          "tempF": 65,
+          "tempC": 18,
+          "isDay": false,
+          "conditionKey": "clear-night",
+          "condition": "Clear Sky",
+          "precipChance": 19
+        },
+        {
+          "timeIso": "2026-12-25T20:00",
+          "label": "8 PM",
+          "tempF": 63,
+          "tempC": 17,
+          "isDay": false,
+          "conditionKey": "clear-night",
+          "condition": "Clear Sky",
+          "precipChance": 8
         }
       ],
       "daily": [
@@ -2506,19 +2506,19 @@
         "shortName": "Open-Meteo · WMO",
         "url": "https://worldweather.wmo.int/en/home.html",
         "radarUrl": "https://open-meteo.com/en/docs",
-        "fetchedAt": "2026-12-25T15:45:44.417Z"
+        "fetchedAt": "2026-12-25T19:45:37.458Z"
       },
       "current": {
-        "tempF": 57,
-        "tempC": 14,
-        "feelsLikeF": 53,
-        "feelsLikeC": 12,
+        "tempF": 55,
+        "tempC": 13,
+        "feelsLikeF": 52,
+        "feelsLikeC": 11,
         "condition": "Overcast",
         "conditionKey": "cloudy",
-        "isDay": true,
-        "humidity": 79,
-        "windMph": 8,
-        "windKph": 13,
+        "isDay": false,
+        "humidity": 85,
+        "windMph": 7,
+        "windKph": 11,
         "windDir": "SW",
         "precipChance": 0
       },
@@ -2529,46 +2529,6 @@
         "lowC": 12
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T15:00",
-          "label": "3 PM",
-          "tempF": 57,
-          "tempC": 14,
-          "isDay": true,
-          "conditionKey": "cloudy",
-          "condition": "Overcast",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T16:00",
-          "label": "4 PM",
-          "tempF": 56,
-          "tempC": 13,
-          "isDay": false,
-          "conditionKey": "cloudy",
-          "condition": "Overcast",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T17:00",
-          "label": "5 PM",
-          "tempF": 56,
-          "tempC": 13,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Partly Cloudy",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T18:00",
-          "label": "6 PM",
-          "tempF": 55,
-          "tempC": 13,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Partly Cloudy",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-25T19:00",
           "label": "7 PM",
@@ -2608,6 +2568,46 @@
           "conditionKey": "cloudy",
           "condition": "Overcast",
           "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-25T23:00",
+          "label": "11 PM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Overcast",
+          "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-26T00:00",
+          "label": "12 AM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Overcast",
+          "precipChance": 2
+        },
+        {
+          "timeIso": "2026-12-26T01:00",
+          "label": "1 AM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Overcast",
+          "precipChance": 2
+        },
+        {
+          "timeIso": "2026-12-26T02:00",
+          "label": "2 AM",
+          "tempF": 55,
+          "tempC": 13,
+          "isDay": false,
+          "conditionKey": "cloudy",
+          "condition": "Overcast",
+          "precipChance": 2
         }
       ],
       "daily": [
@@ -2686,69 +2686,29 @@
         "shortName": "Open-Meteo · WMO",
         "url": "https://worldweather.wmo.int/en/home.html",
         "radarUrl": "https://open-meteo.com/en/docs",
-        "fetchedAt": "2026-12-25T15:45:44.411Z"
+        "fetchedAt": "2026-12-25T19:45:37.474Z"
       },
       "current": {
-        "tempF": 57,
-        "tempC": 14,
-        "feelsLikeF": 53,
-        "feelsLikeC": 12,
+        "tempF": 54,
+        "tempC": 12,
+        "feelsLikeF": 48,
+        "feelsLikeC": 9,
         "condition": "Mostly Clear",
         "conditionKey": "partly-cloudy-night",
         "isDay": false,
-        "humidity": 66,
-        "windMph": 6,
-        "windKph": 10,
-        "windDir": "N",
+        "humidity": 56,
+        "windMph": 9,
+        "windKph": 14,
+        "windDir": "NE",
         "precipChance": 0
       },
       "today": {
-        "highF": 67,
-        "highC": 19,
-        "lowF": 56,
-        "lowC": 13
+        "highF": 63,
+        "highC": 17,
+        "lowF": 51,
+        "lowC": 11
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T22:00",
-          "label": "10 PM",
-          "tempF": 57,
-          "tempC": 14,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Partly Cloudy",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-25T23:00",
-          "label": "11 PM",
-          "tempF": 57,
-          "tempC": 14,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Mostly Clear",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T00:00",
-          "label": "12 AM",
-          "tempF": 56,
-          "tempC": 13,
-          "isDay": false,
-          "conditionKey": "clear-night",
-          "condition": "Clear Sky",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T01:00",
-          "label": "1 AM",
-          "tempF": 55,
-          "tempC": 13,
-          "isDay": false,
-          "conditionKey": "clear-night",
-          "condition": "Clear Sky",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-26T02:00",
           "label": "2 AM",
@@ -2788,20 +2748,49 @@
           "conditionKey": "partly-cloudy-night",
           "condition": "Partly Cloudy",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T06:00",
+          "label": "6 AM",
+          "tempF": 53,
+          "tempC": 12,
+          "isDay": false,
+          "conditionKey": "partly-cloudy-night",
+          "condition": "Mostly Clear",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T07:00",
+          "label": "7 AM",
+          "tempF": 52,
+          "tempC": 11,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T08:00",
+          "label": "8 AM",
+          "tempF": 54,
+          "tempC": 12,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T09:00",
+          "label": "9 AM",
+          "tempF": 56,
+          "tempC": 13,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-25",
-          "dayLabel": "Fri",
-          "highF": 67,
-          "highC": 19,
-          "lowF": 56,
-          "lowC": 13,
-          "condition": "Light Drizzle",
-          "conditionKey": "drizzle",
-          "precipChance": 35
-        },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
@@ -2845,6 +2834,17 @@
           "condition": "Overcast",
           "conditionKey": "cloudy",
           "precipChance": 0
+        },
+        {
+          "date": "2026-12-30",
+          "dayLabel": "Wed",
+          "highF": 77,
+          "highC": 25,
+          "lowF": 61,
+          "lowC": 16,
+          "condition": "Light Drizzle",
+          "conditionKey": "drizzle",
+          "precipChance": 16
         }
       ],
       "alertCount": 0
@@ -2866,69 +2866,29 @@
         "shortName": "Open-Meteo · WMO",
         "url": "https://worldweather.wmo.int/en/home.html",
         "radarUrl": "https://open-meteo.com/en/docs",
-        "fetchedAt": "2026-12-25T15:45:44.423Z"
+        "fetchedAt": "2026-12-25T19:45:37.469Z"
       },
       "current": {
-        "tempF": 15,
-        "tempC": -9,
-        "feelsLikeF": 5,
-        "feelsLikeC": -15,
+        "tempF": 14,
+        "tempC": -10,
+        "feelsLikeF": 4,
+        "feelsLikeC": -16,
         "condition": "Clear Sky",
         "conditionKey": "clear-night",
         "isDay": false,
-        "humidity": 27,
-        "windMph": 6,
-        "windKph": 10,
-        "windDir": "N",
+        "humidity": 31,
+        "windMph": 5,
+        "windKph": 8,
+        "windDir": "NW",
         "precipChance": 0
       },
       "today": {
-        "highF": 31,
-        "highC": -1,
-        "lowF": 15,
-        "lowC": -9
+        "highF": 28,
+        "highC": -2,
+        "lowF": 10,
+        "lowC": -12
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T23:00",
-          "label": "11 PM",
-          "tempF": 15,
-          "tempC": -9,
-          "isDay": false,
-          "conditionKey": "clear-night",
-          "condition": "Clear Sky",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T00:00",
-          "label": "12 AM",
-          "tempF": 15,
-          "tempC": -9,
-          "isDay": false,
-          "conditionKey": "clear-night",
-          "condition": "Clear Sky",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T01:00",
-          "label": "1 AM",
-          "tempF": 15,
-          "tempC": -9,
-          "isDay": false,
-          "conditionKey": "clear-night",
-          "condition": "Clear Sky",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T02:00",
-          "label": "2 AM",
-          "tempF": 14,
-          "tempC": -10,
-          "isDay": false,
-          "conditionKey": "clear-night",
-          "condition": "Clear Sky",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-26T03:00",
           "label": "3 AM",
@@ -2968,20 +2928,49 @@
           "conditionKey": "clear-night",
           "condition": "Clear Sky",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T07:00",
+          "label": "7 AM",
+          "tempF": 10,
+          "tempC": -12,
+          "isDay": false,
+          "conditionKey": "clear-night",
+          "condition": "Clear Sky",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T08:00",
+          "label": "8 AM",
+          "tempF": 10,
+          "tempC": -12,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T09:00",
+          "label": "9 AM",
+          "tempF": 13,
+          "tempC": -11,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T10:00",
+          "label": "10 AM",
+          "tempF": 17,
+          "tempC": -8,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-25",
-          "dayLabel": "Fri",
-          "highF": 31,
-          "highC": -1,
-          "lowF": 15,
-          "lowC": -9,
-          "condition": "Overcast",
-          "conditionKey": "cloudy",
-          "precipChance": 0
-        },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
@@ -3025,6 +3014,17 @@
           "condition": "Partly Cloudy",
           "conditionKey": "partly-cloudy",
           "precipChance": 0
+        },
+        {
+          "date": "2026-12-30",
+          "dayLabel": "Wed",
+          "highF": 35,
+          "highC": 2,
+          "lowF": 19,
+          "lowC": -7,
+          "condition": "Overcast",
+          "conditionKey": "cloudy",
+          "precipChance": 6
         }
       ],
       "alertCount": 0
@@ -3046,69 +3046,29 @@
         "shortName": "Open-Meteo · WMO",
         "url": "https://worldweather.wmo.int/en/home.html",
         "radarUrl": "https://open-meteo.com/en/docs",
-        "fetchedAt": "2026-12-25T15:45:44.443Z"
+        "fetchedAt": "2026-12-25T19:45:37.494Z"
       },
       "current": {
-        "tempF": 80,
-        "tempC": 27,
-        "feelsLikeF": 88,
+        "tempF": 79,
+        "tempC": 26,
+        "feelsLikeF": 87,
         "feelsLikeC": 31,
         "condition": "Mostly Clear",
         "conditionKey": "partly-cloudy-night",
         "isDay": false,
-        "humidity": 77,
-        "windMph": 5,
-        "windKph": 8,
+        "humidity": 83,
+        "windMph": 3,
+        "windKph": 5,
         "windDir": "E",
-        "precipChance": 4
+        "precipChance": 0
       },
       "today": {
         "highF": 90,
         "highC": 32,
-        "lowF": 80,
-        "lowC": 27
+        "lowF": 78,
+        "lowC": 26
       },
       "hourly": [
-        {
-          "timeIso": "2026-12-25T23:00",
-          "label": "11 PM",
-          "tempF": 81,
-          "tempC": 27,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Mostly Clear",
-          "precipChance": 4
-        },
-        {
-          "timeIso": "2026-12-26T00:00",
-          "label": "12 AM",
-          "tempF": 80,
-          "tempC": 27,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Mostly Clear",
-          "precipChance": 2
-        },
-        {
-          "timeIso": "2026-12-26T01:00",
-          "label": "1 AM",
-          "tempF": 80,
-          "tempC": 27,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Mostly Clear",
-          "precipChance": 1
-        },
-        {
-          "timeIso": "2026-12-26T02:00",
-          "label": "2 AM",
-          "tempF": 79,
-          "tempC": 26,
-          "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Mostly Clear",
-          "precipChance": 0
-        },
         {
           "timeIso": "2026-12-26T03:00",
           "label": "3 AM",
@@ -3148,20 +3108,49 @@
           "conditionKey": "clear-night",
           "condition": "Clear Sky",
           "precipChance": 2
+        },
+        {
+          "timeIso": "2026-12-26T07:00",
+          "label": "7 AM",
+          "tempF": 79,
+          "tempC": 26,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 1
+        },
+        {
+          "timeIso": "2026-12-26T08:00",
+          "label": "8 AM",
+          "tempF": 80,
+          "tempC": 27,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T09:00",
+          "label": "9 AM",
+          "tempF": 82,
+          "tempC": 28,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T10:00",
+          "label": "10 AM",
+          "tempF": 85,
+          "tempC": 29,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Mostly Clear",
+          "precipChance": 0
         }
       ],
       "daily": [
-        {
-          "date": "2026-12-25",
-          "dayLabel": "Fri",
-          "highF": 90,
-          "highC": 32,
-          "lowF": 80,
-          "lowC": 27,
-          "condition": "Light Drizzle",
-          "conditionKey": "drizzle",
-          "precipChance": 95
-        },
         {
           "date": "2026-12-26",
           "dayLabel": "Sat",
@@ -3205,6 +3194,17 @@
           "condition": "Light Drizzle",
           "conditionKey": "drizzle",
           "precipChance": 49
+        },
+        {
+          "date": "2026-12-30",
+          "dayLabel": "Wed",
+          "highF": 91,
+          "highC": 33,
+          "lowF": 77,
+          "lowC": 25,
+          "condition": "Light Drizzle",
+          "conditionKey": "drizzle",
+          "precipChance": 49
         }
       ],
       "alertCount": 0
@@ -3226,19 +3226,19 @@
         "shortName": "Open-Meteo · WMO",
         "url": "https://worldweather.wmo.int/en/home.html",
         "radarUrl": "https://open-meteo.com/en/docs",
-        "fetchedAt": "2026-12-25T15:45:44.444Z"
+        "fetchedAt": "2026-12-25T19:45:37.496Z"
       },
       "current": {
-        "tempF": 36,
-        "tempC": 2,
-        "feelsLikeF": 33,
-        "feelsLikeC": 1,
-        "condition": "Overcast",
-        "conditionKey": "cloudy",
+        "tempF": 43,
+        "tempC": 6,
+        "feelsLikeF": 36,
+        "feelsLikeC": 2,
+        "condition": "Clear Sky",
+        "conditionKey": "clear-night",
         "isDay": false,
-        "humidity": 99,
-        "windMph": 1,
-        "windKph": 2,
+        "humidity": 63,
+        "windMph": 6,
+        "windKph": 10,
         "windDir": "NW",
         "precipChance": 0
       },
@@ -3250,60 +3250,20 @@
       },
       "hourly": [
         {
-          "timeIso": "2026-12-26T00:00",
-          "label": "12 AM",
-          "tempF": 37,
-          "tempC": 3,
-          "isDay": false,
-          "conditionKey": "cloudy",
-          "condition": "Overcast",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T01:00",
-          "label": "1 AM",
-          "tempF": 36,
-          "tempC": 2,
-          "isDay": false,
-          "conditionKey": "cloudy",
-          "condition": "Overcast",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T02:00",
-          "label": "2 AM",
-          "tempF": 37,
-          "tempC": 3,
-          "isDay": false,
-          "conditionKey": "cloudy",
-          "condition": "Overcast",
-          "precipChance": 0
-        },
-        {
-          "timeIso": "2026-12-26T03:00",
-          "label": "3 AM",
-          "tempF": 37,
-          "tempC": 3,
-          "isDay": false,
-          "conditionKey": "cloudy",
-          "condition": "Overcast",
-          "precipChance": 0
-        },
-        {
           "timeIso": "2026-12-26T04:00",
           "label": "4 AM",
-          "tempF": 37,
-          "tempC": 3,
+          "tempF": 39,
+          "tempC": 4,
           "isDay": false,
-          "conditionKey": "partly-cloudy-night",
-          "condition": "Partly Cloudy",
+          "conditionKey": "clear-night",
+          "condition": "Clear Sky",
           "precipChance": 0
         },
         {
           "timeIso": "2026-12-26T05:00",
           "label": "5 AM",
-          "tempF": 44,
-          "tempC": 7,
+          "tempF": 43,
+          "tempC": 6,
           "isDay": false,
           "conditionKey": "clear-night",
           "condition": "Clear Sky",
@@ -3328,6 +3288,46 @@
           "conditionKey": "sunny",
           "condition": "Clear & Sunny",
           "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T08:00",
+          "label": "8 AM",
+          "tempF": 41,
+          "tempC": 5,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T09:00",
+          "label": "9 AM",
+          "tempF": 43,
+          "tempC": 6,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 0
+        },
+        {
+          "timeIso": "2026-12-26T10:00",
+          "label": "10 AM",
+          "tempF": 44,
+          "tempC": 7,
+          "isDay": true,
+          "conditionKey": "sunny",
+          "condition": "Clear & Sunny",
+          "precipChance": 5
+        },
+        {
+          "timeIso": "2026-12-26T11:00",
+          "label": "11 AM",
+          "tempF": 45,
+          "tempC": 7,
+          "isDay": true,
+          "conditionKey": "partly-cloudy",
+          "condition": "Partly Cloudy",
+          "precipChance": 11
         }
       ],
       "daily": [
@@ -3338,8 +3338,8 @@
           "highC": 7,
           "lowF": 34,
           "lowC": 1,
-          "condition": "Overcast",
-          "conditionKey": "cloudy",
+          "condition": "Partly Cloudy",
+          "conditionKey": "partly-cloudy",
           "precipChance": 80
         },
         {
@@ -3347,8 +3347,8 @@
           "dayLabel": "Sun",
           "highF": 45,
           "highC": 7,
-          "lowF": 29,
-          "lowC": -2,
+          "lowF": 30,
+          "lowC": -1,
           "condition": "Mostly Clear",
           "conditionKey": "partly-cloudy",
           "precipChance": 2
@@ -3356,9 +3356,9 @@
         {
           "date": "2026-12-28",
           "dayLabel": "Mon",
-          "highF": 48,
-          "highC": 9,
-          "lowF": 30,
+          "highF": 51,
+          "highC": 11,
+          "lowF": 31,
           "lowC": -1,
           "condition": "Clear & Sunny",
           "conditionKey": "sunny",
