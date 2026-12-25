@@ -1,34 +1,48 @@
 {
   "available": true,
-  "date": "2026-12-24",
-  "filename": "kcxu-news-2026-12-24.mp4",
-  "videoPath": "/briefings/kcxu-news-2026-12-24.mp4",
-  "vttPath": "/briefings/kcxu-news-2026-12-24.vtt",
-  "srtPath": "/briefings/kcxu-news-2026-12-24.srt",
-  "fileSizeBytes": 1729787,
-  "durationSeconds": 48,
-  "durationLabel": "0:48",
+  "date": "2026-12-25",
+  "filename": "kcxu-news-2026-12-25.mp4",
+  "videoPath": "/briefings/kcxu-news-2026-12-25.mp4",
+  "vttPath": "/briefings/kcxu-news-2026-12-25.vtt",
+  "srtPath": "/briefings/kcxu-news-2026-12-25.srt",
+  "fileSizeBytes": 3343579,
+  "durationSeconds": 88,
+  "durationLabel": "1:28",
   "cues": [
     {
       "index": 1,
       "startSec": 0,
-      "endSec": 14.43,
+      "endSec": 16.46,
       "timestamp": "0:00",
-      "text": "KQED and AP via NBC Bay Area report that Clint Eastwood died at age 96. KQED says he spent his youth in Piedmont and attended Oakland Technical High School, and that his films showcased his Bay Area roots."
+      "text": "The White House and CBS News report President Trump signed the 2026 farm bill into law. CBS News says this first bill since 2018 follows one that expired in 2023, giving farmers a safety net."
     },
     {
       "index": 2,
-      "startSec": 14.93,
-      "endSec": 30.34,
-      "timestamp": "0:14",
-      "text": "Al Jazeera and BBC News report holiday storms are disrupting Christmas Eve travel. Al Jazeera says more than 10,000 flights were delayed and over 400 cancelled. BBC News says the FAA urged passengers to check flight status."
+      "startSec": 16.96,
+      "endSec": 32.74,
+      "timestamp": "0:16",
+      "text": "CBS News and NPR report U.S. diesel fell below $5 a gallon. CBS News says it is the first time since July, with Thursday's AAA average at $4.99, down from $5.80 a month earlier."
     },
     {
       "index": 3,
-      "startSec": 30.84,
-      "endSec": 47.44,
-      "timestamp": "0:30",
-      "text": "BBC News and AP via NPR report the US and China extended their trade truce six months. AP via NPR says the deadline is now July 10, 2027. BBC News says the truce was to expire January 10."
+      "startSec": 33.24,
+      "endSec": 51.58,
+      "timestamp": "0:33",
+      "text": "PBS NewsHour and AP via NPR report a suicide bomber killed at least 27 at a funeral in northwestern Pakistan. AP via NPR names Qambar Khel, Khyber Pakhtunkhwa; PBS says police blamed militants; no group claimed responsibility."
+    },
+    {
+      "index": 4,
+      "startSec": 52.08,
+      "endSec": 70.5,
+      "timestamp": "0:52",
+      "text": "KQED and Local News Matters report California proposed a $2.5 million Waymo penalty citing 387 unaccompanied-minor violations. KQED says Waymo will dispute it, and it needs CPUC commissioner approval. Waymo says eight outside markets allow it."
+    },
+    {
+      "index": 5,
+      "startSec": 71,
+      "endSec": 87.23,
+      "timestamp": "1:10",
+      "text": "KQED and NBC Bay Area report Sheng Thao's bribery, conspiracy and fraud convictions. KQED says she faces maximum 5 to 20 years per count and attorneys were very disappointed; NBC Bay Area reports attorneys vowed to fight."
     }
   ]
 }

@@ -1,7 +1,31 @@
 {
-  "fetched_at": "2026-12-24T15:30:31.798Z",
+  "fetched_at": "2026-12-25T15:30:17.549Z",
   "failed": [],
   "items": [
+    {
+      "tier": "Local",
+      "outlet": "San Jose Spotlight",
+      "title": "Newly elected Santa Clara official named vice mayor",
+      "summary": "One of Santa Clara’s newest elected officials is already stepping into a larger leadership role at City Hall, taking on responsibilities that will put her at the center of the city’s decision making. The City Council on Dec. 15 appointed District 2 Councilmember Kimberley Williams as vice mayor for 2027, making her the council’s second-highest... The post Newly elected Santa Clara official named v",
+      "published": "2026-12-24T22:30:30.000Z",
+      "url": "https://sanjosespotlight.com/newly-elected-santa-clara-official-named-vice-mayor/"
+    },
+    {
+      "tier": "Local",
+      "outlet": "San Jose Spotlight",
+      "title": "Collins: A look back at the 2026 housing market and what lies ahead for 2027",
+      "summary": "This year didn’t turn out as many of us initially planned. We thought housing sales in 2026 would rise and interest rates would decline. What we got was essentially a flat housing market, the exception being the luxury market at more than $3 million, and rising interest rates. The condo market was impacted significantly worse... The post Collins: A look back at the 2026 housing market and what lie",
+      "published": "2026-12-24T20:00:00.000Z",
+      "url": "https://sanjosespotlight.com/collins-a-look-back-at-the-2026-housing-market-and-what-lies-ahead-for-2027/"
+    },
+    {
+      "tier": "Local",
+      "outlet": "San Jose Spotlight",
+      "title": "ICE’s new tactic in Silicon Valley — scanning license plates",
+      "summary": "Federal immigration agents have been deploying a new tactic to arrest people in Santa Clara County as enforcement activity ramps up across the Bay Area. The Rapid Response Network (RRN) has reported multiple arrests in December where federal agents ran license plates at busy intersections using Department of Motor Vehicles records to get the registered... The post ICE’s new tactic in Silicon Valle",
+      "published": "2026-12-24T16:30:57.000Z",
+      "url": "https://sanjosespotlight.com/ices-new-tactic-in-silicon-valley-scanning-license-plates/"
+    },
     {
       "tier": "Local",
       "outlet": "San Jose Spotlight",
@@ -28,27 +52,51 @@
     },
     {
       "tier": "Local",
-      "outlet": "San Jose Spotlight",
-      "title": "Mountain View slashes developer fees in bid to boost housing",
-      "summary": "Seeking to encourage housing growth, Mountain View is reducing the fees it charges to build residential projects, while imposing new fees on commercial developments. Earlier this month, the City Council unanimously backed a staff recommendation to update its park land policy, which governs the fees developers must pay to offset the city’s added costs to... The post Mountain View slashes developer ",
-      "published": "2026-12-22T22:30:11.000Z",
-      "url": "https://sanjosespotlight.com/mountain-view-slashes-developer-fees-in-bid-to-boost-housing/"
+      "outlet": "The Mendocino Voice",
+      "title": "New California law bans sale of weight-loss and muscle-building supplements to minors",
+      "summary": "Social media trends idealizing lean and muscular physiques have fueled the popularity of weight-loss and muscle building supplements. Pediatricians and public health researchers say their use can lead to dangerous eating disorders.",
+      "published": "2026-12-25T01:00:00.000Z",
+      "url": "https://mendovoice.com/2026/12/new-california-law-bans-sale-of-weight-loss-and-muscle-building-supplements-to-minors/"
     },
     {
       "tier": "Local",
-      "outlet": "San Jose Spotlight",
-      "title": "More than 150 Santa Clara County homeless people died this year",
-      "summary": "The number of homeless deaths in Santa Clara County have remained relatively the same from last year, despite efforts to get more people into shelter. San Jose officials said homeless deaths have stayed at 155 from Dec. 1, 2025 to Nov. 30, 2026, which is the same as last year. But data from the county... The post More than 150 Santa Clara County homeless people died this year appeared first on San",
-      "published": "2026-12-22T20:00:47.000Z",
-      "url": "https://sanjosespotlight.com/more-than-150-santa-clara-county-homeless-people-died-this-year/"
+      "outlet": "The Mendocino Voice",
+      "title": "McNear: Mendocino’s Jarvis & Nichols fashioned year-end commemorative plates",
+      "summary": "Henry Jarvis and James Nichols operated the general store for 36 years.",
+      "published": "2026-12-24T22:30:00.000Z",
+      "url": "https://mendovoice.com/2026/12/mcnear-mendocinos-jarvis-nichols-fashioned-year-end-commemorative-plates/"
     },
     {
       "tier": "Local",
-      "outlet": "San Jose Spotlight",
-      "title": "Santa Clara infrastructure projects in early stages",
-      "summary": "Santa Clara is beginning to spend its voter-approved infrastructure bond, but most projects in the city’s first round of funding remain in the planning or design stages. The City Council received an update on Measure I — a $400 million 30-year bond voters passed in 2024 — during its Dec. 15 meeting. Through October 2026,... The post Santa Clara infrastructure projects in early stages appeared firs",
-      "published": "2026-12-22T16:00:01.000Z",
-      "url": "https://sanjosespotlight.com/santa-clara-infrastructure-projects-in-early-stages/"
+      "outlet": "The Mendocino Voice",
+      "title": "Former Hopland church will become a community center, but no opening date yet",
+      "summary": "The nonprofit that bought St. Francis plans a community event in spring 2027.",
+      "published": "2026-12-24T20:15:00.000Z",
+      "url": "https://mendovoice.com/2026/12/former-hopland-church-will-become-a-community-center-but-no-opening-date-yet/"
+    },
+    {
+      "tier": "Local",
+      "outlet": "The Mendocino Voice",
+      "title": "Warm ocean could hurt salmon Fort Bragg boats rely on, federal scientist says",
+      "summary": "A wet winter could help the young fish, but the warm water is expected to last into spring.",
+      "published": "2026-12-24T19:00:00.000Z",
+      "url": "https://mendovoice.com/2026/12/warm-ocean-could-hurt-salmon-fort-bragg-boats-rely-on-federal-scientist-says/"
+    },
+    {
+      "tier": "Local",
+      "outlet": "The Mendocino Voice",
+      "title": "Last-minute holiday gift finds at Willits Center for the Arts’ annual Small Works Show",
+      "summary": "Over 25 member artists participate in the center’s popular annual holiday event.",
+      "published": "2026-12-24T16:30:00.000Z",
+      "url": "https://mendovoice.com/2026/12/willits-center-for-the-arts-small-works-show-opens-saturday-with-evening-reception/"
+    },
+    {
+      "tier": "Local",
+      "outlet": "The Mendocino Voice",
+      "title": "At 75, the Nelson family ranch near Ukiah welcomes campers, concerts and kids",
+      "summary": "Greg Nelson and his sons still farm grapes, and they've built a place where families keep coming back.",
+      "published": "2026-12-24T16:00:00.000Z",
+      "url": "https://mendovoice.com/2026/12/at-75-the-nelson-family-ranch-near-ukiah-welcomes-campers-concerts-and-kids/"
     },
     {
       "tier": "Local",
@@ -76,59 +124,35 @@
     },
     {
       "tier": "Local",
-      "outlet": "The Mendocino Voice",
-      "title": "The cost of going to college came down during the Newsom era. Here’s how",
-      "summary": "Gov. Gavin Newsom and lawmakers led a state spending spree that upped student financial aid eligibility and grant support by about $1.5 billion since he took office.",
-      "published": "2026-12-23T03:00:00.000Z",
-      "url": "https://mendovoice.com/2026/12/the-cost-of-going-to-college-came-down-during-the-newsom-era-heres-how/"
+      "outlet": "Lost Coast Outpost",
+      "title": "ANIMAL of the DAY: Cynips mirabilis, the Speckled Gall Wasp!",
+      "summary": "",
+      "published": "2026-12-25T13:00:00.000Z",
+      "url": "https://lostcoastoutpost.com/nature/6874/"
     },
     {
       "tier": "Local",
-      "outlet": "The Mendocino Voice",
-      "title": "More than 1,000 wreaths placed on veterans’ graves during Ukiah ceremony",
-      "summary": "4-H members, veterans and Ukiah residents participated in the annual event to honor those who served in the military.",
-      "published": "2026-12-23T01:00:00.000Z",
-      "url": "https://mendovoice.com/2026/12/more-than-1000-wreaths-placed-on-veterans-graves-during-ukiah-ceremony/"
+      "outlet": "Lost Coast Outpost",
+      "title": "The TOP 25 STORIES of 2026! It's Time Again to Look Back on the Year That Once Was and Will Never Be Again",
+      "summary": "",
+      "published": "2026-12-24T16:00:00.000Z",
+      "url": "https://lostcoastoutpost.com/2026/dec/24/the-top-25-stories-of-2026-some-say-the-world-will/"
     },
     {
       "tier": "Local",
-      "outlet": "The Mendocino Voice",
-      "title": "Your Mendocino: A pollen-coated bee",
-      "summary": "A bee coated in yellow pollen works on a Passion Fruit flower in Ukiah.",
-      "published": "2026-12-22T23:00:00.000Z",
-      "url": "https://mendovoice.com/2026/12/your-mendociono-a-pollen-coated-bee/"
+      "outlet": "Lost Coast Outpost",
+      "title": "How Newsom Reshaped California’s Relationship With Tribes -- and Where He Drew the Line",
+      "summary": "",
+      "published": "2026-12-24T15:59:00.000Z",
+      "url": "https://lostcoastoutpost.com/2026/dec/24/how-newsom-reshaped-californias-relationship-with/"
     },
     {
       "tier": "Local",
-      "outlet": "The Mendocino Voice",
-      "title": "Point Arena to close city facilities at Arena Cove ahead of king tides",
-      "summary": "Closures begin Wednesday evening and last through the weekend.",
-      "published": "2026-12-22T22:40:34.000Z",
-      "url": "https://mendovoice.com/2026/12/point-arena-to-close-city-facilities-at-arena-cove-ahead-of-king-tides/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "The Mendocino Voice",
-      "title": "Caltrans plans emergency fix for Hare Creek Bridge railings near Fort Bragg",
-      "summary": "Work should start in about a month.",
-      "published": "2026-12-22T21:00:00.000Z",
-      "url": "https://mendovoice.com/2026/12/caltrans-plans-emergency-fix-for-hare-creek-bridge-railings-near-fort-bragg/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "The Mendocino Voice",
-      "title": "Featured Pet: Ridge",
-      "summary": "Mature Ridge is easily trained and likes other dogs. He’d love to be your wingman this holiday season.",
-      "published": "2026-12-22T19:15:52.000Z",
-      "url": "https://mendovoice.com/2026/12/featured-pet-ridge/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "The Mendocino Voice",
-      "title": "Letter to the Editor: A new state law will put a deed fraud letter in your mailbox",
-      "summary": "Mendocino County hasn’t announced a plan to satisfy the law.",
-      "published": "2026-12-22T16:46:01.000Z",
-      "url": "https://mendovoice.com/2026/12/letter-to-the-editor-a-new-state-law-will-put-a-deed-fraud-letter-in-your-mailbox/"
+      "outlet": "Lost Coast Outpost",
+      "title": "BOOKED: Dec. 24, 2026",
+      "summary": "",
+      "published": "2026-12-24T15:35:06.000Z",
+      "url": "https://lostcoastoutpost.com/booked/2026/dec/24/"
     },
     {
       "tier": "Local",
@@ -204,99 +228,51 @@
     },
     {
       "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "OBITUARY: Mary Murry Wynne, 1949-2026",
-      "summary": "",
-      "published": "2026-12-23T14:56:30.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/23/obituary-mary-murry-wynne-1949-2026/"
+      "outlet": "Redheaded Blackbelt",
+      "title": "Santa’s Hidden Treasures: The Great Redheaded Blackbelt Christmas Scavenger Hunt",
+      "summary": "We're a wonderfully opinionated, sometimes ornery, fiercely independent collection of people. We don't always agree on much, but when the chips are down, there are an awful lot of good hearts here. Source",
+      "published": "2026-12-25T08:02:35.000Z",
+      "url": "https://kymkemp.com/2026/12/25/terrys-take-and-ours-merry-christmas-to-this-place-we-call-home/"
     },
     {
       "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "FUNGUS of the DAY: Peltigera polydactylon, the Many-fruited Pelt Lichen!",
-      "summary": "",
-      "published": "2026-12-23T13:00:00.000Z",
-      "url": "https://lostcoastoutpost.com/nature/3740/"
+      "outlet": "Redheaded Blackbelt",
+      "title": "Christmas Eve Storm in Photos: Near-Record Tide Floods Humboldt Bay Shoreline, Waves Batter Highway 101 in Crescent City",
+      "summary": "Waves crashed alongside Highway 101 in Crescent City, waterfront trails disappeared beneath saltwater in Eureka, and Humboldt Bay recorded what may be its third-highest tide on record. See photographs of Christmas Eve's storm impacts, with more coastal flooding expected Christmas Day. Source",
+      "published": "2026-12-25T00:20:25.000Z",
+      "url": "https://kymkemp.com/2026/12/24/christmas-eve-storm-in-photos-near-record-tide-floods-humboldt-bay-shoreline-waves-batter-highway-101-in-crescent-city/"
     },
     {
       "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "The City of Eureka Says it Has Just Hauled Down Another $24.4 Million in State Grants; Funds Will Support the New Housing Project by Winco, the Bay to Zoo Trail and More",
-      "summary": "",
-      "published": "2026-12-23T00:57:06.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/the-city-of-eureka-says-it-has-hauled-down-another/"
+      "outlet": "Redheaded Blackbelt",
+      "title": "Christmas Eve Crash Closes Southbound Highway 101 North of Ukiah",
+      "summary": "Christmas Eve travelers are facing delays on Highway 101 north of Ukiah after a multi-vehicle collision left two cars entangled in the cable median barrier and closed southbound traffic. Source",
+      "published": "2026-12-24T22:41:41.000Z",
+      "url": "https://kymkemp.com/2026/12/24/christmas-eve-crash-closes-southbound-highway-101-north-of-ukiah/"
     },
     {
       "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "",
-      "summary": "",
-      "published": "2026-12-23T00:20:00.000Z",
-      "url": "https://lostcoastoutpost.com/rcpolls/2026/dec/22/ranked-choice-poll-please-rank-the-2020s/"
+      "outlet": "Redheaded Blackbelt",
+      "title": "’Twas the Morning Before Christmas Eve: Ferndale Police Seek Help Identifying Two People",
+      "summary": "Ferndale Police have a Christmas wish: a little help from the community identifying two persons of interest in an attempted theft. Newly released surveillance images included. Source",
+      "published": "2026-12-24T20:07:43.000Z",
+      "url": "https://kymkemp.com/2026/12/24/twas-the-morning-before-christmas-eve-ferndale-police-seek-help-identifying-two-people/"
     },
     {
       "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "Lost Coast Brewery Lives! Seattle Company Buys Recipes, Labels and Other Intellectual Property With Plans to Keep Brewing Great White, Downtown Brown, Etc. Elsewhere, Says Groom",
-      "summary": "",
-      "published": "2026-12-22T23:10:12.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/lost-coast-brewery-lives-seattle-investment-compan/"
+      "outlet": "Redheaded Blackbelt",
+      "title": "King Salmon Closed for King Tides and Maintenance as Flooding Shuts Down Other Humboldt County Roads",
+      "summary": "Christmas Eve road closures affect several Humboldt County communities, while motorists traveling Snow Camp Road are advised to carry chains. Source",
+      "published": "2026-12-24T17:58:36.000Z",
+      "url": "https://kymkemp.com/2026/12/24/king-salmon-closed-for-king-tides-and-maintenance-as-flooding-shuts-down-other-humboldt-county-roads/"
     },
     {
       "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "Looking for a Free Christmas Dinner? Here's a List of Humboldt Nonprofits Serving Up Holiday Meals This Week",
-      "summary": "",
-      "published": "2026-12-22T22:27:23.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/looking-for-a-free-christmas-dinner-heres-a-list-o/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "Tracks in the Snow Led Deputies Toward Some Dudes Suspected of Stealing Someone's Water Tank on Dyerville Loop Road, and the Getaway Truck Was Stolen Too",
-      "summary": "",
-      "published": "2026-12-22T22:22:13.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/tracks-in-the-snow-led-deputies-toward-some-dudes/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "(PHOTOS) SNOW DAY! Winter Starts, Snow Falls, Plows Plow -- A Solstice Report From Berry Summit and Horse Mountain",
-      "summary": "",
-      "published": "2026-12-22T16:48:49.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/photos-winter-starts-snow-falls/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "Newsom Oversaw Big Changes to Housing Policy. What Does California Have to Show for It?",
-      "summary": "",
-      "published": "2026-12-22T16:10:01.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/newsom-oversaw-big-changes-to-housing-policy-what/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "Pushing Up Daisies, Literally: Human Composting Is Coming to California on Jan. 1",
-      "summary": "",
-      "published": "2026-12-22T16:08:45.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/pushing-up-daisies-literally-human-composting-is-c/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "How California Actually Changed Under Gavin Newsom’s Policies -- in 11 Big Numbers",
-      "summary": "",
-      "published": "2026-12-22T16:08:14.000Z",
-      "url": "https://lostcoastoutpost.com/2026/dec/22/how-california-actually-changed-under-gavin-newsom/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Lost Coast Outpost",
-      "title": "BOOKED: Dec. 22, 2026",
-      "summary": "",
-      "published": "2026-12-22T15:35:04.000Z",
-      "url": "https://lostcoastoutpost.com/booked/2026/dec/22/"
+      "outlet": "Redheaded Blackbelt",
+      "title": "Humboldt County Jail Reports: Daily Booking Sheet – December 24, 2026",
+      "summary": "Daily booking sheet from the Humboldt County Correctional Facility. Source",
+      "published": "2026-12-24T16:53:08.000Z",
+      "url": "https://kymkemp.com/2026/12/24/humboldt-county-jail-reports-daily-booking-sheet-december-24-2026/"
     },
     {
       "tier": "Local",
@@ -331,52 +307,12 @@
       "url": "https://kymkemp.com/2026/12/24/eureka-holiday-gift-program-brings-christmas-cheer-to-87-local-kids-including-often-overlooked-teens/"
     },
     {
-      "tier": "Local",
-      "outlet": "Redheaded Blackbelt",
-      "title": "Caltrans Unveils Transportation Plan to Guide California Through 2050",
-      "summary": "From eliminating traffic fatalities to strengthening infrastructure against extreme weather, California’s new transportation plan outlines six priorities for the decades ahead. Source",
-      "published": "2026-12-24T08:00:54.000Z",
-      "url": "https://kymkemp.com/2026/12/24/caltrans-unveils-transportation-plan-to-guide-california-through-2050/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Redheaded Blackbelt",
-      "title": "Family of Four Seeks Help After Falling Tree Destroys Home Just Before Christmas",
-      "summary": "With Christmas just days away, the Pavloff family is turning to the community for help securing housing and basic necessities after a storm destroyed their home. Source",
-      "published": "2026-12-24T08:00:40.000Z",
-      "url": "https://kymkemp.com/2026/12/24/family-of-four-seeks-help-after-falling-tree-destroys-home-just-before-christmas/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Redheaded Blackbelt",
-      "title": "Reggae on the River Announces First Artist Drop for 2027",
-      "summary": "\"Foundational Legends, Global Icons, and Modern Torchbearers Unite on the Eel River June 25 through 27, 2027.\" Source",
-      "published": "2026-12-24T08:00:27.000Z",
-      "url": "https://kymkemp.com/2026/12/24/reggae-on-the-river-announces-first-artist-drop-for-2027/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Redheaded Blackbelt",
-      "title": "Heart of the Redwoods Hospice Thanks Community for Successful Remembrance Fundraiser",
-      "summary": "Hand-folded cranes honoring loved ones filled local business windows as community members came together to support hospice care. Source",
-      "published": "2026-12-23T23:38:17.000Z",
-      "url": "https://kymkemp.com/2026/12/23/heart-of-the-redwoods-hospice-thanks-community-for-successful-remembrance-fundraiser/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Redheaded Blackbelt",
-      "title": "Three DUI Arrests Made at Eureka Checkpoint",
-      "summary": "More than 550 vehicles passed through Tuesday night’s checkpoint at Fourth and Commercial streets, where officers also made a warrant arrest and issued several driver’s license citations. Source",
-      "published": "2026-12-23T23:20:07.000Z",
-      "url": "https://kymkemp.com/2026/12/23/three-dui-arrests-made-at-eureka-checkpoint/"
-    },
-    {
-      "tier": "Local",
-      "outlet": "Redheaded Blackbelt",
-      "title": "Humboldt County Road Conditions Today",
-      "summary": "Flooding and snow are affecting some roads in Humboldt County Source",
-      "published": "2026-12-23T22:06:52.000Z",
-      "url": "https://kymkemp.com/2026/12/23/humboldt-county-road-conditions-today/"
+      "tier": "Regional",
+      "outlet": "KQED",
+      "title": "The WNBA Has a Politics Problem",
+      "summary": "The WNBA has become a battleground for left versus right fighting, sparking culture wars over race, gender and sexual orientation.",
+      "published": "2026-12-25T00:00:00.000Z",
+      "url": "https://ww2.kqed.org/news/2026/12/24/the-wnba-has-a-politics-problem-2/"
     },
     {
       "tier": "Regional",
@@ -444,75 +380,107 @@
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "Rainy Forecast? These Bay Area Holiday Hikes Are Still Fun When It’s Wet",
-      "summary": "Some hikes can be even better in the rain. Show off the Bay Area to your visitors with these hikes that are even better in wet weather.",
-      "published": "2026-12-23T12:00:00.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/23/rainy-forecast-these-bay-area-holiday-hikes-are-still-fun-when-its-wet/"
+      "outlet": "NBC Bay Area",
+      "title": "Marin County urges residents to prepare for more rain, wind throughout the week",
+      "summary": "As Marin County continues to feel the flooding impacts of the King Tides peaking this week, the county government and first responders are also urging residents to keep an eye on the forecast, which could bring more rain and wind throughout the next week. Rain downpours and strong winds came down across Marin County by Thursday night. “We’re going to see quite a bit of rain next week, so we’re not",
+      "published": "2026-12-24T23:23:10.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/north-bay/marin-county-urges-residents-to-prepare-for-more-rain-wind-throughout-the-week/4195617/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "The Bay: For Some Asian Americans in Tech, Nvidia Scandal Ignites Fears of Blame, Scapegoating",
-      "summary": "Nvidia’s founder was an inspiration for many. Now a community braces for what comes next.",
-      "published": "2026-12-23T11:00:00.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/23/for-some-asian-americans-in-tech-nvidia-scandal-ignites-fears-of-blame-scapegoating-2/"
+      "outlet": "NBC Bay Area",
+      "title": "King tides cause flooding in Marin County",
+      "summary": "King tides caused flooding in several communities in Marin County on Thursday. One of the areas most affected is Larkspur, where water has covered several sections, including the entrance to Highway 101. Drivers in the area maneuvered to avoid getting stuck in the water, while cyclists pedaled through what looked like a river. Workers spent the entire day draining the water. The National Weather S",
+      "published": "2026-12-24T19:07:54.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/king-tides-flooding-marin-county-2/4195587/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "Thousands of California Nurses on Strike Over AI Concerns, Staffing",
-      "summary": "Thousands of Kaiser and Sutter nurses demand safer staffing and greater worker input on AI in health care decisions.",
-      "published": "2026-12-23T00:39:46.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/22/thousands-of-california-nurses-on-strike-over-ai-concerns-staffing/"
+      "outlet": "NBC Bay Area",
+      "title": "Rising grocery prices strain San Jose families this holiday season",
+      "summary": "Christmas Eve dinner felt a bit more expensive for families in the Bay Area, and Christmas’ dinner might feel even worse as grocery prices went up this year. Many in San Jose were shopping for their Christmas Eve dinner and noticed their groceries were a bit more expensive this year than last year. For many families in San Jose, Christmas Eve means cooking several dishes for many family members. F",
+      "published": "2026-12-24T23:31:28.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/rising-grocery-prices-san-jose-families/4195616/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "The Origins of Voter Suppression in America",
-      "summary": "Historian Carol Anderson lays out the history of voting in the U.S. to understand the fight over elections today.",
-      "published": "2026-12-23T00:00:00.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/22/the-origins-of-voter-suppression-in-america/"
+      "outlet": "NBC Bay Area",
+      "title": "Caught on camera: Caltrain rider reports Anti-Asian harassment after deadly NY attack",
+      "summary": "Two weeks after the deadly subway beating of Chinese immigrant and chef Jacky Liang in New York sparked outrage nationwide, a San Francisco man says he was physically and verbally attacked while riding public transit in the Bay Area. Oliver Shao said he was heading home to San Francisco from Mountain View shortly after 7 p.m. on Dec. 10 when a woman approached him aboard a Caltrain train. “I remem",
+      "published": "2026-12-24T09:47:36.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/caltrain-rider-anti-asian-harassment/4195414/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "How Much Should You Drink During the Holidays? How Experts Think About Moderation",
-      "summary": "You don’t need to stop drinking alcohol completely for your body to feel the benefits of cutting back. Health experts shared strategies to reduce drinking during the holidays and what to know about the buzz surrounding GLP-1 drugs and their reported effects on alcohol cravings.",
-      "published": "2026-12-22T20:30:00.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/22/how-much-should-you-drink-during-the-holidays-how-experts-think-about-moderation/"
+      "outlet": "NBC Bay Area",
+      "title": "San Francisco prepares for king tides and storms arriving on Christmas Eve",
+      "summary": "Crews in San Francisco have been preparing for the combination of king tides and storms expected to arrive Thursday. There are a few spots that are prone to flooding across the city. The stretch of Folsom Street, between 17th and 18th streets, is one of them. City crews have already pre-positioned some flood barriers, and there is a SFPUC worker, who is on site 24 hours a day, to assemble them or ",
+      "published": "2026-12-24T18:24:31.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/sf-king-tides-storms-christmas-eve/4195541/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "How Much Does a One-Day Lift Ticket in Tahoe Cost Right Now? We Ranked Them By Price",
-      "summary": "Even if you didn’t get a season ski pass, you can still hit the slopes during the holidays. Here are the cheapest lift tickets currently available.",
-      "published": "2026-12-22T19:00:00.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/22/lift-tickets-tahoe-day-pass-palisades-soda-springs-donner-ski-ranch-sierra-sugar-bowl/"
+      "outlet": "NBC Bay Area",
+      "title": "East Bay nonprofit “rescues” food as more families struggle with hunger",
+      "summary": "As grocery costs and cuts to federal food assistance strain household budgets, White Pony Express is connecting surplus fresh food with Contra Costa County residents in need. Leann Matthews is spending her Christmas Eve sorting through food that might otherwise end up in the trash but instead will help feed some of Contra Costa County’s most vulnerable residents, including herself. Like many Ameri",
+      "published": "2026-12-24T17:33:37.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/nonprofit-rescues-food-families-struggle-hunger/4195525/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "‘Americans Don’t Want This:’ National Park Service Reorganization Ruffles Advocates",
-      "summary": "Under a new ‘hub-and-spoke’ model, larger parks will have more say over their neighbors.",
-      "published": "2026-12-22T18:07:43.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/22/americans-dont-want-this-national-park-service-reorganization-ruffles-advocates/"
+      "outlet": "NBC Bay Area",
+      "title": "San Jose eatery keeps the tradition of Christmas tamales alive",
+      "summary": "One of the treasures of the holidays is tradition, and for millions of families, Christmas Eve would not be Christmas Eve without one important tradition: Tamales. It’s a practice that dates back centuries and often includes a side-tradition of waiting in long lines to get your holidays treats. San Jose’s Tamale Factory, a popular eatery, has been going nonstop for days. “This week we’re probably ",
+      "published": "2026-12-24T17:24:55.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/christmas-tamale-tradition-alive-sj/4195508/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "Three Spots in Northern California to See Elephant Seals Giving Birth Right Now",
-      "summary": "There are three main beaches where you can watch the elephant seals for the next month.",
-      "published": "2026-12-22T17:00:00.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/22/three-spots-in-northern-california-to-see-elephant-seals-giving-birth-right-now/"
+      "outlet": "NBC Bay Area",
+      "title": "TIME names Hwy. 1 one of the world's greatest places",
+      "summary": "TIME Magazine has named Highway 1 as one of the world’s greatest places of 2026. The 650-mile stretch from Dana Point to Orange County offers breathtaking views, oceanfront lodging, restaurants, wine tasting, unique shops, historic lighthouses, and state parks. It also links some of the state’s most iconic landmarks, from Carmel-By-The-Sea to Hearst Castle.",
+      "published": "2026-12-24T21:23:16.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/time-hwy-1-world-greatest-places/4195547/"
     },
     {
       "tier": "Regional",
-      "outlet": "KQED",
-      "title": "This Sonoma County Volunteer Network is Acting Fast After ICE Detentions",
-      "summary": "For North Bay Rapid Response, once a person is taken by ICE, a sort of community countdown clock begins.",
-      "published": "2026-12-22T16:11:38.000Z",
-      "url": "https://ww2.kqed.org/news/2026/12/22/this-sonoma-county-volunteer-network-is-acting-fast-after-ice-detentions/"
+      "outlet": "NBC Bay Area",
+      "title": "North Bay organization feeds people in need",
+      "summary": "Despite the enormous wealth in the Bay Area, so many people still struggle with food insecurity. Organizations like the Redwood Empire Food Bank in Santa Rosa try to ease the struggle by regularly handing out groceries to people in need. The group’s chef also prepares meals for people while they wait in line. Joe Rosato Jr. has the full report in the video above.",
+      "published": "2026-12-24T20:49:30.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/north-bay-organization-people-in-need/4195606/"
+    },
+    {
+      "tier": "Regional",
+      "outlet": "NBC Bay Area",
+      "title": "CHP ramps up enforcement efforts in the Bay Area during the holiday season",
+      "summary": "As the holiday driving season ramps up, so are the CHP’s enforcement efforts. In the Bay Area, that effort is taking on extra significance after an officer was hit and killed by a suspected drunk driver last weekend. As holiday travel picks up, CHP is ramping up enforcement. Starting Thursday at 6 p.m., officers will saturate local freeways and target speeding and reckless driving for the next 78 ",
+      "published": "2026-12-24T17:09:59.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/chp-enforcement-efforts-holiday-season-bay-area/4195514/"
+    },
+    {
+      "tier": "Regional",
+      "outlet": "NBC Bay Area",
+      "title": "FBI warns of AI-powered scams as last-minute Christmas shoppers hit stores",
+      "summary": "The FBI said scammers, knowing that shoppers are rushed and in a giving mood for Christmas, are using AI to enhance their scams. Authorities said scammers are especially targeting online shoppers. Bay Area malls were a hot sport on Christmas Eve. For the most part, people said they were having a good time; however, this season comes with a warning. The FBI said scammers, knowing that shoppers are ",
+      "published": "2026-12-24T18:01:42.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/fbi-warns-ai-scams-last-minute-shoppers/4195513/"
+    },
+    {
+      "tier": "Regional",
+      "outlet": "NBC Bay Area",
+      "title": "Crews extinguish 2-alarm townhouse fire in San Jose",
+      "summary": "Firefighters responded to a two-alarm fire Thursday morning at a two-story townhouse in the Martial Cottle Park neighborhood. Crews responded at 9:49 a.m. to the home located in the 5400 block of Don Manrico Court, and all occupants were evacuated, the San Jose Fire Department said. The fire was extinguished in about 30 minutes with no injuries reported and no extension to adjacent units, fire off",
+      "published": "2026-12-24T12:00:26.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/crews-extinguish-2-alarm-house-fire-in-san-jose/4195457/"
+    },
+    {
+      "tier": "Regional",
+      "outlet": "NBC Bay Area",
+      "title": "Boy allegedly speeding in stolen car dies after crash in San Jose",
+      "summary": "A boy allegedly speeding in a stolen car was killed in San Jose when the vehicle he was driving collided with a parked car, police said Wednesday. On Monday just after 10 a.m., officers responded to a solo vehicle crash in the area of Garden Avenue and Lewis Road. According to investigators, the boy was driving a Kia sedan that had been reported stolen earlier that day. The Kia was going southboun",
+      "published": "2026-12-24T10:02:13.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/san-jose-stolen-car-crash-boy-dies/4195431/"
     },
     {
       "tier": "Regional",
@@ -521,6 +489,14 @@
       "summary": "Pacifica made it through Wednesday without additional damage, but the danger of flooding could be higher Thursday. Volunteers from across the Bay Area have helped residents on flood-prone streets stack sandbags around their homes, building significant barriers. The city also built a 6-foot-high berm that stretches 1,000 feet along Beach Boulevard, in front of City Hall, at the foot of the municipa",
       "published": "2026-12-24T07:17:17.000Z",
       "url": "https://www.nbcbayarea.com/news/local/pacifica-peak-king-tides-christmas/4195374/"
+    },
+    {
+      "tier": "Regional",
+      "outlet": "NBC Bay Area",
+      "title": "Second man charged in death of CHP Officer Karson Wheeler to appear in court",
+      "summary": "The second man charged in the death of California Highway Patrol Officer Karson Wheeler is expected to appear before a judge Thursday morning in Martinez. In an emotional moment for Wheeler’s family and colleagues, officers on Wednesday escorted the body of the 23-year-old officer from the coroner’s office in Martinez to a funeral home in Lodi, near his hometown of Galt. Wheeler was killed early S",
+      "published": "2026-12-24T07:35:47.000Z",
+      "url": "https://www.nbcbayarea.com/news/local/chp-officer-karson-wheeler-death-second-suspect-court/4195381/"
     },
     {
       "tier": "Regional",
@@ -557,26 +533,10 @@
     {
       "tier": "Regional",
       "outlet": "NBC Bay Area",
-      "title": "Pacifica builds 1,000-foot berm, deploys flood barriers ahead of king tides",
-      "summary": "Residents, business owners and city crews in Pacifica worked through Wednesday to protect homes and storefronts ahead of expected king tides. Along Beach Boulevard, crews constructed a 1,000-foot-long berm and placed boulders along other sections of the roadway to help contain incoming waves. City leaders said the berm is intended to protect nearby neighborhoods through the winter. “It was constru",
-      "published": "2026-12-23T00:50:26.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/pacifica-king-tides-1000-foot-berm-flood-barriers-beach-boulevard/4194909/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
       "title": "$25M SuperLotto Plus ticket sold in Daly City",
       "summary": "A lucky lottery player in Daly City just hit a $25 million jackpot on a SuperLotto Plus ticket on Wednesday’s draw, according to the California Lottery. The lottery said the winning ticket was sold at the ARCO gas station at 295 Washington St. According to the lottery, the winning numbers were 9, 19, 21, 32, 33 with a mega number of 3. The odds of matching all five numbers and the Mega number were",
       "published": "2026-12-23T22:10:45.000Z",
       "url": "https://www.nbcbayarea.com/news/local/winning-lottery-ticket-sold-daly-city/4195299/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Prolonged rain, wind, possible flooding expected in the Bay Area over the holidays",
-      "summary": "The National Weather Service is advising Bay Area residents to brace for a prolonged period of rain over the holidays as an atmospheric river rolls through the region starting Monday. The first round of rain is expected to hit on Christmas Eve and then another is expected on Saturday. Those storms “are priming us for the next, longer duration rain event that’s going to start Monday the 28th throug",
-      "published": "2026-12-23T15:12:57.000Z",
-      "url": "https://www.nbcbayarea.com/weather/bay-area-weather-prolonged-rain-wind-possible-flooding/4195157/"
     },
     {
       "tier": "Regional",
@@ -620,147 +580,75 @@
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Man accused of pointing gun at anti-ICE protesters in Pittsburg faces charges",
-      "summary": "A 79-year-old Pittsburg man who allegedly pointed a handgun at protesters in November was charged Tuesday with three misdemeanor firearm offenses. Frederick Lasier Kennerley was charged with two counts of drawing or exhibiting a concealable firearm in a public place and one count of failure to register a handgun he brought to California when he moved to the state in 2025, the Contra Costa County D",
-      "published": "2026-12-23T11:28:02.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/man-charged-gun-anti-ice-protesters-pittsburg/4195071/"
+      "outlet": "Local News Matters",
+      "title": "9 dead doves, 2 arrests: Deputies bust suspected illegal bird hunt near Santa Rosa",
+      "summary": "Deputies with the Sonoma County Sheriff&#8217;s Office arrested Santa Rosa, Calif., residents Rosendo Hernandez-Lopez, 23, and Jorge Lopez-Orozco, 28, on Wednesday, Dec. 23, 2026, on suspicion of hunting and firing a gun within 150 feet of an inhabited dwelling or public road, hunting birds without a license, being in possession of illegal game, and conspiracy. Lopez-Orozco was found to have an ou",
+      "published": "2026-12-25T11:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/25/santa-rosa-illegal-bird-hunting-arrests/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Basketball players at San Ramon high school challenge suspension",
-      "summary": "Nine East Bay high school basketball players are taking their fight to get back on the court to a judge. Dougherty Valley High School players filed a petition in Contra Costa County Superior Court this week, challenging the district’s suspension of the entire team. The San Ramon Valley Unified School District suspended the team while it investigates allegations of hazing and abuse involving last y",
-      "published": "2026-12-23T11:45:08.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/dougherty-valley-high-school-basketball-suspension-challenge/4195069/"
+      "outlet": "Local News Matters",
+      "title": "Damaged Noyo Beach parking lot won’t get $561,000 from FEMA",
+      "summary": "The Noyo Beach parking lot sits between the North Jetty and the Noyo River Bridge at Noyo Harbor in Fort Bragg, Calif., on Wednesday, Sept. 30, 2026. November storms worsened damage to the Noyo Harbor/Noyo Beach parking lot, particularly the section extending toward the North Jetty and the Federal Emergency Management Agency has turned down the Noyo Harbor District&#8217;s final appeal for $561,00",
+      "published": "2026-12-25T05:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/noyo-beach-parking-lot-fema-funding-denied/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Holiday travel rush underway at Bay Area airports",
-      "summary": "The holiday travel rush is underway as a record number of Americans are expected to travel during the Christmas and New Year’s holidays. No major delays or cancellations were reported at San Francisco International Airport as of Wednesday midday. NBC Bay Area’s Bob Redell spoke with passengers at Oakland San Francisco Bay Airport who were hoping to reach their destinations in time for Christmas.",
-      "published": "2026-12-23T12:01:14.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/holiday-travel-rush-airports/4195101/"
+      "outlet": "Local News Matters",
+      "title": "Human composting gains ground: California will allow alternative to burial starting Jan. 1",
+      "summary": "A container of compost produced from human remains is shown at Recompose, a company that composts human remains into soil in Kent, Wash., on Sept. 15, 2021. (Ted S. Warren/AP Photo) \" data-image-caption=\" A container of compost produced from human remains is shown at Recompose, a company that composts human remains into soil in Kent, Wash., on Sept. 15, 2021. (Ted S. Warren/AP Photo) \" data-large-",
+      "published": "2026-12-25T00:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/human-composting-gains-ground-california-will-allow-alternative-to-burial-starting-jan-1/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Pacifica sees calm seas but flood concerns remain as king tides continue",
-      "summary": "The ocean remained exceptionally calm along Pacifica’s coastline Wednesday morning despite concerns over king tides and powerful waves. Waves rarely splashed over the seawall and onto the promenade along Beach Boulevard, a stark contrast to the conditions seen about a month ago. Waves exceeding 20 feet caused extensive damage across Pacifica in November, including to the municipal pier, seawall an",
-      "published": "2026-12-23T11:37:45.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/pacifica-flood-concerns-king-tides/4195078/"
+      "outlet": "Local News Matters",
+      "title": "An unlikely friendship between a basketball player and single mother forms at Stanford’s food pantry",
+      "summary": "Stanford men&#8217;s basketball player Aidan Cammann, center, talks to Senior Associate Vice Provost and Dean of Students Mona Hicks, right, and student Carla Galaise, react in the university food pantry on Monday, Nov. 30th, 2026 in Stanford, Calif. (AP Photo/Janie McCauley) \" data-large-file=\"https://i0.wp.com/localnewsmatters.org/wp-content/uploads/2026/12/LNM-AP-20261224-STANFORDFRIENDSHIP-03-",
+      "published": "2026-12-24T22:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/stanford-food-pantry-basketball-player-single-mother-friendship/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Thao verdict brings vows to challenge it, praise from former mayoral opponent",
-      "summary": "The bribery and influence-peddling conviction of former Oakland Mayor Sheng Thao and others on Tuesday prompted vows to challenge the verdict and brought praise from a former mayoral candidate Thao defeated. Thao’s co-conspirators in the case — her former romantic partner Andre Jones and businessman David Duong and his son, Andy — were also found guilty of several charges including bribery and fra",
-      "published": "2026-12-23T09:43:15.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/sheng-thao-corruption-trial-verdict-reaction/4195018/"
+      "outlet": "Local News Matters",
+      "title": "Review: SF Playhouse revives the rock musical ‘Rent’ for the holidays",
+      "summary": "Matt Skinner, center, is pictured with the cast of San Francisco Playhouse&#8217;s &#8220;Rent,&#8221; which runs through Feb. 6, 2027. (Jessica Palopoli via Bay City News) \" data-large-file=\"https://i0.wp.com/localnewsmatters.org/wp-content/uploads/2026/12/BCN-20261224-RENT-01.jpg?fit=780%2C520&ssl=1\" /> Rock musicals come and go, but “Rent,” now onstage at San Francisco Playhouse, survives, pack",
+      "published": "2026-12-24T21:07:54.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/review-sf-playhouse-revives-the-rock-musical-rent-for-the-holidays/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Clint Eastwood fell in love with golf and Pebble Beach and they loved him back",
-      "summary": "Clint Eastwood did his Army basic training at Fort Ord along the Monterey Peninsula in California. He once recalled going into Carmel during a day off and telling himself, “If I ever had a buck, I’m going to live here.” Eastwood did so much more. He splurged on a round at Pebble Beach when a friend returned home from Korea. He attended the Bing Crosby National Pro-Am and eventually was invited to ",
-      "published": "2026-12-23T09:27:30.000Z",
-      "url": "https://www.nbcbayarea.com/news/california/clint-eastwood-golf-pebble-beach/4194885/"
+      "outlet": "Local News Matters",
+      "title": "My mother’s daughter, after all: The enduring gift of finding joy in every celebration",
+      "summary": "Author Sweta Vikram’s mother, left, and Vikram with her father, right, are pictured in family photographs. Although Vikram has long identified with her father, she reflects this holiday season on an unexpected inheritance from her mother: a capacity for finding joy in celebrations that transcend cultural and religious boundaries. (Photos courtesy of Sweta Vikram; composite by India Currents) \" dat",
+      "published": "2026-12-24T20:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/my-mothers-daughter-after-all-the-enduring-gift-of-finding-joy-in-every-celebration/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Oakland rapper teams up with psychedelic church for holiday toy drive",
-      "summary": "Oakland rapper Mistah F.A.B is giving back to the community with his 22nd annual Toys for Joy giveaway. Toys were collected at the East Bay’s Church of Ambrosia, which describes itself as a nondenominational interfaith religious organization that views psychedelic drugs as sacred sacraments. The church said members can exchange new, unwrapped toys for cannabis, magic mushrooms and other psychedeli",
-      "published": "2026-12-23T10:52:10.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/oakland-mistah-fab-church-of-ambrosia-holiday-toy-drive/4195019/"
+      "outlet": "Local News Matters",
+      "title": "Waymo faces $2.5M penalty for allegedly giving rides to unaccompanied minors",
+      "summary": "A Waymo autonomous vehicle travels down Mission Street in San Francisco, Calif., on Friday, Nov. 14, 2025. (Andres Jimenez Larios/Bay City News) \" data-image-caption=\" A Waymo autonomous vehicle travels down Mission Street in San Francisco, Calif., on Friday, Nov. 14, 2025. (Andres Jimenez Larios/Bay City News) \" data-large-file=\"https://i0.wp.com/localnewsmatters.org/wp-content/uploads/2026/04/LN",
+      "published": "2026-12-24T19:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/waymo-unaccompanied-minors-proposed-penalty/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Apartment complex fire in San Leandro injures 1, displaces 12",
-      "summary": "A dozen people were displaced by a fire at an apartment complex in San Leandro early Wednesday morning, according to Alameda County fire officials. Around 5 a.m., crews responded to the fire at the Mission Bell Apartments at 112 Garcia Ave. The flames were knocked down in approximately 15 minutes after they arrived, the Alameda County Fire Department said on social media. A person was sent to a ho",
-      "published": "2026-12-23T10:26:59.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/apartment-complex-fire-san-leandro/4195043/"
+      "outlet": "Local News Matters",
+      "title": "Man arrested, faces possible felony charges in Santa Cruz County’s October Buckhorn Fire",
+      "summary": "A Cal Fire firefighter manages vegetation following the Buckhorn Fire in Santa Cruz County, Calif., that started on Tuesday, Oct. 20, 2026. A man was arrested on Monday, Dec. 14, 2026, on allegations of recklessly causing a fire and other charges. (Cal Fire via Bay City News) \" data-image-caption=\" A Cal Fire firefighter manages vegetation following the Buckhorn Fire in Santa Cruz County that star",
+      "published": "2026-12-24T18:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/man-arrested-faces-possible-felony-charges-in-santa-cruz-countys-october-buckhorn-fire/"
     },
     {
       "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Superintendent remembers Oakland Tech grad Clint Eastwood",
-      "summary": "Clint Eastwood, the iconic actor, director and former mayor of Carmel-by-the-Sea, has died. Eastwood’s publicist confirmed Tuesday in a statement to media that he died of natural causes at the age of 96 at his ranch in Carmel. Known originally as an actor in movies like the Westerns of Sergio Leone and the San Francisco-set “Dirty Harry” franchise, Eastwood won four Academy Awards for directing an",
-      "published": "2026-12-23T09:56:41.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/clint-eastwood-oakland-tech/4195025/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Former Oakland Mayor Sheng Thao, 3 co-defendants found guilty in federal corruption trial",
-      "summary": "A federal jury found former Oakland Mayor Sheng Thao and three co-defendants guilty Tuesday on nearly all charges in a closely watched corruption trial, capping a two-month proceeding and 12 days of deliberations. Around 4:30 p.m., hours after the defendants arrived at the federal courthouse in Oakland, the 12-member jury returned guilty verdicts on charges stemming from what prosecutors described",
-      "published": "2026-12-23T00:32:45.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/former-oakland-mayor-sheng-thao-guilty-federal-corruption-trial/4194908/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Months-long smash-and-grab robbery spree leads to 2 arrests in San Jose",
-      "summary": "San Jose police arrested two men last week for allegedly using stolen vehicles to conduct a series of smash-and-grab burglaries over a period of at least four months. On Dec. 14, officers arrested 19-year-old Nigel Henderson in Oakland and 27-year-old Carlos Palafox in Daly City on suspicion of burglary. The pair are suspected of using a stolen vehicle to break into a beauty supply store in the 53",
-      "published": "2026-12-23T08:12:41.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/san-jose-smash-and-grab-arrests/4194982/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Pair of overnight earthquakes strike near San Ramon",
-      "summary": "A 3.4-magnitude earthquake occurred near San Ramon early Wednesday morning, an hour after another tremor jolted Contra Costa County, according to the U.S. Geological Survey. The latest temblor was recorded at 2 a.m., nearly 2 miles northeast of San Ramon near the Crow Canyon Country Club, on the Mount Diablo Thrust Fault, the USGS said in a preliminary report. The depth was logged at 9 km or aroun",
-      "published": "2026-12-23T07:31:54.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/pair-of-overnight-earthquakes-strike-near-san-ramon/4194971/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Guilty verdicts in Sheng Thao corruption case",
-      "summary": "Verdicts were reached Tuesday in former Oakland Mayor Sheng Thao ‘s public corruption trial. Jurors delivered mostly guilty verdicts against Thao, her former partner Andre Jones, and Oakland businessmen Andy and David Duong. The four faced charges of bribery, conspiracy and fraud. Prosecutors alleged Thao and Jones conspired with the Duongs, exchanging cash and campaign support for political favor",
-      "published": "2026-12-22T16:32:16.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/sheng-thao-corruption-trial-oakland-verdicts/4185127/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Man shot on I-580 in Pleasanton dies at hospital",
-      "summary": "A man who was shot on Interstate 580 in Pleasanton on Monday afternoon has died, according to the California Highway Patrol. At about 2:45 p.m., CHP officers responded to reports of a possible freeway shooting on eastbound I-580, west of Hopyard Road, in Pleasanton. When they got to the scene, officers found the victim, who was unresponsive and the sole occupant of the vehicle, and provided medica",
-      "published": "2026-12-22T16:20:32.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/deadly-shooting-580-pleasanton/4194727/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Bay Area teen builds AI device to warn beachgoers of deadly sneaker waves",
-      "summary": "With the expected return of king tides bringing an increased risk of deadly sneaker waves — sudden, powerful swells capable of dragging people out to sea — a Bay Area teenager has developed a new device aimed at improving coastal safety. Roshan Saxena, a 17-year-old student at Monta Vista High School in Cupertino, created Shoresense, a system equipped with a camera and a small computer that uses a",
-      "published": "2026-12-23T01:02:41.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/bay-area-teen-ai-sneaker-wave-warning-device-shoresense-half-moon-bay/4194691/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Next-generation Tesla Roadster goes on display in San Jose ahead of 2028 production",
-      "summary": "Prospective buyers and curious onlookers got a first look Tuesday at what could be the space-age future of the auto market as Tesla showcased its next-generation Roadster at its Santana Row showroom. First teased a decade ago, the sports car drew a crowd on its first day on display. The vehicle, expected to cost upward of $200,000, made a splashy debut in October, when it appeared to use rocket bo",
-      "published": "2026-12-23T00:17:08.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/tesla-roadster-san-jose-santana-row-display-2028-production/4194689/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "U.S. measles rate hits 35-year high as CDC issues holiday travel warning",
-      "summary": "The United States is experiencing its highest rate of measles infections in 35 years, prompting a new warning from the Centers for Disease Control and Prevention ahead of a busy week of holiday travel. Health officials are concerned that heavy travel crowds could accelerate exposure to the virus. According to the CDC, nearly every state — including California — has now reported infections. For dec",
-      "published": "2026-12-22T17:23:31.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/us-measles-outbreak-35-year-high-cdc-holiday-travel-warning/4194690/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "NBC Bay Area",
-      "title": "Fire destroys East Bay family's home, leaves dog dead",
-      "summary": "An East Bay family’s home was destroyed and their dog died in a fire a week before Christmas. The house fire in Hercules broke out Friday night. The family – a young couple, their children and a grandmother – wasn’t home at the time, but their dog Kato was. He did not survive. “Our youngest daughter’s birthday is on the 29th, so we’ve got Christmas and her birthday to follow and no home to celebra",
-      "published": "2026-12-22T16:01:17.000Z",
-      "url": "https://www.nbcbayarea.com/news/local/fire-destroys-east-bay-family-home/4194674/"
+      "outlet": "Local News Matters",
+      "title": "Thao verdict emboldens recall coalition’s calls for accountability in Oakland politics",
+      "summary": "Edward Escobar, founder of the Coalition of Community Engagement, speaks at a press conference held to welcome the guilty verdict in the corruption trial involving former Oakland mayor Sheng Thao in Oakland, Calif., on Wednesday, Dec. 23, 2026. (Tanay Gokhale/Bay City News) \" data-image-caption=\" Edward Escobar, founder of the Coalition for Community Engagement, speaks outside the federal courthou",
+      "published": "2026-12-24T17:00:00.000Z",
+      "url": "https://localnewsmatters.org/2026/12/24/thao-verdict-emboldens-recall-coalitions-calls-for-accountability-in-oakland-politics/"
     },
     {
       "tier": "Regional",
@@ -771,81 +659,9 @@
       "url": "https://localnewsmatters.org/2026/12/24/point-arena-cove-closures-king-tides/"
     },
     {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "SF garbage truck driver convicted of hit-and-run after running over sleeping man’s leg",
-      "summary": "A Recology waste management truck empties a bin on the side of the road in Inverness, Calif., on Tuesday, March 10, 2026. The Marin County Board of Supervisors will consider a proposed 9% rate increase for waste collection services in West Marin. (George Alfaro/Bay City News) \" data-image-caption=\" FILE: A Recology waste management truck empties a bin in Inverness, Calif., on March 10, 2026. In Sa",
-      "published": "2026-12-24T13:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/24/san-francisco-garbage-truck-hit-and-run-conviction/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "Prolonged period of rain, wind, possible flooding expected over the holidays",
-      "summary": "Wind damages pedestrians’ umbrellas by the strong winds in Berkeley, Calif. on Jan. 4, 2023 as an atmospheric river hits California. (Isaac Ceja/Bay City News) \" data-image-caption=\" FILE: Strong winds damage pedestrians’ umbrellas during an atmospheric river in Berkeley, Calif., on Jan. 4, 2023. Bay Area residents are being warned of an extended period of rain over the holidays, with strong winds",
-      "published": "2026-12-24T09:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/24/bay-area-atmospheric-river-holiday-rain/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "Two drivers charged in death of CHP officer struck while assisting motorist on Highway 4",
-      "summary": "California Highway Patrol Officer Karson Wheeler, 23, was killed in the line of duty on Sun. Dec. 20, 2026, by an alleged drunk driver in Pittsburg, Calif. Wheeler was checking on a disabled vehicle blocking a lane of state Highway 4, near Railroad Avenue, when he was struck. The driver was later arrested. (California Highway Patrol via Bay City News) \" data-image-caption=\" California Highway Patr",
-      "published": "2026-12-24T01:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/23/two-drivers-charged-in-death-of-chp-officer-struck-while-assisting-motorist-on-highway-4/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "He made our day: Clint Eastwood leaves a legacy that extends far beyond Dirty Harry",
-      "summary": "Clint Eastwood, the San Francisco-born actor and Oscar-winning director whose career spanned seven decades, has died at age 96. From his early days as a television cowboy on “Rawhide” to his acclaimed work behind the camera on films such as “Unforgiven” and “Million Dollar Baby,” Eastwood left an enduring imprint on American cinema. (AP Photo/Victoria Will) \" data-image-caption=\" Clint Eastwood, t",
-      "published": "2026-12-24T00:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/23/he-made-our-day-clint-eastwood-leaves-a-legacy-that-extends-far-beyond-dirty-harry/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "Best Bets: St Francis Sugar Castle, Christmas in the Park, Marin Holiday Lights, Alvon Johnson, Chuck Prophet",
-      "summary": "The 12-foot-tall Sugar Castle is once again on display for free at the Westin St. Francis Hotel in Union Square through Jan. 2, 2027. (Westin St. Francis via Bay City News) \" data-large-file=\"https://i0.wp.com/localnewsmatters.org/wp-content/uploads/2026/12/BCN-20261223-CASTLE-01.jpg?fit=780%2C585&ssl=1\" /> Freebie(s) of the week: Christmas is just about here, but many of us still are running arou",
-      "published": "2026-12-23T23:03:35.000Z",
-      "url": "https://localnewsmatters.org/2026/12/23/best-bets-st-francis-sugar-castle-christmas-in-the-park-marin-holiday-lights-alvon-johnson-chuck-prophet/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "A by-the-numbers look at California’s economy at the end of the Newsom era",
-      "summary": "A clothing store in the San Ysidro neighborhood of San Diego on April 16, 2024. (Adriana Heldiz/CalMatters) \" data-large-file=\"https://i0.wp.com/localnewsmatters.org/wp-content/uploads/2026/12/LNM-20261222-NEWSOMECONOMY-01.webp?fit=780%2C519&ssl=1\" /> By some common economic indicators, Gov. Gavin Newsom is leaving California better off than when he took the helm in January 2019. It has the fourth",
-      "published": "2026-12-23T22:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/23/newsom-california-economic-record/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "Pittsburg man, 79, charged with brandishing gun at ICE protesters during November rally",
-      "summary": "Seal for the District Attorney&#8217;s office of Contra Costa County \" data-image-caption=\"\" data-large-file=\"https://i0.wp.com/localnewsmatters.org/wp-content/uploads/2022/03/BCN-20220330-CONTRACOSTACOUNTYDA-LOGO-01.jpg?fit=780%2C548&ssl=1\" /> A 79-year-old Pittsburg man who allegedly pointed a handgun at protesters in November was charged Tuesday with three misdemeanor firearm offenses. Frederic",
-      "published": "2026-12-23T21:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/23/pittsburg-man-79-charged-with-brandishing-gun-at-ice-protesters-during-november-rally/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "Native writer with Mendocino roots earns national award for exploring cultural erasure",
-      "summary": "Petala Ironcloud was announced as one of 15 national recipients of the 2026 LIFT Award from the Native Arts and Cultures Foundation. Ironcloud was awarded for their ongoing project called Fire Island Son, a novel and companion documentary photography series centered on the last Unkechaug family living on Fire Island, N.Y. The novel is a murder mystery with a trans Unkechaug protagonist. (Petala Ir",
-      "published": "2026-12-23T20:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/23/native-writer-with-mendocino-roots-earns-national-award-for-exploring-cultural-erasure/"
-    },
-    {
-      "tier": "Regional",
-      "outlet": "Local News Matters",
-      "title": "The 1964 Christmas flood in Mendocino County, 62 years later",
-      "summary": "Four people look over a washout on State Route 208 west of Leggett, Calif., after the December 1964 flood. (California Division of Highways via Bay City News) \" data-large-file=\"https://i0.wp.com/localnewsmatters.org/wp-content/uploads/2026/12/BCN-20261214-MENDOFLOOD-01.webp?fit=780%2C615&ssl=1\" /> On Monday, Dec. 21, 1964, 10.75 inches of rain fell on Laytonville. On Tuesday, Dec. 22, another 11.",
-      "published": "2026-12-23T19:00:00.000Z",
-      "url": "https://localnewsmatters.org/2026/12/23/1964-christmas-flood-mendocino-county/"
-    },
-    {
       "tier": "State",
       "outlet": "CalMatters",
-      "title": "Kelp forests off San Diego coast perish in seas warmed by El Niño: “It’s as if you clear cut a rainforest.”",
+      "title": "Kelp forests off San Diego coast perish in seas warmed by El Niño: ‘It’s as if you clear cut a rainforest’",
       "summary": "Kelp forests have died off, along with sea urchins, seastars and abalone, in a “generational disaster” for marine life off the San Diego coast.",
       "published": "2026-12-24T13:00:00.000Z",
       "url": "https://calmatters.org/environment/2026/12/kelp-forest-san-diego-die-off/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
@@ -900,35 +716,11 @@
     },
     {
       "tier": "State",
-      "outlet": "CalMatters",
-      "title": "San Diego se prepara para mareas récord mientras El Niño causa estragos en la costa",
-      "summary": "Las casas situadas en lo alto de los acantilados, las vías férreas costeras y las carreteras junto al mar están en peligro, ya que las mareas récord y las olas feroces azotan algunas de las propiedades más valiosas de California.",
-      "published": "2026-12-23T14:02:01.000Z",
-      "url": "https://calmatters.org/calmatters-en-espanol/2026/12/san-diego-mareas-record-el-nino/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
-    },
-    {
-      "tier": "State",
-      "outlet": "CalMatters",
-      "title": "Newsom says CA’s economy and budget are better than you give him credit for",
-      "summary": "First up, we have a little breaking news. A California lawmaker is calling for oversight hearings on the state’s failure to report how it uses artificial intelligence. The news follows CalMatters’ reporting on shortcomings in an annual AI disclosure that’s required by law. This is our last regular issue of 2026, and we’ll return to […]",
-      "published": "2026-12-23T14:00:00.000Z",
-      "url": "https://calmatters.org/newsletter/newsom-economy-final-weeks/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
-    },
-    {
-      "tier": "State",
-      "outlet": "CalMatters",
-      "title": "Un juez de inmigración despedido revisó su último caso. Esto es lo que descubrió",
-      "summary": "Jeremiah Johnson figura entre los 135 jueces de inmigración que han sido despedidos desde el inicio del segundo mandato del presidente Trump. Viajó a Centroamérica para informarse sobre su último caso.",
-      "published": "2026-12-23T13:57:10.000Z",
-      "url": "https://calmatters.org/calmatters-en-espanol/2026/12/juez-de-inmigracion-despedido-ultimo-caso/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
-    },
-    {
-      "tier": "State",
       "outlet": "LAist",
-      "title": "Students say Pasadena City College's nursing program is failing them",
-      "summary": "The school is under pressure to fix compliance issues in its nursing program, or risk being shut down. School administrators say they are working to make fixes.",
-      "published": "2026-12-24T13:00:00.000Z",
-      "url": "https://laist.com/news/education/pasadena-city-college-nursing-program-students-say-failing-them"
+      "title": "Ready to take down your live Christmas tree soon? Here’s how to recycle it",
+      "summary": "For such a simple thing, you’d be surprised at how much the deadlines and rules vary for L.A. and Orange counties.",
+      "published": "2026-12-24T21:34:07.000Z",
+      "url": "https://laist.com/news/climate-environment/los-angeles-orange-county-christmas-tree-disposal-recycling-guide"
     },
     {
       "tier": "State",
@@ -941,10 +733,18 @@
     {
       "tier": "State",
       "outlet": "LAist",
-      "title": "New loan program aims to help Altadena fire survivors as temporary housing funds dry out",
-      "summary": "The Breathing Room program will support low- and moderate-income households rebuilding with zero-interest loans of $100,000.",
-      "published": "2026-12-23T13:00:00.000Z",
-      "url": "https://laist.com/news/climate-environment/loan-program-altadena-fire-survivors"
+      "title": "Students say Pasadena City College's nursing program is failing them",
+      "summary": "The school is under pressure to fix compliance issues in its nursing program, or risk being shut down. School administrators say they are working to make fixes.",
+      "published": "2026-12-24T13:00:00.000Z",
+      "url": "https://laist.com/news/education/pasadena-city-college-nursing-program-students-say-failing-them"
+    },
+    {
+      "tier": "State",
+      "outlet": "LAist",
+      "title": "Some classic cars no longer need smog checks under a new California law. Thank Jay Leno",
+      "summary": "Under a new law, signed in September and known as “Jay Leno’s Law,” qualifying collector cars from 1976-1985 model years will begin aging out of smog checks in 2028.",
+      "published": "2026-12-24T21:30:00.000Z",
+      "url": "https://laist.com/news/transportation/some-classic-cars-no-longer-need-smog-checks-under-a-new-california-law-thank-jay-leno"
     },
     {
       "tier": "State",
@@ -957,10 +757,18 @@
     {
       "tier": "State",
       "outlet": "LAist",
-      "title": "Calling all candidates! Filing period for LA neighborhood councils is open",
-      "summary": "The city will hold rolling elections for neighborhood councils over the next six months.",
-      "published": "2026-12-24T00:27:30.000Z",
-      "url": "https://laist.com/news/politics/calling-all-candidates-filing-period-for-la-neighborhood-councils-is-open"
+      "title": "How Coca-Cola helped develop the modern image of Santa Claus",
+      "summary": "Few of us have spotted Santa Claus in person — the real one, that is — but we know exactly what he looks like. For that, thank the Coca-Cola Co.",
+      "published": "2026-12-24T18:00:00.000Z",
+      "url": "https://laist.com/news/food/how-coca-cola-helped-develop-the-modern-image-of-santa-claus"
+    },
+    {
+      "tier": "State",
+      "outlet": "LAist",
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy.",
+      "published": "2026-12-24T19:30:00.000Z",
+      "url": "https://laist.com/news/climate-environment/spacex-launches-1-million-ai-data-centers-change-night-sky"
     },
     {
       "tier": "State",
@@ -973,74 +781,42 @@
     {
       "tier": "State",
       "outlet": "LAist",
-      "title": "How to watch the last supermoon of the year",
-      "summary": "The last supermoon of the year will soon shine in December skies. When a full moon is closer to Earth in its orbit, a so-called supermoon happens.",
-      "published": "2026-12-23T16:29:26.000Z",
-      "url": "https://laist.com/news/climate-environment/how-to-watch-the-last-supermoon-of-the-year"
+      "title": "From beef tongue in Chino to pizza in Dana Point: the best things I ate in 2026",
+      "summary": "LAist food and culture writer Gab Chabran looks back on 12 months of eating and drinking across SoCal.",
+      "published": "2026-12-23T17:57:16.000Z",
+      "url": "https://laist.com/news/food/from-beef-tongue-in-chino-to-pizza-in-dana-point-the-best-things-i-ate-in-2026"
     },
     {
       "tier": "State",
       "outlet": "LAist",
-      "title": "Becerra names former LAUSD administrator as California’s first education commissioner",
-      "summary": "Governor-elect Xavier Becerra appointed Karla Estrada, a veteran educator and former Los Angeles Unified official, as California's first education commissioner.",
-      "published": "2026-12-24T00:10:13.000Z",
-      "url": "https://laist.com/news/education/becerra-names-former-lausd-administrator-as-californias-first-education-commissioner"
+      "title": "11 new California laws parents and educators should know about in 2027",
+      "summary": "New laws will curb social media addiction, address AI and electronic devices.",
+      "published": "2026-12-25T14:00:00.000Z",
+      "url": "https://laist.com/news/education/11-new-california-laws-parents-and-educators-should-know-about-in-2027"
     },
     {
       "tier": "State",
       "outlet": "LAist",
-      "title": "Best things to do around Christmas in LA and SoCal: Dec. 23-29",
-      "summary": "Scrooge! on stage, CONTRA-TIEMPO dance at the Wallis, celebrate Kwanzaa in Long Beach, Santa Monica's new Arte Museum, and more of the best things to do this holiday week.",
-      "published": "2026-12-23T13:00:00.000Z",
-      "url": "https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles"
+      "title": "California bans child marriage as new law takes effect, culminating decade-long push",
+      "summary": "Starting Jan. 1, new marriages with anyone under the age of 18 will be illegal.",
+      "published": "2026-12-24T22:30:00.000Z",
+      "url": "https://laist.com/news/criminal-justice/california-bans-child-marriage-as-new-law-takes-effect-culminating-decade-long-push"
     },
     {
       "tier": "State",
       "outlet": "LAist",
-      "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
-      "summary": "Clint Eastwood, the lean, laconic Hollywood giant has died. He was 96.",
-      "published": "2026-12-23T02:05:54.000Z",
-      "url": "https://laist.com/news/arts-and-entertainment/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96"
+      "title": "Some classic cars no longer need smog checks under a new California law. Thank Jay Leno",
+      "summary": "Under a new law, signed in September and known as “Jay Leno’s Law,” qualifying collector cars from 1976-1985 model years will begin aging out of smog checks in 2028.",
+      "published": "2026-12-24T21:30:00.000Z",
+      "url": "https://laist.com/news/transportation/some-classic-cars-no-longer-need-smog-checks-under-a-new-california-law-thank-jay-leno"
     },
     {
       "tier": "State",
       "outlet": "LAist",
-      "title": "FilmWeek: ‘Werwulf,’ ‘Artificial,’ ‘Jumanji: Open World,’ and more!",
-      "summary": "Critics Christy Lemire and Amy Nicholson review Robert Eggers’ latest horror film Werwulf starring Aaron Taylor-Johnson and Lily Rose Depp.",
-      "published": "2026-12-23T16:57:06.000Z",
-      "url": "https://laist.com/news/arts-and-entertainment/filmweek-werwulf-artificial-jumanji-open-world-and-more"
-    },
-    {
-      "tier": "State",
-      "outlet": "LAist",
-      "title": "Feature: 2026 was the year of theater revitalization",
-      "summary": "Cinema United released its 2026 Strength of Theatrical Exhibition report which showed that physical moviegoing was up in the year of 2026.",
-      "published": "2026-12-23T17:04:36.000Z",
-      "url": "https://laist.com/news/arts-and-entertainment/feature-2026-was-the-year-of-theater-revitalization"
-    },
-    {
-      "tier": "State",
-      "outlet": "LAist",
-      "title": "Calling all candidates! Filing period for LA neighborhood councils is open",
-      "summary": "The city will hold rolling elections for neighborhood councils over the next six months.",
-      "published": "2026-12-24T00:27:30.000Z",
-      "url": "https://laist.com/news/politics/calling-all-candidates-filing-period-for-la-neighborhood-councils-is-open"
-    },
-    {
-      "tier": "State",
-      "outlet": "LAist",
-      "title": "Want a say in how LA is run? Apply for one of 46 city boards and commissions",
-      "summary": "Applications are open now for seats that guide policy on everything from housing to policing in the city of Los Angeles.",
-      "published": "2026-12-23T22:50:20.000Z",
-      "url": "https://laist.com/news/politics/your-guide-to-joining-the-nithya-raman-administration"
-    },
-    {
-      "tier": "State",
-      "outlet": "LAist",
-      "title": "Long Beach opens complaint portal to report city employees who violate its sanctuary city law",
-      "summary": "City employees who help immigration agents can face discipline. Residents can now report conduct they believe violates the city’s Values Act.",
-      "published": "2026-12-23T20:00:00.000Z",
-      "url": "https://laist.com/news/politics/long-beach-opens-complaint-portal-to-report-city-employees-who-violate-its-sanctuary-city-law"
+      "title": "11 new California laws parents and educators should know about in 2027",
+      "summary": "New laws will curb social media addiction, address AI and electronic devices.",
+      "published": "2026-12-25T14:00:00.000Z",
+      "url": "https://laist.com/news/education/11-new-california-laws-parents-and-educators-should-know-about-in-2027"
     },
     {
       "tier": "State",
@@ -1059,18 +835,66 @@
       "url": "https://laist.com/news/education/pasadena-city-college-nursing-program-students-say-failing-them"
     },
     {
-      "tier": "State",
-      "outlet": "LAist",
-      "title": "Becerra names former LAUSD administrator as California’s first education commissioner",
-      "summary": "Governor-elect Xavier Becerra appointed Karla Estrada, a veteran educator and former Los Angeles Unified official, as California's first education commissioner.",
-      "published": "2026-12-24T00:10:13.000Z",
-      "url": "https://laist.com/news/education/becerra-names-former-lausd-administrator-as-californias-first-education-commissioner"
+      "tier": "National",
+      "outlet": "NPR",
+      "title": "How 'love thy neighbor' became a political rallying cry",
+      "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+      "published": "2026-12-25T10:00:00.000Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry"
+    },
+    {
+      "tier": "National",
+      "outlet": "NPR",
+      "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+      "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
+      "published": "2026-12-25T09:47:07.000Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes"
+    },
+    {
+      "tier": "National",
+      "outlet": "NPR",
+      "title": "David Sedaris reads from 'Santaland Diaries'",
+      "summary": "Writer and humorist David Sedaris once worked as a Macy's department store elf. Sedaris reads from his \"Santaland Diaries,\" a Morning Edition tradition.",
+      "published": "2026-12-25T09:47:02.000Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6070863/david-sedaris-reads-from-santaland-diaries"
+    },
+    {
+      "tier": "National",
+      "outlet": "NPR",
+      "title": "How to create a new holiday tradition",
+      "summary": "Holidays are typically marked with traditions. But how do we create new holiday rituals?",
+      "published": "2026-12-25T09:46:46.000Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6079960/how-to-create-a-new-holiday-tradition"
+    },
+    {
+      "tier": "National",
+      "outlet": "NPR",
+      "title": "Woman recalls how she became an organ donor for a child",
+      "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
+      "published": "2026-12-25T09:46:32.000Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child"
+    },
+    {
+      "tier": "National",
+      "outlet": "NPR",
+      "title": "California encourages Colorado River states to follow its lead",
+      "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+      "published": "2026-12-25T05:01:00.000Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis"
+    },
+    {
+      "tier": "National",
+      "outlet": "NPR",
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+      "published": "2026-12-24T19:39:49.000Z",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods"
     },
     {
       "tier": "National",
       "outlet": "NPR",
       "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
-      "summary": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.",
+      "summary": "Children who are Deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are Deaf professional Santas who make sure they get a dose of Christmas magic.",
       "published": "2026-12-24T09:47:37.000Z",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions"
     },
@@ -1092,59 +916,139 @@
     },
     {
       "tier": "National",
-      "outlet": "NPR",
-      "title": "Volunteers in Georgia help parents with gifts to give",
-      "summary": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of Santa's Workshop for local families.",
-      "published": "2026-12-23T23:35:52.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give"
+      "outlet": "PBS NewsHour",
+      "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
+      "summary": "McEntee, whose duties included carrying Trump's bags during his first term, criticized the Iran war at a recent Turning Point USA conference.",
+      "published": "2026-12-25T14:57:39.000Z",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran"
     },
     {
       "tier": "National",
-      "outlet": "NPR",
-      "title": "Who can take credit for baklava? It's a sticky question",
-      "summary": "UNESCO recently declared baklava to be part of humanity's intangible cultural heritage. But its nomination from Turkey and Azerbaijan has ruffled some culinary feathers.",
-      "published": "2026-12-23T23:04:07.000Z",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6062484/baklava"
+      "outlet": "PBS NewsHour",
+      "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+      "summary": "In our news wrap Thursday, a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people, a massive winter storm brought rainy conditions across the eastern United States and prosecutors in Singapore will bring criminal charges against Megaspeed, the company suspected of smuggling Nvidia chips into China.",
+      "published": "2026-12-24T23:55:22.000Z",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
     },
     {
       "tier": "National",
-      "outlet": "NPR",
-      "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-      "summary": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve. Heavy rain on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons",
-      "published": "2026-12-23T17:19:49.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
+      "outlet": "PBS NewsHour",
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "summary": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He had a 32-year career in the Navy and then went on to work on the National Security Council staff.",
+      "published": "2026-12-24T23:50:41.000Z",
+      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
     },
     {
       "tier": "National",
-      "outlet": "NPR",
-      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-      "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
-      "published": "2026-12-23T15:15:40.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
+      "outlet": "PBS NewsHour",
+      "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+      "summary": "Since the war in Gaza began over three years ago, Israel has detained over 400 Gaza health workers. Dozens are still in Israeli custody, including at least 14 doctors held without charge. One of the best-known is Dr. Hussam Abu Safiya, who was taken two years ago. His lawyer warns his health has sharply deteriorated. Amna Nawaz reports. A warning: some images in this story are disturbing.",
+      "published": "2026-12-24T23:45:20.000Z",
+      "url": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates"
     },
     {
       "tier": "National",
-      "outlet": "NPR",
-      "title": "Women are becoming grandmothers later. What that means for families",
-      "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
-      "published": "2026-12-23T10:00:00.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare"
+      "outlet": "PBS NewsHour",
+      "title": "Federal hemp THC ban puts popular products and businesses at risk",
+      "summary": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that space.",
+      "published": "2026-12-24T23:40:51.000Z",
+      "url": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk"
     },
     {
       "tier": "National",
-      "outlet": "NPR",
-      "title": "Shopping for toys this holiday season? Here's how to find sustainable options",
-      "summary": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this holiday season.",
-      "published": "2026-12-23T09:41:47.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options"
+      "outlet": "PBS NewsHour",
+      "title": "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
+      "summary": "During challenging times, how can we find and create moments of joy? Psychologist and Stanford lecturer Kelly McGonigal joined Amna Nawaz to discuss her book, \"Joy Is a Risk Worth Taking,\" on the science of emotion and how we can share it with others.",
+      "published": "2026-12-24T23:35:20.000Z",
+      "url": "https://www.pbs.org/newshour/show/new-book-explores-why-joy-is-a-risk-worth-taking-even-in-difficult-times"
     },
     {
       "tier": "National",
-      "outlet": "NPR",
-      "title": "Architect shares how to build a structurally sound gingerbread house",
-      "summary": "NPR's Steve Inskeep works with Derek Marks, an architect at David M. Schwarz Architects in Washington, D.C., to build a structurally sound gingerbread house this holiday season.",
-      "published": "2026-12-23T09:41:40.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house"
+      "outlet": "PBS NewsHour",
+      "title": "Spotted lanternfly honey stirs up strong reactions",
+      "summary": "Many people on the East Coast might have noticed the colorful spotted lanternflies invading trees and buildings. One sweet side effect of this otherwise unpleasant takeover is the creation of spotted lanternfly honey. Digital producer Tim McPhillips explores this new delicacy and the stark reactions it elicits.",
+      "published": "2026-12-24T23:30:03.000Z",
+      "url": "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+      "summary": "The judge ordered the government to halt the policy change while the lawsuit proceeds.",
+      "published": "2026-12-24T22:00:47.000Z",
+      "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+      "summary": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement facilities.",
+      "published": "2026-12-24T21:14:30.000Z",
+      "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated",
+      "summary": "The judge stated that the government violated Mendoza's rights by not providing notice and a hearing before detaining him.",
+      "published": "2026-12-24T21:04:50.000Z",
+      "url": "https://www.pbs.org/newshour/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Eat too much during the holidays? In the NFL, you could pay the price",
+      "summary": "Players must stay disciplined, balancing holiday indulgence with their professional responsibilities.",
+      "published": "2026-12-24T20:17:48.000Z",
+      "url": "https://www.pbs.org/newshour/nation/eat-too-much-during-the-holidays-in-the-nfl-you-could-pay-the-price"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "summary": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
+      "published": "2026-12-24T19:51:30.000Z",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+      "summary": "The court also prohibits Meta from using recordings of Dutch residents to train AI models.",
+      "published": "2026-12-24T19:21:07.000Z",
+      "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+      "summary": "Catherine Pollard, a Guyanese diplomat, will be the first woman to lead the U.N. in its 81-year history, however briefly.",
+      "published": "2026-12-24T18:23:43.000Z",
+      "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Thousands gather for Christmas in Bethlehem",
+      "summary": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over.",
+      "published": "2026-12-24T17:14:05.000Z",
+      "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+      "summary": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
+      "published": "2026-12-24T16:45:08.000Z",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+    },
+    {
+      "tier": "National",
+      "outlet": "PBS NewsHour",
+      "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+      "summary": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
+      "published": "2026-12-24T15:51:20.000Z",
+      "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
     },
     {
       "tier": "National",
@@ -1172,195 +1076,219 @@
     },
     {
       "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
-      "summary": "Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It came after the White House budget director alleged \"fraud runs rampant and citizens are unsafe.\" To discuss the impact and what comes next, Amna Nawaz spoke with Jake Johnson, the Democratic representative-elect from Minnesota's 1st congressional district.",
-      "published": "2026-12-23T23:35:19.000Z",
-      "url": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
-      "summary": "As Americans scramble to wrap up their last-minute holiday shopping, some consumers are worried that retailers are collecting data about them to charge higher prices. Economics correspondent Paul Solman went to Walmart for a firsthand look.",
-      "published": "2026-12-23T23:30:32.000Z",
-      "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "How elections around the globe in 2026 brought shifts in power",
-      "summary": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through some of the biggest elections of 2026.",
-      "published": "2026-12-23T23:25:45.000Z",
-      "url": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Remembering Clint Eastwood and his legacy in American cinema",
-      "summary": "A day after his death, tributes are pouring in for Clint Eastwood. He was cinema's toughest and most enduring icon, a man of few words, sharp looks and a rugged personality that connected with generations of audiences. Senior arts correspondent Jeffrey Brown looks back at Eastwood's iconic career.",
-      "published": "2026-12-23T23:20:33.000Z",
-      "url": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Russ Levenson and Sam Waterston join Amna Nawaz on 'Settle In'",
-      "summary": "Retired Episcopal priest Russ Levenson and actor Sam Waterston have spent much of their lives thinking about faith and what it means to live it. On \"Settle In,\" Amna Nawaz spoke with the two about their own spiritual journeys, the role of doubt and where they see evidence of God in their everyday lives.",
-      "published": "2026-12-23T23:15:36.000Z",
-      "url": "https://www.pbs.org/newshour/show/russ-levenson-and-sam-waterston-join-amna-nawaz-on-settle-in"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "WATCH: Love it or hate it, spotted lanternfly honey is spreading. Here's what to know",
-      "summary": "There's a new type of honey emerging in the United States: spotted lanternfly honey. Made by bees who have come in contact with invasive lanternflies spreading across the Northeast and Mid-Atlantic, the variety is becoming known for its unique, somewhat controversial flavor and potential medical uses. Watch the video in the player above. Native to China, the spotted lanternfly was first detected i",
-      "published": "2026-12-23T22:55:22.000Z",
-      "url": "https://www.pbs.org/newshour/science/watch-love-it-or-hate-it-spotted-lanternfly-honey-is-spreading-heres-what-to-know"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-      "summary": "The U.S. and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday, about a week after President Donald Trump met with Chinese leader Xi Jinping on the sidelines of the Group of 20 summit in the Miami area.",
-      "published": "2026-12-23T22:24:08.000Z",
-      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Why experts say Trump's plan to pay stay-at-home parents is a 'zero-sum game'",
-      "summary": "Experts say the policy will primarily help parents already at home with children but note that single parents or families with two working parents will likely lose out.",
-      "published": "2026-12-23T22:20:05.000Z",
-      "url": "https://www.pbs.org/newshour/nation/why-experts-say-trumps-plan-to-pay-stay-at-home-parents-is-a-zero-sum-game"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Bullying drove these families to homeschooling. Leaving public school came at a cost",
-      "summary": "Fourth grade was the school year Jheryn Brew — once an upbeat child — turned depressed, anxious and angry.",
-      "published": "2026-12-23T22:12:11.000Z",
-      "url": "https://www.pbs.org/newshour/education/bullying-drove-these-families-to-homeschooling-leaving-public-school-came-at-a-cost"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "AI can help manage your finances. Banks have concerns",
-      "summary": "Increasingly, AI companies are moving beyond standard chatbots to create personal finance tools that can take action within bank, brokerage and credit card accounts. In response, financial institutions are releasing new guidance for consumers, especially when it comes to granting access to autonomous AI \"agents.\"",
-      "published": "2026-12-23T21:23:00.000Z",
-      "url": "https://www.pbs.org/newshour/economy/ai-can-help-manage-your-finances-banks-have-concerns"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
-      "summary": "U.S. health regulators won't decide until next year whether to approve a closely watched depression drug made with psilocybin, the mind-altering ingredient from magic mushrooms. If approved, it would be the first psychedelic medicine ever endorsed by the Food and Drug Administration.",
-      "published": "2026-12-23T20:54:59.000Z",
-      "url": "https://www.pbs.org/newshour/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "summary": "U.S. District Judge Myong Joun granted an administrative stay of the plan through Jan. 8. The ruling comes a day after several refugee organizations filed a lawsuit to block the plan, which was announced Friday.",
-      "published": "2026-12-23T19:46:43.000Z",
-      "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
-      "summary": "In a 25-page letter, baseball Commissioner Rob Manfred argued that players' share of league revenues has dropped during the sport's last four labor contracts, from 57.6% in 2003-06 to 47.4% in 2022-26.",
-      "published": "2026-12-23T19:36:15.000Z",
-      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
-      "summary": "President Donald Trump signed a five-year farm bill Wednesday that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to food-assistance payments.",
-      "published": "2026-12-23T19:18:42.000Z",
-      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-      "summary": "The torching of the tree spurred outrage in the country, where Christians make up around a third of the population. Many Muslim families also join in Christmas celebrations, including the annual Christmas tree lightings.",
-      "published": "2026-12-23T18:57:13.000Z",
-      "url": "https://www.pbs.org/newshour/world/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-      "summary": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump's inauguration to his second presidential term in January 2025.",
-      "published": "2026-12-23T18:42:37.000Z",
-      "url": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm"
-    },
-    {
-      "tier": "National",
-      "outlet": "PBS NewsHour",
-      "title": "AP source: Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-      "summary": "David Brouillette shot and killed 25-year-old Johan Sebastián Durán Guerrero in July while Durán Guerrero was in his car near his home in the coastal city of Biddeford.",
-      "published": "2026-12-23T18:31:35.000Z",
-      "url": "https://www.pbs.org/newshour/nation/ap-source-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine"
+      "outlet": "CBS News",
+      "title": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
+      "summary": "An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.",
+      "published": "2026-12-25T14:42:22.000Z",
+      "url": "https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore/"
     },
     {
       "tier": "National",
       "outlet": "CBS News",
-      "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-      "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-      "published": "2026-12-24T15:25:00.000Z",
-      "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
+      "title": "Giving bikes to kids in need",
+      "summary": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.",
+      "published": "2026-12-25T14:26:29.000Z",
+      "url": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/"
     },
     {
       "tier": "National",
       "outlet": "CBS News",
-      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
-      "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-      "published": "2026-12-24T14:46:00.000Z",
+      "title": "Adorable pygmy hippo born just days before Christmas at Virginia zoo",
+      "summary": "The Metro Richmond Zoo in Virginia welcomed a male pygmy hippo calf just days before Christmas.",
+      "published": "2026-12-25T14:22:26.000Z",
+      "url": "https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+      "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+      "published": "2026-12-25T14:17:36.000Z",
+      "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Winter storm hinders travel with snow, rain, flooding",
+      "summary": "Thousands of flights were canceled or delayed on Christmas Eve amid a widespread winter storm system. Michael George and Tony Sadiku have more on the weather.",
+      "published": "2026-12-25T14:08:00.000Z",
+      "url": "https://www.cbsnews.com/video/winter-storm-hinders-travel-with-snow-rain-flooding/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "What's open and closed on Christmas Day?",
+      "summary": "Many U.S. businesses are closed on Christmas Day, so it's best to plan ahead if you need to step out. Here's what to know.",
+      "published": "2026-12-25T10:00:12.000Z",
+      "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+      "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+      "published": "2026-12-25T05:56:53.000Z",
       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
     },
     {
       "tier": "National",
       "outlet": "CBS News",
-      "title": "Secret Santa joins the Kindness Mob to deliver $100 gifts to strangers",
-      "summary": "A Secret Santa in Kansas City wanted to help Kindness Mob founder Tyler Brickley assist those in need. Together, they gave around $10,000 to random strangers. Steve Hartman goes on the road for this story.",
-      "published": "2026-12-24T14:11:24.000Z",
-      "url": "https://www.cbsnews.com/video/secret-santa-joins-the-kindness-mob-to-deliver-100-gifts-to-strangers/"
+      "title": "Judge rules ICE agents who arrested man at airport violated his rights",
+      "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
+      "published": "2026-12-25T04:37:02.000Z",
+      "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/"
     },
     {
       "tier": "National",
       "outlet": "CBS News",
-      "title": "Hazardous winter storm system disrupts holiday travel",
-      "summary": "A huge storm system is bringing snow, rain and flooding to parts of the U.S., disrupting holiday travel and plans for many. Lilia Luciano reports, and meteorologist Tony Sadiku has the forecast.",
-      "published": "2026-12-24T14:02:23.000Z",
-      "url": "https://www.cbsnews.com/video/hazardous-winter-storm-system-disrupts-holiday-travel/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "NORAD tracks Santa on his trip around the globe",
-      "summary": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-      "published": "2026-12-24T13:58:45.000Z",
-      "url": "https://www.cbsnews.com/news/santa-tracker-2026/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Megaspeed to face criminal charges in Singapore",
-      "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
-      "published": "2026-12-24T13:55:01.000Z",
-      "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+      "title": "Trump says he will sign export controls bill into law",
+      "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+      "published": "2026-12-25T02:09:17.000Z",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
     },
     {
       "tier": "National",
       "outlet": "CBS News",
       "title": "Urgent Christmas Eve spacewalk begins space station repair",
       "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-      "published": "2026-12-24T13:19:43.000Z",
+      "published": "2026-12-25T01:42:59.000Z",
       "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Inside NORAD's Santa tracker",
+      "summary": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on how the tradition began and the volunteers that keep it going.",
+      "published": "2026-12-25T01:17:12.000Z",
+      "url": "https://www.cbsnews.com/video/inside-norads-santa-tracker/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Food banks struggling to keep up with spiking demand",
+      "summary": "Food banks have become a lifeline for more families struggling to get by, especially during the holidays. But with inflation up, and some government benefits down, food banks have also been forced to tighten their own belts to make ends meet. Jason Allen reports.",
+      "published": "2026-12-25T01:09:56.000Z",
+      "url": "https://www.cbsnews.com/video/food-banks-struggling-to-keep-up-with-spiking-demand/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Miami Heat says dancer is \"awake and alert\" after collapsing during halftime show",
+      "summary": "A dancer collapsed Wednesday while she was performing at halftime of the Miami Heat's game against the Chicago Bulls. The Heat says the dancer is \"awake and alert\" and undergoing further evaluation. Skyler Henry reports.",
+      "published": "2026-12-25T01:07:55.000Z",
+      "url": "https://www.cbsnews.com/video/miami-heat-says-dancer-is-awake-and-alert-after-collapsing-during-halftime-show/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Cuban ambassador on talks with U.S., potential military action",
+      "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
+      "published": "2026-12-25T00:59:17.000Z",
+      "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+      "summary": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports.",
+      "published": "2026-12-25T00:56:06.000Z",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
+      "summary": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more.",
+      "published": "2026-12-25T00:55:31.000Z",
+      "url": "https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "12/24: CBS Evening News",
+      "summary": "Major cross-country Christmas storm snarling holiday travel plans for millions; Trump says he'll sign bill to tighten AI chip export restrictions.",
+      "published": "2026-12-24T23:30:00.000Z",
+      "url": "https://www.cbsnews.com/video/122426-cbs-evening-news/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "U.S. military to provide planes to support Trump's deportation efforts",
+      "summary": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
+      "published": "2026-12-24T23:13:00.000Z",
+      "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "NORAD tracks Santa on his trip around the globe",
+      "summary": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
+      "published": "2026-12-24T23:00:40.000Z",
+      "url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+      "summary": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
+      "published": "2026-12-24T22:59:00.000Z",
+      "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Diesel prices dip below $5 for the first time since July",
+      "summary": "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
+      "published": "2026-12-24T22:02:11.000Z",
+      "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Investors feel holiday cheer, but how long will the good times last?",
+      "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+      "published": "2026-12-24T21:39:35.000Z",
+      "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Megaspeed to face criminal charges in Singapore",
+      "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
+      "published": "2026-12-24T21:32:15.000Z",
+      "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Ford sued by families of students who died due to carbon monoxide leak",
+      "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
+      "published": "2026-12-24T21:29:35.000Z",
+      "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "This week on \"Sunday Morning\" (Dec. 27)",
+      "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+      "published": "2026-12-24T18:57:06.000Z",
+      "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "Officer who used Taser on 70-year-old woman wasn't fully certified",
+      "summary": "An officer who used a Taser on a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency.",
+      "published": "2026-12-24T18:32:00.000Z",
+      "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/"
+    },
+    {
+      "tier": "National",
+      "outlet": "CBS News",
+      "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+      "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+      "published": "2026-12-24T15:48:14.000Z",
+      "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/"
     },
     {
       "tier": "National",
@@ -1380,171 +1308,67 @@
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "Boy organizes toy donations for other children at his former adoption agency",
-      "summary": "Twelve-year-old Jayden Wagaman was adopted about 10 years ago, and now he's helping kids from the very same adoption agency that once helped him. Tony Dokoupil has more on his toy donation efforts.",
-      "published": "2026-12-24T00:43:23.000Z",
-      "url": "https://www.cbsnews.com/video/boy-organizes-toy-donations-other-children-former-adoption-agency/"
+      "outlet": "Legal AF (Substack)",
+      "title": "Trump SELLING Insider Information to His Own Company for Money Subject of NEW Lawsuit!!!",
+      "summary": "For more access to expert legal analysis, official court documents and breaking news coverage only available here at the intersection of law and politics, please consider becoming a paid subscriber.Legal AF's Substack is a reader-supported publication.",
+      "published": "2026-12-25T14:02:17.000Z",
+      "url": "https://michaelpopok.substack.com/p/trump-selling-insider-information"
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "How police are using drones to catch porch pirates this holiday season",
-      "summary": "Peak season for home deliveries also means peak season for porch pirates, who steal billions of dollars' worth of packages each year. But police are using a new tool to try to catch them. Jason Allen has more details.",
-      "published": "2026-12-24T00:30:28.000Z",
-      "url": "https://www.cbsnews.com/video/how-police-using-drones-catch-porch-pirates-this-holiday-season/"
+      "outlet": "Legal AF (Substack)",
+      "title": "Michael Wolff REVEALS What Epstein Told Him He Knew About Trump...",
+      "summary": "Part 1",
+      "published": "2026-12-25T12:01:30.000Z",
+      "url": "https://michaelpopok.substack.com/p/michael-wolff-reveals-what-epstein"
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "Hollywood legends remember Clint Eastwood",
-      "summary": "Clint Eastwood died on Tuesday at the age of 96. Described by Sylvester Stallone as a \"cinematic giant,\" Eastwood's influence on Hollywood as an actor and director was unparalleled. Jonathan Vigliotti looks back at his life and work.",
-      "published": "2026-12-24T00:28:00.000Z",
-      "url": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/"
+      "outlet": "Legal AF (Substack)",
+      "title": "Legal AF Podcast with Michael Popok and Karen Friedman Agnifilo 12/24/2026 (No-Ads)",
+      "summary": "For more access to expert legal analysis, official court documents and breaking news coverage only available here at the intersection of law and politics, please consider becoming a paid subscriber.Legal AF's Substack is a reader-supported publication.",
+      "published": "2026-12-25T02:01:15.000Z",
+      "url": "https://michaelpopok.substack.com/p/legal-af-podcast-with-michael-popok-3fb"
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
-      "summary": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports.",
-      "published": "2026-12-24T00:25:29.000Z",
-      "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/"
+      "outlet": "Legal AF (Substack)",
+      "title": "The Legal AF Evening Briefing",
+      "summary": "Today’s Must-Watch Legal AF Videos - 12/24/26",
+      "published": "2026-12-25T00:01:42.000Z",
+      "url": "https://michaelpopok.substack.com/p/the-legal-af-evening-briefing-a6d"
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "Texas warehouse collapses with construction team still inside, killing at least 3",
-      "summary": "A Texas warehouse collapsed in just seconds with a team of construction workers still inside, killing at least three people and injuring others. Lilia Luciano has the details.",
-      "published": "2026-12-24T00:23:00.000Z",
-      "url": "https://www.cbsnews.com/video/texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3/"
+      "outlet": "Legal AF (Substack)",
+      "title": "Trump DOJ Whistleblower SWITCHES SIDES and Files LAWSUIT Against DOJ!!!",
+      "summary": "For more access to expert legal analysis, official court documents and breaking news coverage only available here at the intersection of law and politics, please consider becoming a paid subscriber.Legal AF's Substack is a reader-supported publication.",
+      "published": "2026-12-24T23:01:29.000Z",
+      "url": "https://michaelpopok.substack.com/p/trump-doj-whistleblower-switches"
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "Winter storm barrels across U.S. ahead of the holidays: Damage, travel impact and forecast",
-      "summary": "The holiday journey's proven a tough one for millions of Americans with blizzard conditions in the Midwest, heavy rain further south and a damaging tornado in Texas. Ash-har Quraishi reports on the damage, Skyler Henry has the travel impact and Rob Marciano has the forecast.",
-      "published": "2026-12-24T00:22:59.000Z",
-      "url": "https://www.cbsnews.com/video/winter-storm-barrels-across-us-ahead-holidays-damage-travel-impact-forecast/"
+      "outlet": "Legal AF (Substack)",
+      "title": "Governor-Elect Phil Weiser Plans to Keep Colorado in Court Against Trump",
+      "summary": "The Colorado attorney general says a move to the governor’s office will change his role, not his appetite for challenging federal actions.",
+      "published": "2026-12-24T19:25:37.000Z",
+      "url": "https://michaelpopok.substack.com/p/governor-elect-phil-weiser-plans"
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "12/23: CBS Evening News",
-      "summary": "A deadly tornado rips through Texas and destroys homes; three people were killed in a South Texas warehouse collapse.",
-      "published": "2026-12-23T23:30:00.000Z",
-      "url": "https://www.cbsnews.com/video/122326-cbs-evening-news/"
+      "outlet": "Legal AF (Substack)",
+      "title": "Epstein Survivors TURN TABLES on AG Blanche with Blockbuster Class Action Suit Filing!",
+      "summary": "Watch now (28 mins) | For more access to expert legal analysis, official court documents and breaking news coverage only available here at the intersection of law and politics, please consider becoming a paid subscriber.Legal AF's Substack is a reader-supported publication.",
+      "published": "2026-12-24T17:28:42.000Z",
+      "url": "https://michaelpopok.substack.com/p/epstein-survivors-turn-tables-on"
     },
     {
       "tier": "National",
-      "outlet": "CBS News",
-      "title": "MLB defends push for salary caps in letter to Congress",
-      "summary": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
-      "published": "2026-12-23T22:56:40.000Z",
-      "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
-      "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
-      "published": "2026-12-23T22:09:00.000Z",
-      "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Democrats question legality of Social Security email to retirees",
-      "summary": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
-      "published": "2026-12-23T21:10:51.000Z",
-      "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Judge pauses Trump administration's plan to deport Somali refugees",
-      "summary": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.",
-      "published": "2026-12-23T19:52:00.000Z",
-      "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "UAE investors pull stake in Trump family crypto company",
-      "summary": "UAE-affiliated investors donated their ownership interest in World Liberty Financial to an independent trust.",
-      "published": "2026-12-23T19:49:00.000Z",
-      "url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Used Cybertruck prices jump as Tesla prepares to end production",
-      "summary": "Buyers are anteing up for Cybertrucks now that Tesla is pulling the plug on the electric pickup in 2027.",
-      "published": "2026-12-23T19:14:27.000Z",
-      "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
-      "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
-      "published": "2026-12-23T18:56:51.000Z",
-      "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Woman and her dogs rescued after 2 days stuck in car in snow",
-      "summary": "A woman and her dogs were rescued in Washington state this week, two days after they became stranded in the woman's car, which was trapped in heavy snow.",
-      "published": "2026-12-23T18:40:00.000Z",
-      "url": "https://www.cbsnews.com/news/washington-woman-dogs-rescued-snow-car/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Ways to keep heating costs down this winter",
-      "summary": "While oil costs have dropped in recent weeks, winter weather has arrived with higher heating bills not far behind. Ash-har Quraishi reports on ways to keep costs down this season.",
-      "published": "2026-12-23T15:54:53.000Z",
-      "url": "https://www.cbsnews.com/video/ways-to-keep-heating-costs-down-this-winter/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "How 2028 hopefuls are laying the groundwork for White House bids",
-      "summary": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
-      "published": "2026-12-23T14:46:00.000Z",
-      "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Afghan refugee deported from U.S. to Africa says he feels unsafe and hopeless",
-      "summary": "Refugees deported to Africa from the U.S. told Camilo Montoya-Galvez that they feel unsafe and scared in the country they were sent to as part of the Trump administration's crackdown on illegal immigration.",
-      "published": "2026-12-23T14:37:00.000Z",
-      "url": "https://www.cbsnews.com/video/afghan-refugee-deported-from-us-to-africa-says-he-feels-unsafe-and-hopeless/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
-      "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
-      "published": "2026-12-23T09:46:00.000Z",
-      "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
-      "summary": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96.",
-      "published": "2026-12-23T07:51:00.000Z",
-      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
-    },
-    {
-      "tier": "National",
-      "outlet": "CBS News",
-      "title": "CDC announces plan to regain U.S. measles elimination status",
-      "summary": "The United States lost its measles elimination status in November amid thousands of cases in dozens of states.",
-      "published": "2026-12-22T19:56:00.000Z",
-      "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/"
+      "outlet": "Legal AF (Substack)",
+      "title": "Give The Gift Of Legal AF: Now 50% Off!",
+      "summary": "Happy holidays, Legal AF Community!",
+      "published": "2026-12-24T17:09:00.000Z",
+      "url": "https://michaelpopok.substack.com/p/give-the-gift-of-legal-af-now-50"
     },
     {
       "tier": "National",
@@ -1611,100 +1435,100 @@
       "url": "https://michaelpopok.substack.com/p/trump-hides-in-florida-and-plans"
     },
     {
-      "tier": "National",
-      "outlet": "Legal AF (Substack)",
-      "title": "The Legal AF Evening Briefing",
-      "summary": "Today’s Must-Watch Legal AF Videos - 12/22/26",
-      "published": "2026-12-23T01:01:01.000Z",
-      "url": "https://michaelpopok.substack.com/p/the-legal-af-evening-briefing-437"
-    },
-    {
-      "tier": "National",
-      "outlet": "Legal AF (Substack)",
-      "title": "Trump SLIPS as GOP Republicans Seriously Consider Impeachment and Removal in Next Congress!",
-      "summary": "Popok reports on a number of seismic events since the Midterms and in the last week, which indicate that at least 11 Republicans in the Senate, including many who led the fiery cross examination of Trump officials in the last days of the 119th Congress, may be ready to vote to convict and remove Trump if they know the votes are there!.",
-      "published": "2026-12-22T23:39:48.000Z",
-      "url": "https://michaelpopok.substack.com/p/trump-slips-as-gop-republicans-seriously"
-    },
-    {
-      "tier": "National",
-      "outlet": "Legal AF (Substack)",
-      "title": "Tuesday Afternoon Updates: Democrats pledge to block Trump’s ‘CORRUPT’ sale of American Red Cross Building",
-      "summary": "Watch now (10 mins) | Trump’s latest grift. Falsely accused Olympian turns the tables. Hegseth summoned.",
-      "published": "2026-12-22T21:26:48.000Z",
-      "url": "https://michaelpopok.substack.com/p/tuesday-afternoon-updates-democrats"
-    },
-    {
-      "tier": "National",
-      "outlet": "Legal AF (Substack)",
-      "title": "Texas Classroom Displays Survive for Now. The Legal Fight Isn’t Over.",
-      "summary": "A Supreme Court refusal to hear the case leaves a divided appeals court ruling in place without settling the constitutional question.",
-      "published": "2026-12-22T19:30:25.000Z",
-      "url": "https://michaelpopok.substack.com/p/texas-classroom-displays-survive"
-    },
-    {
-      "tier": "National",
-      "outlet": "Legal AF (Substack)",
-      "title": "Filings AF: Trump’s False Comments Against Olympian Spark $3.3M Malicious Prosecution Claim!",
-      "summary": "Watch now (17 mins) | For more access to expert legal analysis, official court documents and breaking news coverage only available here at the intersection of law and politics, please consider becoming a paid subscriber.Legal AF's Substack is a reader-supported publication.",
-      "published": "2026-12-22T18:08:36.000Z",
-      "url": "https://michaelpopok.substack.com/p/filings-af-trumps-false-comments"
-    },
-    {
-      "tier": "National",
-      "outlet": "Legal AF (Substack)",
-      "title": "Trump’s MASSIVE Detention Expansion Faces Growing LEGAL BACKLASH!!!",
-      "summary": "For more access to expert legal analysis, official court documents and breaking news coverage only available here at the intersection of law and politics, please consider becoming a paid subscriber.Legal AF's Substack is a reader-supported publication.",
-      "published": "2026-12-22T16:05:13.000Z",
-      "url": "https://michaelpopok.substack.com/p/trumps-massive-detention-expansion"
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "published": "2026-12-25T13:03:48.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
       "outlet": "BBC",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "published": "2026-12-24T13:27:00.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "published": "2026-12-24T20:56:02.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
       "outlet": "BBC",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "published": "2026-12-24T12:52:12.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "published": "2026-12-25T14:01:20.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "published": "2026-12-25T13:26:26.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "published": "2026-12-24T19:16:27.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "published": "2026-12-24T16:58:08.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "published": "2026-12-24T15:31:12.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "published": "2026-12-25T00:22:28.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "published": "2026-12-24T20:54:43.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "published": "2026-12-24T23:14:26.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
       "outlet": "BBC",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "published": "2026-12-24T12:32:00.000Z",
+      "published": "2026-12-24T16:40:54.000Z",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "published": "2026-12-24T14:53:43.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
       "outlet": "BBC",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "published": "2026-12-24T11:29:05.000Z",
+      "published": "2026-12-24T23:45:25.000Z",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "published": "2026-12-24T12:35:23.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
@@ -1713,6 +1537,14 @@
       "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
       "published": "2026-12-24T14:22:48.000Z",
       "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "BBC",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "published": "2026-12-24T12:35:23.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
@@ -1741,122 +1573,34 @@
     {
       "tier": "Global",
       "outlet": "BBC",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "published": "2026-12-24T13:07:54.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "published": "2026-12-24T19:53:56.000Z",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
       "outlet": "BBC",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "published": "2026-12-23T12:36:17.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "published": "2026-12-24T22:55:49.000Z",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
       "outlet": "BBC",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "published": "2026-12-23T16:54:36.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "published": "2026-12-24T17:33:06.000Z",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
       "outlet": "BBC",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "published": "2026-12-23T16:02:19.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "published": "2026-12-23T08:03:46.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "published": "2026-12-23T15:26:37.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "published": "2026-12-23T16:56:28.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "published": "2026-12-23T11:09:01.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "published": "2026-12-23T10:54:54.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "published": "2026-12-23T01:18:57.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "published": "2026-12-23T08:04:26.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-      "published": "2026-12-24T13:22:27.000Z",
-      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "published": "2026-12-24T12:22:55.000Z",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Watch: Santa's many faces and festivities around the world",
-      "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
-      "published": "2026-12-24T02:57:57.000Z",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "The complicated politics of Clint Eastwood",
-      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-      "published": "2026-12-23T22:56:45.000Z",
-      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss"
+      "title": "Why talk of US military action against Cuba is growing",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "published": "2026-12-24T19:30:36.000Z",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
@@ -1865,14 +1609,6 @@
       "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
       "published": "2026-12-23T19:55:03.000Z",
       "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "tier": "Global",
-      "outlet": "BBC",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "published": "2026-12-24T12:46:02.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "tier": "Global",
@@ -1893,10 +1629,42 @@
     {
       "tier": "Global",
       "outlet": "BBC",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "published": "2026-12-23T00:36:26.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
+      "title": "The Nairobi roundabout home to 50 churches",
+      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "published": "2026-12-25T00:09:13.000Z",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tier": "Global",
+      "outlet": "NPR",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "published": "2026-12-25T12:21:37.000Z",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+    },
+    {
+      "tier": "Global",
+      "outlet": "NPR",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+      "published": "2026-12-25T10:56:42.000Z",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+    },
+    {
+      "tier": "Global",
+      "outlet": "NPR",
+      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "summary": "The UN names its first female Secretary-General — but only for two months.",
+      "published": "2026-12-25T09:47:23.000Z",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
+    },
+    {
+      "tier": "Global",
+      "outlet": "NPR",
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+      "published": "2026-12-24T21:27:24.000Z",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
     },
     {
       "tier": "Global",
@@ -1948,235 +1716,227 @@
     },
     {
       "tier": "Global",
-      "outlet": "NPR",
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-      "published": "2026-12-24T06:33:05.000Z",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-    },
-    {
-      "tier": "Global",
-      "outlet": "NPR",
-      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-      "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-      "published": "2026-12-23T12:14:37.000Z",
-      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
-    },
-    {
-      "tier": "Global",
-      "outlet": "NPR",
-      "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-      "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-      "published": "2026-12-23T09:41:29.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
-    },
-    {
-      "tier": "Global",
-      "outlet": "NPR",
-      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-      "published": "2026-12-23T09:40:59.000Z",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips"
+      "outlet": "Al Jazeera",
+      "title": "Europe’s far right says it is saving Christmas; but from whom?",
+      "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+      "published": "2026-12-25T15:11:51.000Z",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Two killed, several injured in car explosion in Syria’s Damascus",
-      "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
-      "published": "2026-12-24T15:00:34.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss"
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+      "published": "2026-12-25T15:10:00.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
-      "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
-      "published": "2026-12-24T14:47:19.000Z",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss"
+      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+      "published": "2026-12-25T15:02:20.000Z",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-      "summary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-      "published": "2026-12-24T14:39:19.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss"
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+      "published": "2026-12-25T14:29:32.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
-      "published": "2026-12-24T14:36:36.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+      "title": "China launches remote-sensing satellites",
+      "summary": "China launches remote-sensing satellites",
+      "published": "2026-12-25T14:28:11.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "published": "2026-12-24T14:19:26.000Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss"
+      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+      "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+      "published": "2026-12-25T14:15:09.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-      "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
-      "published": "2026-12-24T13:54:46.000Z",
-      "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss"
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "published": "2026-12-25T13:23:27.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-      "summary": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
-      "published": "2026-12-24T13:35:54.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"
+      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+      "published": "2026-12-25T12:38:55.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-      "summary": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
-      "published": "2026-12-24T13:24:29.000Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss"
+      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+      "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+      "published": "2026-12-25T12:20:19.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Huge fire rips through hundreds of homes in Cape Town",
-      "summary": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
-      "published": "2026-12-24T13:18:14.000Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
+      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+      "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+      "published": "2026-12-25T12:05:58.000Z",
+      "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-      "published": "2026-12-24T13:00:19.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss"
+      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+      "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+      "published": "2026-12-25T12:05:27.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "How advertising and commerce shaped Christmas traditions",
-      "summary": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
-      "published": "2026-12-24T12:58:09.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss"
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+      "published": "2026-12-25T11:32:57.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "summary": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
-      "published": "2026-12-24T12:00:14.000Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
+      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+      "published": "2026-12-25T11:17:31.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-      "summary": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
-      "published": "2026-12-24T11:49:04.000Z",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss"
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+      "published": "2026-12-25T10:48:41.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-      "published": "2026-12-24T11:43:44.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss"
+      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+      "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+      "published": "2026-12-25T10:37:24.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-      "summary": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
-      "published": "2026-12-24T11:32:38.000Z",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss"
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+      "published": "2026-12-25T10:04:12.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
-      "summary": "LeBron James move comes after Kevin Durant was dropped by Nike because of his Futures Basketball League investment.",
-      "published": "2026-12-24T11:27:19.000Z",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss"
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+      "published": "2026-12-25T09:54:06.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
-      "summary": "Steve Smith's base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
-      "published": "2026-12-24T11:11:38.000Z",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss"
+      "title": "The language of Jesus, on the lips of Syria’s children",
+      "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+      "published": "2026-12-25T09:28:42.000Z",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-      "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
-      "published": "2026-12-24T10:46:42.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss"
+      "title": "Syrians celebrate Christmas amid instability",
+      "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+      "published": "2026-12-25T09:00:52.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "International Stabilisation Force to deploy in Gaza by February",
-      "summary": "International Stabilisation Force to deploy in Gaza by February",
-      "published": "2026-12-24T10:44:22.000Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss"
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+      "published": "2026-12-25T08:54:51.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
-      "published": "2026-12-24T10:34:32.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
+      "published": "2026-12-25T08:49:21.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Holiday travellers face delays as storms sweep across US",
-      "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
-      "published": "2026-12-24T09:59:33.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss"
+      "title": "A Christmas of grief for Venezuela families six months after earthquake",
+      "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+      "published": "2026-12-25T08:46:24.000Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Death toll from Nepal flood disaster rises to 4,568",
-      "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
-      "published": "2026-12-24T08:57:40.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss"
+      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+      "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+      "published": "2026-12-25T08:15:01.000Z",
+      "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "Suicide attack kills several at funeral in Pakistan",
-      "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
-      "published": "2026-12-24T08:46:50.000Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss"
+      "title": "Christmas is becoming a luxury for too many Africans",
+      "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+      "published": "2026-12-25T08:06:18.000Z",
+      "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss"
     },
     {
       "tier": "Global",
       "outlet": "Al Jazeera",
-      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-      "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
-      "published": "2026-12-24T08:25:13.000Z",
-      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss"
+      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+      "published": "2026-12-25T07:47:58.000Z",
+      "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss"
     },
     {
       "tier": "Global",
-      "outlet": "Al Jazeera",
-      "title": "Church vandalised ahead of Christmas in Syria",
-      "summary": "Church vandalised ahead of Christmas in Syria",
-      "published": "2026-12-24T08:22:59.000Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss"
+      "outlet": "UN News",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+      "published": "2026-12-25T12:00:00.000Z",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169056"
+    },
+    {
+      "tier": "Global",
+      "outlet": "UN News",
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+      "published": "2026-12-24T12:00:00.000Z",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073"
+    },
+    {
+      "tier": "Global",
+      "outlet": "UN News",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+      "published": "2026-12-24T12:00:00.000Z",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063"
     },
     {
       "tier": "Global",
@@ -2201,54 +1961,6 @@
       "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.&nbsp;",
       "published": "2026-12-24T12:00:00.000Z",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169069"
-    },
-    {
-      "tier": "Global",
-      "outlet": "UN News",
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-      "published": "2026-12-23T12:00:00.000Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066"
-    },
-    {
-      "tier": "Global",
-      "outlet": "UN News",
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
-      "published": "2026-12-23T12:00:00.000Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169065"
-    },
-    {
-      "tier": "Global",
-      "outlet": "UN News",
-      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-      "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-      "published": "2026-12-23T12:00:00.000Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064"
-    },
-    {
-      "tier": "Global",
-      "outlet": "UN News",
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-      "published": "2026-12-23T12:00:00.000Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169062"
-    },
-    {
-      "tier": "Global",
-      "outlet": "UN News",
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-      "published": "2026-12-23T12:00:00.000Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
-    },
-    {
-      "tier": "Global",
-      "outlet": "UN News",
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-      "published": "2026-12-23T12:00:00.000Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
     }
   ]
 }

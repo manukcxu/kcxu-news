@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-24T14:34:50.133Z",
-  "updated_at": "2026-12-24T19:45:33.615Z",
+  "generated_at": "2026-12-25T14:30:00.000Z",
+  "updated_at": "2026-12-25T15:45:35.728Z",
   "is_sample": false,
   "proof_gate_passed": true,
   "gate_status": {
     "verify_passed": true,
     "review_passed": true,
-    "checked_at": "2026-12-24T19:45:31.143Z",
+    "checked_at": "2026-12-25T15:45:32.312Z",
     "errors": []
   },
   "source_feed": "../feeds/latest.json",
-  "story_count": 3,
+  "story_count": 5,
   "translations_meta": {
     "available": true,
-    "generated_at": "2026-12-24T14:36:00.000Z",
-    "matched_stories": 3,
-    "plain_stories": 3
+    "generated_at": "2026-12-25T14:44:00.000Z",
+    "matched_stories": 5,
+    "plain_stories": 5
   },
   "sections": [
     {
@@ -40,7 +40,7 @@
       "subtitle": "California",
       "description": "Statewide California legislation, energy, water, housing, and public-affairs reporting.",
       "tier": "State",
-      "count": 0
+      "count": 1
     },
     {
       "slug": "national",
@@ -48,7 +48,7 @@
       "subtitle": "United States",
       "description": "Major U.S. national reporting backed by two or more independent publishers.",
       "tier": "National",
-      "count": 1
+      "count": 2
     },
     {
       "slug": "global",
@@ -61,86 +61,106 @@
   ],
   "stories": [
     {
-      "slug": "regional-clint-eastwood-dies-at-96-29e562",
+      "slug": "regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7",
       "tier": "Regional",
       "section_slug": "regional",
-      "headline": "Clint Eastwood dies at 96",
-      "summary": "Clint Eastwood died at age 96. KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School.",
+      "headline": "Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud",
+      "summary": "A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count.",
       "facts": [
-        "Clint Eastwood died at age 96.",
-        "KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School.",
-        "KQED reports many of Eastwood films showcased his Bay Area roots."
+        "A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud.",
+        "KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count.",
+        "KQED reports Thao's legal teams said they were very disappointed with the result.",
+        "NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions."
       ],
       "proof": [
         {
           "fact": 0,
-          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+          "url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
           "outlet": "KQED",
-          "published": "2026-12-23T18:43:27.000Z",
-          "quote": "Clint Eastwood, San Francisco-Born Hollywood Icon, Dies at 96"
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "guilty of bribery, conspiracy and fraud"
         },
         {
           "fact": 0,
-          "url": "https://www.nbcbayarea.com/news/california/clint-eastwood-golf-pebble-beach/4194885/",
-          "outlet": "AP via NBC Bay Area",
-          "published": "2026-12-23T09:27:30.000Z",
-          "quote": "Eastwood, who died Tuesday at age 96, is remembered as"
+          "url": "https://www.nbcbayarea.com/news/local/sheng-thao-recall-organizers-guilty-verdict/4195147/",
+          "outlet": "NBC Bay Area",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "after she was found guilty on federal charges, including bribery and fraud"
         },
         {
           "fact": 1,
-          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+          "url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
           "outlet": "KQED",
-          "published": "2026-12-23T18:43:27.000Z",
-          "quote": "Eastwood spent much of his youth in Piedmont, before attending Oakland Technical High School."
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "Thao faces a maximum sentence of 5 to 20 years in prison for each count"
         },
         {
           "fact": 2,
-          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+          "url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
           "outlet": "KQED",
-          "published": "2026-12-23T18:43:27.000Z",
-          "quote": "Many of Eastwood’s films showcased his Bay Area roots."
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "said that they were “very disappointed” in the result"
+        },
+        {
+          "fact": 3,
+          "url": "https://www.nbcbayarea.com/news/local/sheng-thao-recall-organizers-guilty-verdict/4195147/",
+          "outlet": "NBC Bay Area",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "Their attorneys have all vowed to fight the convictions"
         }
       ],
       "fact_items": [
         {
           "index": 0,
-          "text": "Clint Eastwood died at age 96.",
+          "text": "A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud.",
           "proofs": [
             {
-              "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+              "url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
               "outlet": "KQED",
-              "published": "2026-12-23T18:43:27.000Z",
-              "quote": "Clint Eastwood, San Francisco-Born Hollywood Icon, Dies at 96"
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "guilty of bribery, conspiracy and fraud"
             },
             {
-              "url": "https://www.nbcbayarea.com/news/california/clint-eastwood-golf-pebble-beach/4194885/",
-              "outlet": "AP via NBC Bay Area",
-              "published": "2026-12-23T09:27:30.000Z",
-              "quote": "Eastwood, who died Tuesday at age 96, is remembered as"
+              "url": "https://www.nbcbayarea.com/news/local/sheng-thao-recall-organizers-guilty-verdict/4195147/",
+              "outlet": "NBC Bay Area",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "after she was found guilty on federal charges, including bribery and fraud"
             }
           ]
         },
         {
           "index": 1,
-          "text": "KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School.",
+          "text": "KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count.",
           "proofs": [
             {
-              "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+              "url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
               "outlet": "KQED",
-              "published": "2026-12-23T18:43:27.000Z",
-              "quote": "Eastwood spent much of his youth in Piedmont, before attending Oakland Technical High School."
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "Thao faces a maximum sentence of 5 to 20 years in prison for each count"
             }
           ]
         },
         {
           "index": 2,
-          "text": "KQED reports many of Eastwood films showcased his Bay Area roots.",
+          "text": "KQED reports Thao's legal teams said they were very disappointed with the result.",
           "proofs": [
             {
-              "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+              "url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
               "outlet": "KQED",
-              "published": "2026-12-23T18:43:27.000Z",
-              "quote": "Many of Eastwood’s films showcased his Bay Area roots."
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "said that they were “very disappointed” in the result"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions.",
+          "proofs": [
+            {
+              "url": "https://www.nbcbayarea.com/news/local/sheng-thao-recall-organizers-guilty-verdict/4195147/",
+              "outlet": "NBC Bay Area",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "Their attorneys have all vowed to fight the convictions"
             }
           ]
         }
@@ -148,367 +168,216 @@
       "corroborated": true,
       "approval": "two-desk",
       "publisher_count": 2,
-      "published_at": "2026-12-23T18:43:27.000Z",
-      "primary_source_url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "primary_source_url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
       "sources": [
         {
           "outlet": "KQED",
-          "published": "2026-12-23T18:43:27.000Z",
-          "url": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/"
+          "published": "2026-12-23T00:00:00.000Z",
+          "url": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/"
         },
         {
-          "outlet": "AP via NBC Bay Area",
-          "published": "2026-12-23T09:27:30.000Z",
-          "url": "https://www.nbcbayarea.com/news/california/clint-eastwood-golf-pebble-beach/4194885/"
+          "outlet": "NBC Bay Area",
+          "published": "2026-12-23T00:00:00.000Z",
+          "url": "https://www.nbcbayarea.com/news/local/sheng-thao-recall-organizers-guilty-verdict/4195147/"
         }
       ],
       "translations": {
         "es": {
-          "headline": "Clint Eastwood muere a los 96 años",
-          "summary": "KQED y AP vía NBC Bay Area informan que Clint Eastwood murió a los 96 años. KQED señala que pasó su juventud en Piedmont y asistió a la Oakland Technical High School, y que muchas de sus películas reflejaron sus raíces en el Área de la Bahía."
+          "headline": "Declaran culpable de soborno a exalcaldesa de Oakland",
+          "summary": "KQED y NBC Bay Area informan que un jurado declaró culpable de soborno, conspiración y fraude a la exalcaldesa de Oakland Sheng Thao. KQED añade que enfrenta una pena máxima de 5 a 20 años por cada cargo y que sus abogados se dijeron muy decepcionados; NBC Bay Area informa que prometieron luchar contra las condenas."
         },
         "vi": {
-          "headline": "Clint Eastwood qua đời ở tuổi 96",
-          "summary": "KQED và AP qua NBC Bay Area đưa tin Clint Eastwood đã qua đời ở tuổi 96. KQED cho biết ông trải qua tuổi trẻ ở Piedmont, học tại Oakland Technical High School, và nhiều bộ phim của ông phản ánh nguồn gốc Bay Area của ông."
+          "headline": "Cựu thị trưởng Oakland bị kết tội hối lộ",
+          "summary": "KQED và NBC Bay Area đưa tin bồi thẩm đoàn đã kết tội cựu Thị trưởng Oakland Sheng Thao về tội hối lộ, âm mưu và gian lận. KQED cho biết bà đối mặt mức án tối đa 5 đến 20 năm cho mỗi tội danh và các luật sư bày tỏ rất thất vọng; NBC Bay Area đưa tin các luật sư thề sẽ chống lại các bản án."
         },
         "zh": {
-          "headline": "克林特·伊斯特伍德96岁去世",
-          "summary": "KQED和AP via NBC Bay Area报道，克林特·伊斯特伍德于96岁去世。KQED称他在皮埃蒙特度过了童年，曾就读于奥克兰技术高中，其许多影片展现了他的湾区渊源。"
+          "headline": "前奥克兰市长Sheng Thao被判受贿罪成立",
+          "summary": "KQED和NBC Bay Area报道，陪审团裁定前奥克兰市长Sheng Thao受贿、共谋和欺诈罪名成立。KQED称她每项罪名面临最高5至20年监禁，其律师表示非常失望；NBC Bay Area报道称律师誓言对抗定罪裁决。"
         },
         "tl": {
-          "headline": "Pumanaw si Clint Eastwood sa edad 96",
-          "summary": "Ayon sa KQED at AP via NBC Bay Area, namatay si Clint Eastwood sa edad na 96. Sinabi ng KQED na lumaki siya sa Piedmont at nag-aral sa Oakland Technical High School, at na marami sa kanyang mga pelikula ay nagpakita ng kanyang mga ugat sa Bay Area."
+          "headline": "Dating alkalde ng Oakland nahatulang nagkasala sa panunuhol",
+          "summary": "Iniulat ng KQED at NBC Bay Area na hinatulan ng hurado ang dating alkalde ng Oakland na si Sheng Thao ng panunuhol, pagsasabwatan, at pandaraya. Idinagdag ng KQED na nahaharap siya sa pinakamataas na sentensyang 5 hanggang 20 taon bawat kaso at lubhang nadismaya ang mga abogado; iniulat ng NBC Bay Area na nangako silang lalabanan ang mga hatol."
         }
       },
       "plain": {
-        "headline": "Clint Eastwood dies at age 96",
-        "summary": "Clint Eastwood has died. He was 96 years old. KQED and AP via NBC Bay Area reported this. He grew up in Piedmont and went to Oakland Technical High School. Many of his movies showed his Bay Area connections.",
+        "headline": "Former Oakland mayor found guilty of bribery",
+        "summary": "A jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy, and fraud, KQED and NBC Bay Area report. KQED says she faces a maximum sentence of 5 to 20 years in prison on each charge, and her lawyers said they were very disappointed. NBC Bay Area says her lawyers vowed to fight the convictions.",
         "facts": []
       },
       "is_sample": false,
-      "audio_url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-en.mp3",
+      "audio_url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-en.mp3",
       "audio_files": {
         "en": {
-          "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-en.mp3",
+          "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-en.mp3",
           "voice": "en-US-JennyNeural",
-          "duration_seconds": 19,
-          "duration_label": "0:19",
-          "file_size_bytes": 308079,
-          "ai_generated": true,
-          "machine_translated": false
-        },
-        "es": {
-          "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-es.mp3",
-          "voice": "es-US-PalomaNeural",
           "duration_seconds": 24,
           "duration_label": "0:24",
-          "file_size_bytes": 390417,
-          "ai_generated": true,
-          "machine_translated": true
-        },
-        "vi": {
-          "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-vi.mp3",
-          "voice": "en-US-AvaMultilingualNeural",
-          "duration_seconds": 23,
-          "duration_label": "0:23",
-          "file_size_bytes": 370773,
-          "ai_generated": true,
-          "machine_translated": true
-        },
-        "zh": {
-          "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-zh.mp3",
-          "voice": "zh-CN-XiaoxiaoNeural",
-          "duration_seconds": 28,
-          "duration_label": "0:28",
-          "file_size_bytes": 448096,
-          "ai_generated": true,
-          "machine_translated": true
-        },
-        "tl": {
-          "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-tl.mp3",
-          "voice": "fil-PH-BlessicaNeural",
-          "duration_seconds": 27,
-          "duration_label": "0:27",
-          "file_size_bytes": 432213,
-          "ai_generated": true,
-          "machine_translated": true
-        },
-        "plain": {
-          "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-plain.mp3",
-          "voice": "en-US-JennyNeural",
-          "duration_seconds": 27,
-          "duration_label": "0:27",
-          "file_size_bytes": 432213,
-          "ai_generated": true,
-          "machine_translated": false
-        }
-      }
-    },
-    {
-      "slug": "national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa",
-      "tier": "National",
-      "section_slug": "national",
-      "headline": "Holiday storm snarls Christmas Eve travel across US",
-      "summary": "Holiday travel across the United States faces storms and flight disruptions on Christmas Eve. Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled.",
-      "facts": [
-        "Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.",
-        "Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled.",
-        "BBC reports the FAA urged passengers to check their flight status before heading to the airport."
-      ],
-      "proof": [
-        {
-          "fact": 0,
-          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-          "outlet": "Al Jazeera",
-          "published": "2026-12-24T09:59:33.000Z",
-          "quote": "Travellers across the United States are facing disruptions on Christmas Eve after severe weather delayed thousands of flights nationwide."
-        },
-        {
-          "fact": 0,
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC News",
-          "published": "2026-12-24T11:15:33.000Z",
-          "quote": "A stormy Christmas Eve is in store for tens of millions of Americans who will wake on Thursday to high winds, rain and more flight cancellations."
-        },
-        {
-          "fact": 1,
-          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-          "outlet": "Al Jazeera",
-          "published": "2026-12-24T09:59:33.000Z",
-          "quote": "More than 10,000 flights had been delayed across the country by Wednesday night, with over 400 cancelled."
-        },
-        {
-          "fact": 2,
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC News",
-          "published": "2026-12-24T11:15:33.000Z",
-          "quote": "The Federal Aviation Administration (FAA) urged passengers to check their flight status before heading to the airport."
-        }
-      ],
-      "fact_items": [
-        {
-          "index": 0,
-          "text": "Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.",
-          "proofs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-              "outlet": "Al Jazeera",
-              "published": "2026-12-24T09:59:33.000Z",
-              "quote": "Travellers across the United States are facing disruptions on Christmas Eve after severe weather delayed thousands of flights nationwide."
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-              "outlet": "BBC News",
-              "published": "2026-12-24T11:15:33.000Z",
-              "quote": "A stormy Christmas Eve is in store for tens of millions of Americans who will wake on Thursday to high winds, rain and more flight cancellations."
-            }
-          ]
-        },
-        {
-          "index": 1,
-          "text": "Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled.",
-          "proofs": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-              "outlet": "Al Jazeera",
-              "published": "2026-12-24T09:59:33.000Z",
-              "quote": "More than 10,000 flights had been delayed across the country by Wednesday night, with over 400 cancelled."
-            }
-          ]
-        },
-        {
-          "index": 2,
-          "text": "BBC reports the FAA urged passengers to check their flight status before heading to the airport.",
-          "proofs": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-              "outlet": "BBC News",
-              "published": "2026-12-24T11:15:33.000Z",
-              "quote": "The Federal Aviation Administration (FAA) urged passengers to check their flight status before heading to the airport."
-            }
-          ]
-        }
-      ],
-      "corroborated": true,
-      "approval": "two-desk",
-      "publisher_count": 2,
-      "published_at": "2026-12-24T11:15:33.000Z",
-      "primary_source_url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "published": "2026-12-24T11:15:33.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "published": "2026-12-24T09:59:33.000Z",
-          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss"
-        }
-      ],
-      "translations": {
-        "es": {
-          "headline": "Tormenta navideña retrasa vuelos en Nochebuena",
-          "summary": "Al Jazeera y BBC News informan que tormentas interrumpen los viajes de Nochebuena en Estados Unidos. Al Jazeera dice que más de 10,000 vuelos sufrieron retrasos y más de 400 fueron cancelados. BBC News indica que la FAA pidió a los pasajeros verificar el estado de su vuelo antes de ir al aeropuerto."
-        },
-        "vi": {
-          "headline": "Bão ngày lễ làm chậm chuyến bay vào Đêm Giáng sinh",
-          "summary": "Al Jazeera và BBC News đưa tin các cơn bão gây gián đoạn giao thông vào Đêm Giáng sinh tại Mỹ. Al Jazeera cho biết hơn 10,000 chuyến bay bị trì hoãn và hơn 400 chuyến bị hủy. BBC News nói rằng FAA kêu gọi hành khách kiểm tra tình trạng chuyến bay trước khi ra sân bay."
-        },
-        "zh": {
-          "headline": "圣诞前夕节日风暴导致航班延误",
-          "summary": "半岛电视台和BBC新闻报道，圣诞前夕的风暴扰乱了美国的出行。半岛电视台称超过10,000个航班延误，逾400个航班取消。BBC新闻报道，美国联邦航空管理局（FAA）敦促乘客在前往机场前查看航班状态。"
-        },
-        "tl": {
-          "headline": "Mga bagyo sa panahon ng Pasko nagdulot ng abala sa Bisperas ng Pasko",
-          "summary": "Ayon sa Al Jazeera at BBC News, ang mga bagyo ay nagdulot ng abala sa pagbiyahe ngayong Bisperas ng Pasko sa Estados Unidos. Sinabi ng Al Jazeera na mahigit 10,000 na lipad ang naantala at mahigit 400 ang nakansela. Sinabi ng BBC News na hinimok ng FAA ang mga pasahero na suriin ang kanilang lipad bago pumunta sa paliparan."
-        }
-      },
-      "plain": {
-        "headline": "Holiday storms delay flights on Christmas Eve",
-        "summary": "Storms are causing travel problems on Christmas Eve in the United States. Al Jazeera says more than 10,000 flights were delayed and more than 400 were cancelled. BBC News says the FAA told passengers to check their flight status before going to the airport.",
-        "facts": []
-      },
-      "is_sample": false,
-      "audio_url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-en.mp3",
-      "audio_files": {
-        "en": {
-          "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-en.mp3",
-          "voice": "en-US-JennyNeural",
-          "duration_seconds": 22,
-          "duration_label": "0:22",
-          "file_size_bytes": 359071,
+          "file_size_bytes": 391253,
           "ai_generated": true,
           "machine_translated": false
         },
         "es": {
-          "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-es.mp3",
+          "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-es.mp3",
           "voice": "es-US-PalomaNeural",
-          "duration_seconds": 28,
-          "duration_label": "0:28",
-          "file_size_bytes": 454783,
-          "ai_generated": true,
-          "machine_translated": true
-        },
-        "vi": {
-          "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-vi.mp3",
-          "voice": "en-US-AvaMultilingualNeural",
-          "duration_seconds": 24,
-          "duration_label": "0:24",
-          "file_size_bytes": 389999,
-          "ai_generated": true,
-          "machine_translated": true
-        },
-        "zh": {
-          "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-zh.mp3",
-          "voice": "zh-CN-XiaoxiaoNeural",
           "duration_seconds": 29,
           "duration_label": "0:29",
-          "file_size_bytes": 463978,
+          "file_size_bytes": 463142,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "vi": {
+          "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-vi.mp3",
+          "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 26,
+          "duration_label": "0:26",
+          "file_size_bytes": 416749,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "duration_seconds": 31,
+          "duration_label": "0:31",
+          "file_size_bytes": 495743,
           "ai_generated": true,
           "machine_translated": true
         },
         "tl": {
-          "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-tl.mp3",
+          "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-tl.mp3",
           "voice": "fil-PH-BlessicaNeural",
           "duration_seconds": 34,
           "duration_label": "0:34",
-          "file_size_bytes": 539211,
+          "file_size_bytes": 544226,
           "ai_generated": true,
           "machine_translated": true
         },
         "plain": {
-          "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-plain.mp3",
+          "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-plain.mp3",
           "voice": "en-US-JennyNeural",
-          "duration_seconds": 26,
-          "duration_label": "0:26",
-          "file_size_bytes": 410897,
+          "duration_seconds": 32,
+          "duration_label": "0:32",
+          "file_size_bytes": 506192,
           "ai_generated": true,
           "machine_translated": false
         }
       }
     },
     {
-      "slug": "global-us-and-china-extend-trade-truce-by-six-months-a15ab7",
-      "tier": "Global",
-      "section_slug": "global",
-      "headline": "US and China extend trade truce by six months",
-      "summary": "The US and China agreed to extend their trade truce by six months. The extended truce lasts until July 10, 2027, according to AP via NPR.",
+      "slug": "state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4",
+      "tier": "State",
+      "section_slug": "state",
+      "headline": "California regulators propose $2.5 million penalty against Waymo",
+      "summary": "California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it. KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date.",
       "facts": [
-        "The US and China agreed to extend their trade truce by six months.",
-        "The extended truce lasts until July 10, 2027, according to AP via NPR.",
-        "BBC reports the existing truce was set to expire on 10 January."
+        "California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it.",
+        "KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date.",
+        "Local News Matters reports Waymo said eight markets outside California allow the practice.",
+        "KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025."
       ],
       "proof": [
         {
           "fact": 0,
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC News",
-          "published": "2026-12-24T14:25:11.000Z",
-          "quote": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday."
+          "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+          "outlet": "KQED",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "would dispute a proposed $2.5 million penalty from state regulators"
         },
         {
           "fact": 0,
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-          "outlet": "AP via NPR",
-          "published": "2026-12-24T06:33:05.000Z",
-          "quote": "announced they are extending their trade truce by six months, until July"
+          "url": "https://localnewsmatters.org/2026/12/24/waymo-unaccompanied-minors-proposed-penalty/",
+          "outlet": "Local News Matters",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "California regulators are proposing a $2.5 million penalty for the automated ride-hailing company Waymo"
         },
         {
           "fact": 1,
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-          "outlet": "AP via NPR",
-          "published": "2026-12-24T06:33:05.000Z",
-          "quote": "The truce, which will last until July 10, 2027, came after Trump waged a trade war with China"
+          "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+          "outlet": "KQED",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "subject to approval by the body’s commissioners at a future date"
         },
         {
           "fact": 2,
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC News",
-          "published": "2026-12-24T14:25:11.000Z",
-          "quote": "was set to expire on 10 January."
+          "url": "https://localnewsmatters.org/2026/12/24/waymo-unaccompanied-minors-proposed-penalty/",
+          "outlet": "Local News Matters",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "A Waymo spokesperson said eight markets it operates in outside of California allow the practice"
+        },
+        {
+          "fact": 3,
+          "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+          "outlet": "KQED",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "The proposed order pins Waymo with 387 violations of that rule between Aug. 1, 2023 and July 31, 2025"
+        },
+        {
+          "fact": 3,
+          "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+          "outlet": "KQED",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "the agency has prohibited any robotaxi company from transporting minors unless they are with an adult"
         }
       ],
       "fact_items": [
         {
           "index": 0,
-          "text": "The US and China agreed to extend their trade truce by six months.",
+          "text": "California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it.",
           "proofs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "outlet": "BBC News",
-              "published": "2026-12-24T14:25:11.000Z",
-              "quote": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday."
+              "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+              "outlet": "KQED",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "would dispute a proposed $2.5 million penalty from state regulators"
             },
             {
-              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-              "outlet": "AP via NPR",
-              "published": "2026-12-24T06:33:05.000Z",
-              "quote": "announced they are extending their trade truce by six months, until July"
+              "url": "https://localnewsmatters.org/2026/12/24/waymo-unaccompanied-minors-proposed-penalty/",
+              "outlet": "Local News Matters",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "California regulators are proposing a $2.5 million penalty for the automated ride-hailing company Waymo"
             }
           ]
         },
         {
           "index": 1,
-          "text": "The extended truce lasts until July 10, 2027, according to AP via NPR.",
+          "text": "KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date.",
           "proofs": [
             {
-              "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-              "outlet": "AP via NPR",
-              "published": "2026-12-24T06:33:05.000Z",
-              "quote": "The truce, which will last until July 10, 2027, came after Trump waged a trade war with China"
+              "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+              "outlet": "KQED",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "subject to approval by the body’s commissioners at a future date"
             }
           ]
         },
         {
           "index": 2,
-          "text": "BBC reports the existing truce was set to expire on 10 January.",
+          "text": "Local News Matters reports Waymo said eight markets outside California allow the practice.",
           "proofs": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "outlet": "BBC News",
-              "published": "2026-12-24T14:25:11.000Z",
-              "quote": "was set to expire on 10 January."
+              "url": "https://localnewsmatters.org/2026/12/24/waymo-unaccompanied-minors-proposed-penalty/",
+              "outlet": "Local News Matters",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "A Waymo spokesperson said eight markets it operates in outside of California allow the practice"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025.",
+          "proofs": [
+            {
+              "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+              "outlet": "KQED",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "The proposed order pins Waymo with 387 violations of that rule between Aug. 1, 2023 and July 31, 2025"
+            },
+            {
+              "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+              "outlet": "KQED",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "the agency has prohibited any robotaxi company from transporting minors unless they are with an adult"
             }
           ]
         }
@@ -516,97 +385,675 @@
       "corroborated": true,
       "approval": "two-desk",
       "publisher_count": 2,
-      "published_at": "2026-12-24T14:25:11.000Z",
-      "primary_source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "primary_source_url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
       "sources": [
         {
-          "outlet": "BBC News",
-          "published": "2026-12-24T14:25:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          "outlet": "Local News Matters",
+          "published": "2026-12-24T00:00:00.000Z",
+          "url": "https://localnewsmatters.org/2026/12/24/waymo-unaccompanied-minors-proposed-penalty/"
         },
         {
-          "outlet": "AP via NPR",
-          "published": "2026-12-24T06:33:05.000Z",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+          "outlet": "KQED",
+          "published": "2026-12-23T00:00:00.000Z",
+          "url": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/"
         }
       ],
       "translations": {
         "es": {
-          "headline": "EEUU y China extienden tregua comercial seis meses",
-          "summary": "BBC News y AP vía NPR informan que Estados Unidos y China acordaron extender su tregua comercial seis meses. AP vía NPR dice que la tregua durará hasta el 10 de julio de 2027. BBC News señala que la tregua anterior estaba programada para expirar el 10 de enero."
+          "headline": "California propone multa de $2.5M a Waymo",
+          "summary": "KQED y Local News Matters informan que reguladores propusieron una multa de $2.5 millones contra Waymo señalando 387 presuntas infracciones al transportar menores sin un adulto. KQED dice que Waymo disputará la sanción y que además necesita aprobación de los comisionados de la CPUC. Waymo afirma que ocho mercados fuera de California permiten la práctica."
         },
         "vi": {
-          "headline": "Mỹ và Trung Quốc kéo dài thỏa thuận thương mại thêm sáu tháng",
-          "summary": "BBC News và AP qua NPR đưa tin Mỹ và Trung Quốc đồng ý gia hạn thỏa thuận thương mại thêm sáu tháng. AP qua NPR cho biết thỏa thuận sẽ kéo dài đến ngày 10 tháng 7 năm 2027. BBC News nói thỏa thuận cũ dự kiến hết hạn vào ngày 10 tháng 1."
+          "headline": "California đề xuất phạt Waymo 2,5 triệu USD",
+          "summary": "KQED và Local News Matters đưa tin cơ quan quản lý đề xuất phạt Waymo 2,5 triệu USD, nêu 387 vi phạm quy định cấm chở trẻ vị thành niên không có người lớn đi cùng. KQED cho biết Waymo sẽ phản đối án phạt này, và án phạt cũng cần sự phê duyệt của các ủy viên CPUC. Waymo nói tám thị trường ngoài California cho phép việc này."
         },
         "zh": {
-          "headline": "美中延长贸易休战协议六个月",
-          "summary": "BBC新闻和AP经NPR报道，美国和中国同意将贸易休战协议延长六个月。AP经NPR称，休战将持续到2027年7月10日。BBC新闻报道，原休战协议原定于1月10日到期。"
+          "headline": "加州提议对Waymo处以250万美元罚款",
+          "summary": "KQED和Local News Matters报道，监管机构提议对Waymo处以250万美元罚款，指其存在387起违规运送无成人陪同未成年人的行为。KQED称Waymo将对该处罚提出异议，此外该处罚仍需CPUC委员批准。Waymo表示加州以外有八个市场允许这一做法。"
         },
         "tl": {
-          "headline": "Pinalawig ng US at China ang kasunduan sa kalakalan ng anim na buwan",
-          "summary": "Ayon sa BBC News at AP via NPR, ang Estados Unidos at China ay sumang-ayon na pahabain ang kanilang kasunduan sa kalakalan ng anim na buwan. Sinabi ng AP via NPR na ang kasunduan ay tatagal hanggang Hulyo 10, 2027. Sinabi ng BBC News na ang lumang kasunduan ay nakatakdang mag-expire noong Enero 10."
+          "headline": "Nagmungkahi ang California ng $2.5M multa sa Waymo",
+          "summary": "Iniulat ng KQED at Local News Matters na nagmungkahi ang mga regulator ng $2.5 milyong multa laban sa Waymo dahil sa umano'y 387 paglabag sa pagbabawal ng pagsakay ng menor de edad nang walang kasamang nakatatanda. Sinabi ng KQED na tututulan ito ng Waymo at hiwalay pang kailangan ang pag-apruba ng mga komisyoner ng CPUC. Sinabi ng Waymo na walong pamilihan sa labas ng California ang nagpapahintulot nito."
         }
       },
       "plain": {
-        "headline": "US and China extend trade truce by six months",
-        "summary": "BBC News and AP via NPR report that the United States and China agreed to extend their trade truce by six months. AP via NPR says the truce will now last until July 10, 2027. BBC News says the old truce was going to end on January 10.",
+        "headline": "California proposes $2.5M fine for Waymo",
+        "summary": "State regulators proposed a $2.5 million fine against Waymo, citing 387 violations for carrying riders under 18 without an adult, KQED and Local News Matters report. KQED says Waymo will fight the fine, and separately the CPUC commissioners must approve it. Waymo says eight markets outside California allow this, Local News Matters reports.",
         "facts": []
       },
       "is_sample": false,
-      "audio_url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-en.mp3",
+      "audio_url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-en.mp3",
       "audio_files": {
         "en": {
-          "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-en.mp3",
+          "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-en.mp3",
           "voice": "en-US-JennyNeural",
-          "duration_seconds": 21,
-          "duration_label": "0:21",
-          "file_size_bytes": 336501,
+          "duration_seconds": 30,
+          "duration_label": "0:30",
+          "file_size_bytes": 476099,
           "ai_generated": true,
           "machine_translated": false
         },
         "es": {
-          "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-es.mp3",
+          "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-es.mp3",
           "voice": "es-US-PalomaNeural",
-          "duration_seconds": 29,
-          "duration_label": "0:29",
-          "file_size_bytes": 464814,
+          "duration_seconds": 33,
+          "duration_label": "0:33",
+          "file_size_bytes": 523746,
           "ai_generated": true,
           "machine_translated": true
         },
         "vi": {
-          "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-vi.mp3",
+          "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-vi.mp3",
           "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 31,
+          "duration_label": "0:31",
+          "file_size_bytes": 491146,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "duration_seconds": 35,
+          "duration_label": "0:35",
+          "file_size_bytes": 553839,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "tl": {
+          "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-tl.mp3",
+          "voice": "fil-PH-BlessicaNeural",
+          "duration_seconds": 40,
+          "duration_label": "0:40",
+          "file_size_bytes": 639939,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "plain": {
+          "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-plain.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 36,
+          "duration_label": "0:36",
+          "file_size_bytes": 573066,
+          "ai_generated": true,
+          "machine_translated": false
+        }
+      }
+    },
+    {
+      "slug": "national-trump-signs-five-year-farm-bill-into-law-3366df",
+      "tier": "National",
+      "section_slug": "national",
+      "headline": "Trump signs five-year farm bill into law",
+      "summary": "President Trump signed the 2026 farm bill into law. CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023.",
+      "facts": [
+        "President Trump signed the 2026 farm bill into law.",
+        "CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023.",
+        "CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices."
+      ],
+      "proof": [
+        {
+          "fact": 0,
+          "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+          "outlet": "The White House",
+          "published": "2026-12-23T00:00:00.000Z",
+          "quote": "the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill since 2018"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "President Trump on Wednesday signed the farm bill"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "It's the first farm bill Congress has passed since 2018"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "The last farm bill expired in 2023"
+        },
+        {
+          "fact": 2,
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "The farm bill offers a safety net for farmers and ranchers amid volatile crop prices"
+        }
+      ],
+      "fact_items": [
+        {
+          "index": 0,
+          "text": "President Trump signed the 2026 farm bill into law.",
+          "proofs": [
+            {
+              "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+              "outlet": "The White House",
+              "published": "2026-12-23T00:00:00.000Z",
+              "quote": "the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill since 2018"
+            },
+            {
+              "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+              "outlet": "CBS News",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "President Trump on Wednesday signed the farm bill"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023.",
+          "proofs": [
+            {
+              "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+              "outlet": "CBS News",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "It's the first farm bill Congress has passed since 2018"
+            },
+            {
+              "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+              "outlet": "CBS News",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "The last farm bill expired in 2023"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices.",
+          "proofs": [
+            {
+              "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+              "outlet": "CBS News",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "The farm bill offers a safety net for farmers and ranchers amid volatile crop prices"
+            }
+          ]
+        }
+      ],
+      "corroborated": true,
+      "approval": "two-desk",
+      "publisher_count": 2,
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "primary_source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
+        },
+        {
+          "outlet": "The White House",
+          "published": "2026-12-23T00:00:00.000Z",
+          "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+        }
+      ],
+      "translations": {
+        "es": {
+          "headline": "Trump firma ley agrícola quinquenal",
+          "summary": "The White House y CBS News informan que el presidente Trump promulgó la ley agrícola de 2026. CBS News señala que es la primera desde 2018 tras vencer la anterior en 2023, dando una red de seguridad a los agricultores."
+        },
+        "vi": {
+          "headline": "Ông Trump ký đạo luật nông trại năm năm",
+          "summary": "The White House và CBS News đưa tin Tổng thống Trump đã ký ban hành đạo luật nông trại năm 2026. CBS News cho biết đây là đạo luật đầu tiên kể từ năm 2018 sau khi đạo luật trước hết hạn vào năm 2023, tạo mạng lưới an toàn cho nông dân."
+        },
+        "zh": {
+          "headline": "特朗普签署五年期农业法案",
+          "summary": "The White House和CBS News报道，特朗普总统已签署2026年农业法案使之成为法律。CBS News称这是自2018年以来的首部农业法案，接替2023年到期的旧法案，为农民提供安全保障。"
+        },
+        "tl": {
+          "headline": "Nilagdaan ni Trump ang limang-taong farm bill",
+          "summary": "Iniulat ng The White House at CBS News na nilagdaan ni Pangulong Trump ang 2026 farm bill bilang batas. Sinabi ng CBS News na ito ang unang batas mula 2018 kasunod ng nag-expire noong 2023, na nagbibigay ng safety net sa mga magsasaka."
+        }
+      },
+      "plain": {
+        "headline": "Trump signs five-year farm bill",
+        "summary": "President Trump signed the 2026 farm bill into law, The White House and CBS News report. CBS News says it is the first farm bill Congress passed since 2018. The last bill ended in 2023. The law helps protect farmers when crop prices change fast.",
+        "facts": []
+      },
+      "is_sample": false,
+      "audio_url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-en.mp3",
+      "audio_files": {
+        "en": {
+          "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-en.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 21,
+          "duration_label": "0:21",
+          "file_size_bytes": 341098,
+          "ai_generated": true,
+          "machine_translated": false
+        },
+        "es": {
+          "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-es.mp3",
+          "voice": "es-US-PalomaNeural",
+          "duration_seconds": 24,
+          "duration_label": "0:24",
+          "file_size_bytes": 391253,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "vi": {
+          "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-vi.mp3",
+          "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 24,
+          "duration_label": "0:24",
+          "file_size_bytes": 389582,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "duration_seconds": 27,
+          "duration_label": "0:27",
+          "file_size_bytes": 428034,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "tl": {
+          "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-tl.mp3",
+          "voice": "fil-PH-BlessicaNeural",
+          "duration_seconds": 29,
+          "duration_label": "0:29",
+          "file_size_bytes": 463142,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "plain": {
+          "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-plain.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 28,
+          "duration_label": "0:28",
+          "file_size_bytes": 448514,
+          "ai_generated": true,
+          "machine_translated": false
+        }
+      }
+    },
+    {
+      "slug": "national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5",
+      "tier": "National",
+      "section_slug": "national",
+      "headline": "U.S. diesel falls below $5 a gallon for first time since July",
+      "summary": "U.S. diesel prices fell below $5 a gallon for the first time since July. CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA.",
+      "facts": [
+        "U.S. diesel prices fell below $5 a gallon for the first time since July.",
+        "CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA."
+      ],
+      "proof": [
+        {
+          "fact": 0,
+          "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "have fallen below $5 a gallon for the first time since July 15"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+          "outlet": "NPR",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "For the first time in months, a gallon of diesel costs less than $5."
+        },
+        {
+          "fact": 1,
+          "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "The average cost of diesel on Thursday was $4.99, down from $5.80 a month ago, according to AAA"
+        }
+      ],
+      "fact_items": [
+        {
+          "index": 0,
+          "text": "U.S. diesel prices fell below $5 a gallon for the first time since July.",
+          "proofs": [
+            {
+              "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+              "outlet": "CBS News",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "have fallen below $5 a gallon for the first time since July 15"
+            },
+            {
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+              "outlet": "NPR",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "For the first time in months, a gallon of diesel costs less than $5."
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA.",
+          "proofs": [
+            {
+              "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+              "outlet": "CBS News",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "The average cost of diesel on Thursday was $4.99, down from $5.80 a month ago, according to AAA"
+            }
+          ]
+        }
+      ],
+      "corroborated": true,
+      "approval": "two-desk",
+      "publisher_count": 2,
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "primary_source_url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "published": "2026-12-24T00:00:00.000Z",
+          "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
+        },
+        {
+          "outlet": "NPR",
+          "published": "2026-12-24T00:00:00.000Z",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars"
+        }
+      ],
+      "translations": {
+        "es": {
+          "headline": "El diésel en EE. UU. baja de $5",
+          "summary": "CBS News y NPR informan que el diésel en Estados Unidos cayó por debajo de $5 por galón. CBS News indica que es la primera vez desde julio, con un promedio de $4.99 el jueves según AAA, frente a $5.80 un mes antes."
+        },
+        "vi": {
+          "headline": "Giá dầu diesel tại Mỹ giảm dưới $5",
+          "summary": "CBS News và NPR đưa tin giá dầu diesel tại Mỹ đã giảm xuống dưới $5 mỗi gallon. CBS News cho biết đây là lần đầu tiên kể từ tháng Bảy, với mức trung bình hôm thứ Năm theo AAA là $4.99, giảm từ $5.80 một tháng trước đó."
+        },
+        "zh": {
+          "headline": "美国柴油价格跌破5美元",
+          "summary": "CBS News和NPR报道，美国柴油价格跌破每加仑5美元。CBS News称这是自7月以来的首次，据AAA统计，周四平均价格为4.99美元，低于一个月前的5.80美元。"
+        },
+        "tl": {
+          "headline": "Bumaba sa $5 ang diesel sa U.S.",
+          "summary": "Iniulat ng CBS News at NPR na bumaba sa mababa sa $5 kada galon ang presyo ng diesel sa U.S. Sinabi ng CBS News na ito ang unang pagkakataon mula noong Hulyo, na may average na $4.99 noong Huwebes ayon sa AAA, mula sa $5.80 isang buwan ang nakalipas."
+        }
+      },
+      "plain": {
+        "headline": "U.S. diesel drops under $5",
+        "summary": "U.S. diesel prices fell below $5 a gallon, CBS News and NPR report. CBS News says this is the first time since July. The average price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA.",
+        "facts": []
+      },
+      "is_sample": false,
+      "audio_url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-en.mp3",
+      "audio_files": {
+        "en": {
+          "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-en.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 27,
+          "duration_label": "0:27",
+          "file_size_bytes": 426362,
+          "ai_generated": true,
+          "machine_translated": false
+        },
+        "es": {
+          "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-es.mp3",
+          "voice": "es-US-PalomaNeural",
+          "duration_seconds": 28,
+          "duration_label": "0:28",
+          "file_size_bytes": 440991,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "vi": {
+          "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-vi.mp3",
+          "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 24,
+          "duration_label": "0:24",
+          "file_size_bytes": 381222,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
           "duration_seconds": 25,
           "duration_label": "0:25",
           "file_size_bytes": 407554,
           "ai_generated": true,
           "machine_translated": true
         },
-        "zh": {
-          "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-zh.mp3",
-          "voice": "zh-CN-XiaoxiaoNeural",
-          "duration_seconds": 28,
-          "duration_label": "0:28",
-          "file_size_bytes": 445170,
-          "ai_generated": true,
-          "machine_translated": true
-        },
         "tl": {
-          "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-tl.mp3",
+          "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-tl.mp3",
           "voice": "fil-PH-BlessicaNeural",
-          "duration_seconds": 34,
-          "duration_label": "0:34",
-          "file_size_bytes": 547988,
+          "duration_seconds": 31,
+          "duration_label": "0:31",
+          "file_size_bytes": 497833,
           "ai_generated": true,
           "machine_translated": true
         },
         "plain": {
-          "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-plain.mp3",
+          "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-plain.mp3",
           "voice": "en-US-JennyNeural",
           "duration_seconds": 28,
           "duration_label": "0:28",
-          "file_size_bytes": 453111,
+          "file_size_bytes": 446842,
+          "ai_generated": true,
+          "machine_translated": false
+        }
+      }
+    },
+    {
+      "slug": "global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842",
+      "tier": "Global",
+      "section_slug": "global",
+      "headline": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+      "summary": "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan. NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province.",
+      "facts": [
+        "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.",
+        "NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province.",
+        "PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility.",
+        "NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack."
+      ],
+      "proof": [
+        {
+          "fact": 0,
+          "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people"
+        },
+        {
+          "fact": 0,
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "outlet": "AP via NPR",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "killing at least 27 people and wounding about 20 others in one of the deadliest"
+        },
+        {
+          "fact": 1,
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "outlet": "AP via NPR",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province"
+        },
+        {
+          "fact": 2,
+          "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "Police laid the blame on militant groups, including the Pakistani Taliban, though no organization has claimed responsibility"
+        },
+        {
+          "fact": 3,
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "outlet": "AP via NPR",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "No one immediately claimed responsibility for the bombing. Pakistani Taliban denied involvement"
+        },
+        {
+          "fact": 3,
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "outlet": "AP via NPR",
+          "published": "2026-12-24T00:00:00.000Z",
+          "quote": "In a statement, TTP condemned the attack and said its targets were security forces"
+        }
+      ],
+      "fact_items": [
+        {
+          "index": 0,
+          "text": "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.",
+          "proofs": [
+            {
+              "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people"
+            },
+            {
+              "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+              "outlet": "AP via NPR",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "killing at least 27 people and wounding about 20 others in one of the deadliest"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province.",
+          "proofs": [
+            {
+              "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+              "outlet": "AP via NPR",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility.",
+          "proofs": [
+            {
+              "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+              "outlet": "PBS NewsHour",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "Police laid the blame on militant groups, including the Pakistani Taliban, though no organization has claimed responsibility"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack.",
+          "proofs": [
+            {
+              "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+              "outlet": "AP via NPR",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "No one immediately claimed responsibility for the bombing. Pakistani Taliban denied involvement"
+            },
+            {
+              "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+              "outlet": "AP via NPR",
+              "published": "2026-12-24T00:00:00.000Z",
+              "quote": "In a statement, TTP condemned the attack and said its targets were security forces"
+            }
+          ]
+        }
+      ],
+      "corroborated": true,
+      "approval": "two-desk",
+      "publisher_count": 2,
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "primary_source_url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour",
+          "published": "2026-12-24T00:00:00.000Z",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
+        },
+        {
+          "outlet": "AP via NPR",
+          "published": "2026-12-24T00:00:00.000Z",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        }
+      ],
+      "translations": {
+        "es": {
+          "headline": "Atentado suicida en funeral en Pakistán deja 27 muertos",
+          "summary": "PBS NewsHour y AP via NPR informan que un atacante suicida mató al menos a 27 personas en un funeral en el noroeste de Pakistán. AP via NPR señala que ocurrió en Qambar Khel, Khyber Pakhtunkhwa; PBS dice que la policía culpó a militantes y ningún grupo lo reivindicó."
+        },
+        "vi": {
+          "headline": "Đánh bom liều chết tại đám tang Pakistan làm 27 người chết",
+          "summary": "PBS NewsHour và AP via NPR đưa tin một vụ đánh bom liều chết đã làm ít nhất 27 người thiệt mạng tại một đám tang ở tây bắc Pakistan. AP via NPR nêu địa điểm là Qambar Khel, Khyber Pakhtunkhwa; PBS cho biết cảnh sát đổ lỗi cho các nhóm vũ trang và chưa có nhóm nào nhận trách nhiệm."
+        },
+        "zh": {
+          "headline": "巴基斯坦葬礼自杀式袭击致27人死亡",
+          "summary": "PBS NewsHour和AP via NPR报道，一名自杀式袭击者在巴基斯坦西北部一场葬礼上造成至少27人死亡。AP via NPR指出袭击发生在开伯尔-普什图省的Qambar Khel村；PBS称警方归咎于武装分子，尚无组织宣称负责。"
+        },
+        "tl": {
+          "headline": "Pagpapasabog sa libing sa Pakistan ikinamatay ng 27",
+          "summary": "Iniulat ng PBS NewsHour at AP via NPR na pumatay ang isang suicide bomber ng hindi bababa sa 27 katao sa isang libing sa hilagang-kanluran ng Pakistan. Pinangalanan ng AP via NPR ang Qambar Khel, Khyber Pakhtunkhwa; sinabi ng PBS na sinisi ng pulisya ang mga militante at walang grupong umako."
+        }
+      },
+      "plain": {
+        "headline": "Suicide bombing at Pakistan funeral kills 27",
+        "summary": "A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan, PBS NewsHour and AP via NPR report. AP via NPR says it happened in Qambar Khel, Khyber Pakhtunkhwa. PBS says police blamed militants and no group claimed the attack, while AP via NPR says the Pakistani Taliban denied involvement.",
+        "facts": []
+      },
+      "is_sample": false,
+      "audio_url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-en.mp3",
+      "audio_files": {
+        "en": {
+          "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-en.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 25,
+          "duration_label": "0:25",
+          "file_size_bytes": 407136,
+          "ai_generated": true,
+          "machine_translated": false
+        },
+        "es": {
+          "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-es.mp3",
+          "voice": "es-US-PalomaNeural",
+          "duration_seconds": 29,
+          "duration_label": "0:29",
+          "file_size_bytes": 465232,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "vi": {
+          "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-vi.mp3",
+          "voice": "en-US-AvaMultilingualNeural",
+          "duration_seconds": 26,
+          "duration_label": "0:26",
+          "file_size_bytes": 423854,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "zh": {
+          "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-zh.mp3",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "duration_seconds": 32,
+          "duration_label": "0:32",
+          "file_size_bytes": 506192,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "tl": {
+          "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-tl.mp3",
+          "voice": "fil-PH-BlessicaNeural",
+          "duration_seconds": 32,
+          "duration_label": "0:32",
+          "file_size_bytes": 514551,
+          "ai_generated": true,
+          "machine_translated": true
+        },
+        "plain": {
+          "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-plain.mp3",
+          "voice": "en-US-JennyNeural",
+          "duration_seconds": 34,
+          "duration_label": "0:34",
+          "file_size_bytes": 540465,
           "ai_generated": true,
           "machine_translated": false
         }

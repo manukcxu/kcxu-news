@@ -1,96 +1,169 @@
 {
   "title": "KCXU 92.7 FM News",
-  "updated_at": "2026-12-24T19:45:35.263Z",
+  "updated_at": "2026-12-25T15:45:37.790Z",
   "coverPath": "/podcast/cover-3000.png",
   "engine": "podcastfy (EdgeTTS free two-host neural voices across EN/ES/VI/ZH/TL)",
   "radioCoLatestPath": "/podcast/latest.mp3",
   "episodes": [
     {
-      "guid": "kcxu-podcastfy-2026-12-24-en",
+      "guid": "kcxu-podcastfy-2026-12-25-en",
       "lang": "en",
       "nativeName": "English",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM News — December 24, 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-podcast.mp3",
+      "title": "KCXU 92.7 FM News — December 25, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-podcast.mp3",
       "latestAudioPath": "/podcast/latest.mp3",
       "rssPath": "/podcast.xml",
-      "fileSizeBytes": 1819002,
-      "durationSeconds": 114,
-      "durationLabel": "1:54",
-      "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (Regional: Clint Eastwood dies at 96; National: Holiday storm snarls Christmas Eve travel across US; Global: US and China extend trade truce by six months). Source links come first at kcxu.news.",
-      "cuesCount": 8,
+      "fileSizeBytes": 3432324,
+      "durationSeconds": 214,
+      "durationLabel": "3:34",
+      "summary": "Two-host AI-narrated Podcastfy briefing covering 5 proven KCXU 92.7 FM stories (Regional: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud; State: California regulators propose $2.5 million penalty against Waymo; National: Trump signs five-year farm bill into law; National: U.S. diesel falls below $5 a gallon for first time since July; Global: Suicide bomber kills at least 27 at funeral in northwestern Pakistan). Source links come first at kcxu.news.",
+      "cuesCount": 12,
       "transcript": [
         {
           "index": 1,
           "speaker": "Host 1",
           "startSec": 0,
-          "endSec": 18.05,
+          "endSec": 18.02,
           "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 25, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Host 2",
-          "startSec": 18.4,
-          "endSec": 30.09,
+          "startSec": 18.37,
+          "endSec": 35.58,
           "timestamp": "0:18",
-          "text": "Host 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96."
+          "text": "Host 2: Regional news: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. According to KQED and NBC Bay Area, A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud."
         },
         {
           "index": 3,
           "speaker": "Host 1",
-          "startSec": 30.44,
-          "endSec": 41.84,
-          "timestamp": "0:30",
-          "text": "Host 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots."
+          "startSec": 35.93,
+          "endSec": 52.73,
+          "timestamp": "0:35",
+          "text": "Host 1: KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count. KQED reports Thao's legal teams said they were very disappointed with the result. NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions."
         },
         {
           "index": 4,
           "speaker": "Host 1",
-          "startSec": 42.19,
-          "endSec": 56.01,
-          "timestamp": "0:42",
-          "text": "Host 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve."
+          "startSec": 53.08,
+          "endSec": 72.86,
+          "timestamp": "0:53",
+          "text": "Host 1: State news: California regulators propose $2.5 million penalty against Waymo. According to Local News Matters and KQED, California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it."
         },
         {
           "index": 5,
           "speaker": "Host 2",
-          "startSec": 56.36,
-          "endSec": 70.21,
-          "timestamp": "0:56",
-          "text": "Host 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport."
+          "startSec": 73.21,
+          "endSec": 102.1,
+          "timestamp": "1:13",
+          "text": "Host 2: KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date. Local News Matters reports Waymo said eight markets outside California allow the practice. KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025."
         },
         {
           "index": 6,
           "speaker": "Host 2",
-          "startSec": 70.56,
-          "endSec": 84.17,
-          "timestamp": "1:10",
-          "text": "Host 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months."
+          "startSec": 102.45,
+          "endSec": 114.12,
+          "timestamp": "1:42",
+          "text": "Host 2: National news: Trump signs five-year farm bill into law. According to CBS News and The White House, President Trump signed the 2026 farm bill into law."
         },
         {
           "index": 7,
           "speaker": "Host 1",
-          "startSec": 84.52,
-          "endSec": 96.2,
-          "timestamp": "1:24",
-          "text": "Host 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January."
+          "startSec": 114.47,
+          "endSec": 129.97,
+          "timestamp": "1:54",
+          "text": "Host 1: CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023. CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices."
         },
         {
           "index": 8,
+          "speaker": "Host 1",
+          "startSec": 130.32,
+          "endSec": 144.29,
+          "timestamp": "2:10",
+          "text": "Host 1: National news: U.S. diesel falls below $5 a gallon for first time since July. According to CBS News and NPR, U.S. diesel prices fell below $5 a gallon for the first time since July."
+        },
+        {
+          "index": 9,
           "speaker": "Host 2",
-          "startSec": 96.55,
-          "endSec": 113.62,
-          "timestamp": "1:36",
+          "startSec": 144.64,
+          "endSec": 155.54,
+          "timestamp": "2:24",
+          "text": "Host 2: CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA."
+        },
+        {
+          "index": 10,
+          "speaker": "Host 2",
+          "startSec": 155.89,
+          "endSec": 172.33,
+          "timestamp": "2:35",
+          "text": "Host 2: Global news: Suicide bomber kills at least 27 at funeral in northwestern Pakistan. According to PBS NewsHour and AP via NPR, A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan."
+        },
+        {
+          "index": 11,
+          "speaker": "Host 1",
+          "startSec": 172.68,
+          "endSec": 197.04,
+          "timestamp": "2:52",
+          "text": "Host 1: NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province. PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility. NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack."
+        },
+        {
+          "index": 12,
+          "speaker": "Host 2",
+          "startSec": 197.39,
+          "endSec": 214.45,
+          "timestamp": "3:17",
           "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
         }
       ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96.\nHost 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots.\nHost 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.\nHost 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport.\nHost 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months.\nHost 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-podcast-transcript.txt",
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 25, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. According to KQED and NBC Bay Area, A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud.\nHost 1: KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count. KQED reports Thao's legal teams said they were very disappointed with the result. NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions.\nHost 1: State news: California regulators propose $2.5 million penalty against Waymo. According to Local News Matters and KQED, California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it.\nHost 2: KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date. Local News Matters reports Waymo said eight markets outside California allow the practice. KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025.\nHost 2: National news: Trump signs five-year farm bill into law. According to CBS News and The White House, President Trump signed the 2026 farm bill into law.\nHost 1: CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023. CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices.\nHost 1: National news: U.S. diesel falls below $5 a gallon for first time since July. According to CBS News and NPR, U.S. diesel prices fell below $5 a gallon for the first time since July.\nHost 2: CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA.\nHost 2: Global news: Suicide bomber kills at least 27 at funeral in northwestern Pakistan. According to PBS NewsHour and AP via NPR, A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.\nHost 1: NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province. PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility. NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-podcast-transcript.txt",
+      "youtubeUrl": null
+    },
+    {
+      "guid": "kcxu-news-2026-12-24",
+      "date": "2026-12-24",
+      "engine": "piper-briefing",
+      "title": "KCXU 92.7 FM News — December 24, 2026",
+      "pubDateIso": "2026-12-25T15:45:32.204Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:45:32 GMT",
+      "filename": "kcxu-news-2026-12-24.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-24.mp3",
+      "fileSizeBytes": 578644,
+      "durationSeconds": 48,
+      "durationLabel": "0:48",
+      "summary": "KQED and AP via NBC Bay Area report that Clint Eastwood died at age 96. KQED says he spent his youth in Piedmont and attended Oakland Technical High School, and that his films showcased his Bay Area roots. Al Jazeera and BBC News report holiday storms are disrupting Christmas Eve travel. Al Jazeera says more than 10,000 flights were delayed and over 400 cancelled. BBC News says the FAA urged passengers to check flight status. BBC News and AP via NPR report the US and China extended their trade truce six months. AP via NPR says the deadline is now July 10, 2027. BBC News says the truce was to expire January 10. (AI-generated narration from verified KCXU 92.7 FM newsroom facts.)",
+      "cuesCount": 3,
+      "transcript": [
+        {
+          "index": 1,
+          "startSec": 0,
+          "endSec": 14.43,
+          "timestamp": "0:00",
+          "text": "KQED and AP via NBC Bay Area report that Clint Eastwood died at age 96. KQED says he spent his youth in Piedmont and attended Oakland Technical High School, and that his films showcased his Bay Area roots."
+        },
+        {
+          "index": 2,
+          "startSec": 14.93,
+          "endSec": 30.34,
+          "timestamp": "0:14",
+          "text": "Al Jazeera and BBC News report holiday storms are disrupting Christmas Eve travel. Al Jazeera says more than 10,000 flights were delayed and over 400 cancelled. BBC News says the FAA urged passengers to check flight status."
+        },
+        {
+          "index": 3,
+          "startSec": 30.84,
+          "endSec": 47.44,
+          "timestamp": "0:30",
+          "text": "BBC News and AP via NPR report the US and China extended their trade truce six months. AP via NPR says the deadline is now July 10, 2027. BBC News says the truce was to expire January 10."
+        }
+      ],
+      "transcriptText": "KQED and AP via NBC Bay Area report that Clint Eastwood died at age 96. KQED says he spent his youth in Piedmont and attended Oakland Technical High School, and that his films showcased his Bay Area roots. Al Jazeera and BBC News report holiday storms are disrupting Christmas Eve travel. Al Jazeera says more than 10,000 flights were delayed and over 400 cancelled. BBC News says the FAA urged passengers to check flight status. BBC News and AP via NPR report the US and China extended their trade truce six months. AP via NPR says the deadline is now July 10, 2027. BBC News says the truce was to expire January 10.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-24-transcript.txt",
       "youtubeUrl": null
     },
     {
@@ -98,8 +171,8 @@
       "date": "2026-12-23",
       "engine": "piper-briefing",
       "title": "KCXU 92.7 FM News — December 23, 2026",
-      "pubDateIso": "2026-12-24T19:45:30.969Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 19:45:30 GMT",
+      "pubDateIso": "2026-12-25T15:45:32.124Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:45:32 GMT",
       "filename": "kcxu-news-2026-12-23.mp3",
       "audioPath": "/podcast/kcxu-news-2026-12-23.mp3",
       "fileSizeBytes": 649156,
@@ -139,8 +212,8 @@
       "date": "2026-12-22",
       "engine": "piper-briefing",
       "title": "KCXU 92.7 FM News — December 22, 2026",
-      "pubDateIso": "2026-12-24T19:45:31.034Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 19:45:31 GMT",
+      "pubDateIso": "2026-12-25T15:45:32.182Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:45:32 GMT",
       "filename": "kcxu-news-2026-12-22.mp3",
       "audioPath": "/podcast/kcxu-news-2026-12-22.mp3",
       "fileSizeBytes": 574948,
@@ -180,8 +253,8 @@
       "date": "2026-12-20",
       "engine": "piper-briefing",
       "title": "KCXU 92.7 FM News — December 20, 2026",
-      "pubDateIso": "2026-12-24T19:45:31.004Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 19:45:31 GMT",
+      "pubDateIso": "2026-12-25T15:45:32.169Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:45:32 GMT",
       "filename": "kcxu-news-2026-12-20.mp3",
       "audioPath": "/podcast/kcxu-news-2026-12-20.mp3",
       "fileSizeBytes": 575524,
@@ -221,8 +294,8 @@
       "date": "2026-12-16",
       "engine": "piper-briefing",
       "title": "KCXU 92.7 FM News — December 16, 2026",
-      "pubDateIso": "2026-12-24T19:45:30.986Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 19:45:30 GMT",
+      "pubDateIso": "2026-12-25T15:45:32.146Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:45:32 GMT",
       "filename": "kcxu-news-2026-12-16.mp3",
       "audioPath": "/podcast/kcxu-news-2026-12-16.mp3",
       "fileSizeBytes": 561076,
@@ -260,488 +333,465 @@
   ],
   "languageEpisodes": {
     "en": {
-      "guid": "kcxu-podcastfy-2026-12-24-en",
+      "guid": "kcxu-podcastfy-2026-12-25-en",
       "lang": "en",
       "nativeName": "English",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM News — December 24, 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-podcast.mp3",
+      "title": "KCXU 92.7 FM News — December 25, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-podcast.mp3",
       "latestAudioPath": "/podcast/latest.mp3",
       "rssPath": "/podcast.xml",
-      "fileSizeBytes": 1819002,
-      "durationSeconds": 114,
-      "durationLabel": "1:54",
-      "summary": "Two-host AI-narrated Podcastfy briefing covering 3 proven KCXU 92.7 FM stories (Regional: Clint Eastwood dies at 96; National: Holiday storm snarls Christmas Eve travel across US; Global: US and China extend trade truce by six months). Source links come first at kcxu.news.",
-      "cuesCount": 8,
+      "fileSizeBytes": 3432324,
+      "durationSeconds": 214,
+      "durationLabel": "3:34",
+      "summary": "Two-host AI-narrated Podcastfy briefing covering 5 proven KCXU 92.7 FM stories (Regional: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud; State: California regulators propose $2.5 million penalty against Waymo; National: Trump signs five-year farm bill into law; National: U.S. diesel falls below $5 a gallon for first time since July; Global: Suicide bomber kills at least 27 at funeral in northwestern Pakistan). Source links come first at kcxu.news.",
+      "cuesCount": 12,
       "transcript": [
         {
           "index": 1,
           "speaker": "Host 1",
           "startSec": 0,
-          "endSec": 18.05,
+          "endSec": 18.02,
           "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 25, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Host 2",
-          "startSec": 18.4,
-          "endSec": 30.09,
+          "startSec": 18.37,
+          "endSec": 35.58,
           "timestamp": "0:18",
-          "text": "Host 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96."
+          "text": "Host 2: Regional news: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. According to KQED and NBC Bay Area, A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud."
         },
         {
           "index": 3,
           "speaker": "Host 1",
-          "startSec": 30.44,
-          "endSec": 41.84,
-          "timestamp": "0:30",
-          "text": "Host 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots."
+          "startSec": 35.93,
+          "endSec": 52.73,
+          "timestamp": "0:35",
+          "text": "Host 1: KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count. KQED reports Thao's legal teams said they were very disappointed with the result. NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions."
         },
         {
           "index": 4,
           "speaker": "Host 1",
-          "startSec": 42.19,
-          "endSec": 56.01,
-          "timestamp": "0:42",
-          "text": "Host 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve."
+          "startSec": 53.08,
+          "endSec": 72.86,
+          "timestamp": "0:53",
+          "text": "Host 1: State news: California regulators propose $2.5 million penalty against Waymo. According to Local News Matters and KQED, California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it."
         },
         {
           "index": 5,
           "speaker": "Host 2",
-          "startSec": 56.36,
-          "endSec": 70.21,
-          "timestamp": "0:56",
-          "text": "Host 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport."
+          "startSec": 73.21,
+          "endSec": 102.1,
+          "timestamp": "1:13",
+          "text": "Host 2: KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date. Local News Matters reports Waymo said eight markets outside California allow the practice. KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025."
         },
         {
           "index": 6,
           "speaker": "Host 2",
-          "startSec": 70.56,
-          "endSec": 84.17,
-          "timestamp": "1:10",
-          "text": "Host 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months."
+          "startSec": 102.45,
+          "endSec": 114.12,
+          "timestamp": "1:42",
+          "text": "Host 2: National news: Trump signs five-year farm bill into law. According to CBS News and The White House, President Trump signed the 2026 farm bill into law."
         },
         {
           "index": 7,
           "speaker": "Host 1",
-          "startSec": 84.52,
-          "endSec": 96.2,
-          "timestamp": "1:24",
-          "text": "Host 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January."
+          "startSec": 114.47,
+          "endSec": 129.97,
+          "timestamp": "1:54",
+          "text": "Host 1: CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023. CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices."
         },
         {
           "index": 8,
+          "speaker": "Host 1",
+          "startSec": 130.32,
+          "endSec": 144.29,
+          "timestamp": "2:10",
+          "text": "Host 1: National news: U.S. diesel falls below $5 a gallon for first time since July. According to CBS News and NPR, U.S. diesel prices fell below $5 a gallon for the first time since July."
+        },
+        {
+          "index": 9,
           "speaker": "Host 2",
-          "startSec": 96.55,
-          "endSec": 113.62,
-          "timestamp": "1:36",
+          "startSec": 144.64,
+          "endSec": 155.54,
+          "timestamp": "2:24",
+          "text": "Host 2: CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA."
+        },
+        {
+          "index": 10,
+          "speaker": "Host 2",
+          "startSec": 155.89,
+          "endSec": 172.33,
+          "timestamp": "2:35",
+          "text": "Host 2: Global news: Suicide bomber kills at least 27 at funeral in northwestern Pakistan. According to PBS NewsHour and AP via NPR, A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan."
+        },
+        {
+          "index": 11,
+          "speaker": "Host 1",
+          "startSec": 172.68,
+          "endSec": 197.04,
+          "timestamp": "2:52",
+          "text": "Host 1: NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province. PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility. NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack."
+        },
+        {
+          "index": 12,
+          "speaker": "Host 2",
+          "startSec": 197.39,
+          "endSec": 214.45,
+          "timestamp": "3:17",
           "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
         }
       ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 24, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96.\nHost 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots.\nHost 1: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.\nHost 2: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport.\nHost 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months.\nHost 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-podcast-transcript.txt",
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, full daily briefing for December 25, 2026. This AI-narrated podcast is built strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. According to KQED and NBC Bay Area, A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud.\nHost 1: KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count. KQED reports Thao's legal teams said they were very disappointed with the result. NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions.\nHost 1: State news: California regulators propose $2.5 million penalty against Waymo. According to Local News Matters and KQED, California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it.\nHost 2: KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date. Local News Matters reports Waymo said eight markets outside California allow the practice. KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025.\nHost 2: National news: Trump signs five-year farm bill into law. According to CBS News and The White House, President Trump signed the 2026 farm bill into law.\nHost 1: CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023. CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices.\nHost 1: National news: U.S. diesel falls below $5 a gallon for first time since July. According to CBS News and NPR, U.S. diesel prices fell below $5 a gallon for the first time since July.\nHost 2: CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA.\nHost 2: Global news: Suicide bomber kills at least 27 at funeral in northwestern Pakistan. According to PBS NewsHour and AP via NPR, A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.\nHost 1: NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province. PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility. NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-podcast-transcript.txt",
       "youtubeUrl": null
     },
     "es": {
-      "guid": "kcxu-podcastfy-2026-12-24-es",
+      "guid": "kcxu-podcastfy-2026-12-25-es",
       "lang": "es",
       "nativeName": "Español",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Noticias (Español) — 24 de diciembre de 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-es-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-es-podcast.mp3",
+      "title": "KCXU 92.7 FM Noticias (Español) — 25 de diciembre de 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-es-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-es-podcast.mp3",
       "latestAudioPath": "/podcast/latest-es.mp3",
       "rssPath": "/es/podcast.xml",
-      "fileSizeBytes": 1989947,
-      "durationSeconds": 124,
-      "durationLabel": "2:04",
-      "summary": "Español AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
-      "cuesCount": 5,
+      "fileSizeBytes": 3004752,
+      "durationSeconds": 188,
+      "durationLabel": "3:08",
+      "summary": "Español AI-narrated Podcastfy briefing (5 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 7,
       "transcript": [
         {
           "index": 1,
           "speaker": "Presentadora 1",
           "startSec": 0,
-          "endSec": 18.72,
+          "endSec": 18.7,
           "timestamp": "0:00",
-          "text": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 24 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news."
+          "text": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 25 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Presentador 2",
-          "startSec": 19.07,
-          "endSec": 45.97,
+          "startSec": 19.05,
+          "endSec": 50.92,
           "timestamp": "0:19",
-          "text": "Presentador 2: Noticias de categoría Regional: Clint Eastwood muere a los 96 años. Fuentes originales: KQED y AP via NBC Bay Area. KQED y AP vía NBC Bay Area informan que Clint Eastwood murió a los 96 años. KQED señala que pasó su juventud en Piedmont y asistió a la Oakland Technical High School, y que muchas de sus películas reflejaron sus raíces en el Área de la Bahía."
+          "text": "Presentador 2: Noticias de categoría Regional: Declaran culpable de soborno a exalcaldesa de Oakland. Fuentes originales: KQED y NBC Bay Area. KQED y NBC Bay Area informan que un jurado declaró culpable de soborno, conspiración y fraude a la exalcaldesa de Oakland Sheng Thao. KQED añade que enfrenta una pena máxima de 5 a 20 años por cada cargo y que sus abogados se dijeron muy decepcionados; NBC Bay Area informa que prometieron luchar contra las condenas."
         },
         {
           "index": 3,
           "speaker": "Presentadora 1",
-          "startSec": 46.32,
-          "endSec": 73.97,
-          "timestamp": "0:46",
-          "text": "Presentadora 1: Noticias de categoría Nacional: Tormenta navideña retrasa vuelos en Nochebuena. Fuentes originales: BBC News y Al Jazeera. Al Jazeera y BBC News informan que tormentas interrumpen los viajes de Nochebuena en Estados Unidos. Al Jazeera dice que más de 10,000 vuelos sufrieron retrasos y más de 400 fueron cancelados. BBC News indica que la FAA pidió a los pasajeros verificar el estado de su vuelo antes de ir al aeropuerto."
+          "startSec": 51.27,
+          "endSec": 83.21,
+          "timestamp": "0:51",
+          "text": "Presentadora 1: Noticias de categoría Estatal: California propone multa de $2.5M a Waymo. Fuentes originales: Local News Matters y KQED. KQED y Local News Matters informan que reguladores propusieron una multa de $2.5 millones contra Waymo señalando 387 presuntas infracciones al transportar menores sin un adulto. KQED dice que Waymo disputará la sanción y que además necesita aprobación de los comisionados de la CPUC. Waymo afirma que ocho mercados fuera de California permiten la práctica."
         },
         {
           "index": 4,
           "speaker": "Presentador 2",
-          "startSec": 74.32,
-          "endSec": 106.53,
-          "timestamp": "1:14",
-          "text": "Presentador 2: Noticias de categoría Global: EEUU y China extienden tregua comercial seis meses. Fuentes originales: BBC News y AP via NPR. BBC News y AP vía NPR informan que Estados Unidos y China acordaron extender su tregua comercial seis meses. AP vía NPR dice que la tregua durará hasta el 10 de julio de 2027. BBC News señala que la tregua anterior estaba programada para expirar el 10 de enero."
+          "startSec": 83.56,
+          "endSec": 110.18,
+          "timestamp": "1:23",
+          "text": "Presentador 2: Noticias de categoría Nacional: Trump firma ley agrícola quinquenal. Fuentes originales: CBS News y The White House. The White House y CBS News informan que el presidente Trump promulgó la ley agrícola de 2026. CBS News señala que es la primera desde 2018 tras vencer la anterior en 2023, dando una red de seguridad a los agricultores."
         },
         {
           "index": 5,
+          "speaker": "Presentadora 1",
+          "startSec": 110.53,
+          "endSec": 137.34,
+          "timestamp": "1:50",
+          "text": "Presentadora 1: Noticias de categoría Nacional: El diésel en EE. UU. baja de $5. Fuentes originales: CBS News y NPR. CBS News y NPR informan que el diésel en Estados Unidos cayó por debajo de $5 por galón. CBS News indica que es la primera vez desde julio, con un promedio de $4.99 el jueves según AAA, frente a $5.80 un mes antes."
+        },
+        {
+          "index": 6,
           "speaker": "Presentador 2",
-          "startSec": 106.88,
-          "endSec": 124.3,
-          "timestamp": "1:46",
+          "startSec": 137.69,
+          "endSec": 169.97,
+          "timestamp": "2:17",
+          "text": "Presentador 2: Noticias de categoría Global: Atentado suicida en funeral en Pakistán deja 27 muertos. Fuentes originales: PBS NewsHour y AP via NPR. PBS NewsHour y AP via NPR informan que un atacante suicida mató al menos a 27 personas en un funeral en el noroeste de Pakistán. AP via NPR señala que ocurrió en Qambar Khel, Khyber Pakhtunkhwa; PBS dice que la policía culpó a militantes y ningún grupo lo reivindicó."
+        },
+        {
+          "index": 7,
+          "speaker": "Presentador 2",
+          "startSec": 170.32,
+          "endSec": 187.74,
+          "timestamp": "2:50",
           "text": "Presentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live."
         }
       ],
-      "transcriptText": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 24 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news.\nPresentador 2: Noticias de categoría Regional: Clint Eastwood muere a los 96 años. Fuentes originales: KQED y AP via NBC Bay Area. KQED y AP vía NBC Bay Area informan que Clint Eastwood murió a los 96 años. KQED señala que pasó su juventud en Piedmont y asistió a la Oakland Technical High School, y que muchas de sus películas reflejaron sus raíces en el Área de la Bahía.\nPresentadora 1: Noticias de categoría Nacional: Tormenta navideña retrasa vuelos en Nochebuena. Fuentes originales: BBC News y Al Jazeera. Al Jazeera y BBC News informan que tormentas interrumpen los viajes de Nochebuena en Estados Unidos. Al Jazeera dice que más de 10,000 vuelos sufrieron retrasos y más de 400 fueron cancelados. BBC News indica que la FAA pidió a los pasajeros verificar el estado de su vuelo antes de ir al aeropuerto.\nPresentador 2: Noticias de categoría Global: EEUU y China extienden tregua comercial seis meses. Fuentes originales: BBC News y AP via NPR. BBC News y AP vía NPR informan que Estados Unidos y China acordaron extender su tregua comercial seis meses. AP vía NPR dice que la tregua durará hasta el 10 de julio de 2027. BBC News señala que la tregua anterior estaba programada para expirar el 10 de enero.\nPresentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-es-podcast-transcript.txt",
+      "transcriptText": "Presentadora 1: Escuchas KCXU 92.7 FM Noticias, el boletín diario del 25 de diciembre de 2026. Esta narración es generada por inteligencia artificial y traducida automáticamente del original en inglés, basada únicamente en noticias verificadas con fuentes originales en kcxu.news.\nPresentador 2: Noticias de categoría Regional: Declaran culpable de soborno a exalcaldesa de Oakland. Fuentes originales: KQED y NBC Bay Area. KQED y NBC Bay Area informan que un jurado declaró culpable de soborno, conspiración y fraude a la exalcaldesa de Oakland Sheng Thao. KQED añade que enfrenta una pena máxima de 5 a 20 años por cada cargo y que sus abogados se dijeron muy decepcionados; NBC Bay Area informa que prometieron luchar contra las condenas.\nPresentadora 1: Noticias de categoría Estatal: California propone multa de $2.5M a Waymo. Fuentes originales: Local News Matters y KQED. KQED y Local News Matters informan que reguladores propusieron una multa de $2.5 millones contra Waymo señalando 387 presuntas infracciones al transportar menores sin un adulto. KQED dice que Waymo disputará la sanción y que además necesita aprobación de los comisionados de la CPUC. Waymo afirma que ocho mercados fuera de California permiten la práctica.\nPresentador 2: Noticias de categoría Nacional: Trump firma ley agrícola quinquenal. Fuentes originales: CBS News y The White House. The White House y CBS News informan que el presidente Trump promulgó la ley agrícola de 2026. CBS News señala que es la primera desde 2018 tras vencer la anterior en 2023, dando una red de seguridad a los agricultores.\nPresentadora 1: Noticias de categoría Nacional: El diésel en EE. UU. baja de $5. Fuentes originales: CBS News y NPR. CBS News y NPR informan que el diésel en Estados Unidos cayó por debajo de $5 por galón. CBS News indica que es la primera vez desde julio, con un promedio de $4.99 el jueves según AAA, frente a $5.80 un mes antes.\nPresentador 2: Noticias de categoría Global: Atentado suicida en funeral en Pakistán deja 27 muertos. Fuentes originales: PBS NewsHour y AP via NPR. PBS NewsHour y AP via NPR informan que un atacante suicida mató al menos a 27 personas en un funeral en el noroeste de Pakistán. AP via NPR señala que ocurrió en Qambar Khel, Khyber Pakhtunkhwa; PBS dice que la policía culpó a militantes y ningún grupo lo reivindicó.\nPresentador 2: Cada dato de este boletín de KCXU 92.7 FM incluye enlaces directos a las fuentes originales y citas de prueba en kcxu.news. Escucha en vivo en KCXU 92.7 FM, kcxu.fm y kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-es-podcast-transcript.txt",
       "youtubeUrl": null
     },
     "vi": {
-      "guid": "kcxu-podcastfy-2026-12-24-vi",
+      "guid": "kcxu-podcastfy-2026-12-25-vi",
       "lang": "vi",
       "nativeName": "Tiếng Việt",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Tin Tức (Tiếng Việt) — 24 tháng 12, 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-vi-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-vi-podcast.mp3",
+      "title": "KCXU 92.7 FM Tin Tức (Tiếng Việt) — 25 tháng 12, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-vi-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-vi-podcast.mp3",
       "latestAudioPath": "/podcast/latest-vi.mp3",
       "rssPath": "/vi/podcast.xml",
-      "fileSizeBytes": 1718274,
-      "durationSeconds": 107,
-      "durationLabel": "1:47",
-      "summary": "Tiếng Việt AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
-      "cuesCount": 5,
+      "fileSizeBytes": 2725973,
+      "durationSeconds": 170,
+      "durationLabel": "2:50",
+      "summary": "Tiếng Việt AI-narrated Podcastfy briefing (5 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 7,
       "transcript": [
         {
           "index": 1,
           "speaker": "Biên tập viên 1",
           "startSec": 0,
-          "endSec": 17.21,
+          "endSec": 16.42,
           "timestamp": "0:00",
-          "text": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 24 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news."
+          "text": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 25 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Biên tập viên 2",
-          "startSec": 17.56,
-          "endSec": 42.01,
-          "timestamp": "0:17",
-          "text": "Biên tập viên 2: Tin Khu vực: Clint Eastwood qua đời ở tuổi 96. Nguồn tin gốc: KQED và AP via NBC Bay Area. KQED và AP qua NBC Bay Area đưa tin Clint Eastwood đã qua đời ở tuổi 96. KQED cho biết ông trải qua tuổi trẻ ở Piedmont, học tại Oakland Technical High School, và nhiều bộ phim của ông phản ánh nguồn gốc Bay Area của ông."
+          "startSec": 16.77,
+          "endSec": 44.41,
+          "timestamp": "0:16",
+          "text": "Biên tập viên 2: Tin Khu vực: Cựu thị trưởng Oakland bị kết tội hối lộ. Nguồn tin gốc: KQED và NBC Bay Area. KQED và NBC Bay Area đưa tin bồi thẩm đoàn đã kết tội cựu Thị trưởng Oakland Sheng Thao về tội hối lộ, âm mưu và gian lận. KQED cho biết bà đối mặt mức án tối đa 5 đến 20 năm cho mỗi tội danh và các luật sư bày tỏ rất thất vọng; NBC Bay Area đưa tin các luật sư thề sẽ chống lại các bản án."
         },
         {
           "index": 3,
           "speaker": "Biên tập viên 1",
-          "startSec": 42.36,
-          "endSec": 66.84,
-          "timestamp": "0:42",
-          "text": "Biên tập viên 1: Tin Quốc gia: Bão ngày lễ làm chậm chuyến bay vào Đêm Giáng sinh. Nguồn tin gốc: BBC News và Al Jazeera. Al Jazeera và BBC News đưa tin các cơn bão gây gián đoạn giao thông vào Đêm Giáng sinh tại Mỹ. Al Jazeera cho biết hơn 10,000 chuyến bay bị trì hoãn và hơn 400 chuyến bị hủy. BBC News nói rằng FAA kêu gọi hành khách kiểm tra tình trạng chuyến bay trước khi ra sân bay."
+          "startSec": 44.76,
+          "endSec": 74.14,
+          "timestamp": "0:44",
+          "text": "Biên tập viên 1: Tin Tiểu bang: California đề xuất phạt Waymo 2,5 triệu USD. Nguồn tin gốc: Local News Matters và KQED. KQED và Local News Matters đưa tin cơ quan quản lý đề xuất phạt Waymo 2,5 triệu USD, nêu 387 vi phạm quy định cấm chở trẻ vị thành niên không có người lớn đi cùng. KQED cho biết Waymo sẽ phản đối án phạt này, và án phạt cũng cần sự phê duyệt của các ủy viên CPUC. Waymo nói tám thị trường ngoài California cho phép việc này."
         },
         {
           "index": 4,
           "speaker": "Biên tập viên 2",
-          "startSec": 67.19,
-          "endSec": 92.13,
-          "timestamp": "1:07",
-          "text": "Biên tập viên 2: Tin Thế giới: Mỹ và Trung Quốc kéo dài thỏa thuận thương mại thêm sáu tháng. Nguồn tin gốc: BBC News và AP via NPR. BBC News và AP qua NPR đưa tin Mỹ và Trung Quốc đồng ý gia hạn thỏa thuận thương mại thêm sáu tháng. AP qua NPR cho biết thỏa thuận sẽ kéo dài đến ngày 10 tháng 7 năm 2027. BBC News nói thỏa thuận cũ dự kiến hết hạn vào ngày 10 tháng 1."
+          "startSec": 74.49,
+          "endSec": 100.07,
+          "timestamp": "1:14",
+          "text": "Biên tập viên 2: Tin Quốc gia: Ông Trump ký đạo luật nông trại năm năm. Nguồn tin gốc: CBS News và The White House. The White House và CBS News đưa tin Tổng thống Trump đã ký ban hành đạo luật nông trại năm 2026. CBS News cho biết đây là đạo luật đầu tiên kể từ năm 2018 sau khi đạo luật trước hết hạn vào năm 2023, tạo mạng lưới an toàn cho nông dân."
         },
         {
           "index": 5,
+          "speaker": "Biên tập viên 1",
+          "startSec": 100.42,
+          "endSec": 124.04,
+          "timestamp": "1:40",
+          "text": "Biên tập viên 1: Tin Quốc gia: Giá dầu diesel tại Mỹ giảm dưới $5. Nguồn tin gốc: CBS News và NPR. CBS News và NPR đưa tin giá dầu diesel tại Mỹ đã giảm xuống dưới $5 mỗi gallon. CBS News cho biết đây là lần đầu tiên kể từ tháng Bảy, với mức trung bình hôm thứ Năm theo AAA là $4.99, giảm từ $5.80 một tháng trước đó."
+        },
+        {
+          "index": 6,
           "speaker": "Biên tập viên 2",
-          "startSec": 92.48,
-          "endSec": 107.34,
-          "timestamp": "1:32",
+          "startSec": 124.39,
+          "endSec": 153.72,
+          "timestamp": "2:04",
+          "text": "Biên tập viên 2: Tin Thế giới: Đánh bom liều chết tại đám tang Pakistan làm 27 người chết. Nguồn tin gốc: PBS NewsHour và AP via NPR. PBS NewsHour và AP via NPR đưa tin một vụ đánh bom liều chết đã làm ít nhất 27 người thiệt mạng tại một đám tang ở tây bắc Pakistan. AP via NPR nêu địa điểm là Qambar Khel, Khyber Pakhtunkhwa; PBS cho biết cảnh sát đổ lỗi cho các nhóm vũ trang và chưa có nhóm nào nhận trách nhiệm."
+        },
+        {
+          "index": 7,
+          "speaker": "Biên tập viên 2",
+          "startSec": 154.07,
+          "endSec": 170.32,
+          "timestamp": "2:34",
           "text": "Biên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live."
         }
       ],
-      "transcriptText": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 24 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news.\nBiên tập viên 2: Tin Khu vực: Clint Eastwood qua đời ở tuổi 96. Nguồn tin gốc: KQED và AP via NBC Bay Area. KQED và AP qua NBC Bay Area đưa tin Clint Eastwood đã qua đời ở tuổi 96. KQED cho biết ông trải qua tuổi trẻ ở Piedmont, học tại Oakland Technical High School, và nhiều bộ phim của ông phản ánh nguồn gốc Bay Area của ông.\nBiên tập viên 1: Tin Quốc gia: Bão ngày lễ làm chậm chuyến bay vào Đêm Giáng sinh. Nguồn tin gốc: BBC News và Al Jazeera. Al Jazeera và BBC News đưa tin các cơn bão gây gián đoạn giao thông vào Đêm Giáng sinh tại Mỹ. Al Jazeera cho biết hơn 10,000 chuyến bay bị trì hoãn và hơn 400 chuyến bị hủy. BBC News nói rằng FAA kêu gọi hành khách kiểm tra tình trạng chuyến bay trước khi ra sân bay.\nBiên tập viên 2: Tin Thế giới: Mỹ và Trung Quốc kéo dài thỏa thuận thương mại thêm sáu tháng. Nguồn tin gốc: BBC News và AP via NPR. BBC News và AP qua NPR đưa tin Mỹ và Trung Quốc đồng ý gia hạn thỏa thuận thương mại thêm sáu tháng. AP qua NPR cho biết thỏa thuận sẽ kéo dài đến ngày 10 tháng 7 năm 2027. BBC News nói thỏa thuận cũ dự kiến hết hạn vào ngày 10 tháng 1.\nBiên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-vi-podcast-transcript.txt",
+      "transcriptText": "Biên tập viên 1: Quý vị đang nghe bản tin KCXU 92.7 FM ngày 25 tháng 12, 2026. Giọng đọc này do trí tuệ nhân tạo tạo ra và là bản dịch máy từ bản gốc tiếng Anh, dựa hoàn toàn trên các nguồn báo chí độc lập đã kiểm chứng tại kcxu.news.\nBiên tập viên 2: Tin Khu vực: Cựu thị trưởng Oakland bị kết tội hối lộ. Nguồn tin gốc: KQED và NBC Bay Area. KQED và NBC Bay Area đưa tin bồi thẩm đoàn đã kết tội cựu Thị trưởng Oakland Sheng Thao về tội hối lộ, âm mưu và gian lận. KQED cho biết bà đối mặt mức án tối đa 5 đến 20 năm cho mỗi tội danh và các luật sư bày tỏ rất thất vọng; NBC Bay Area đưa tin các luật sư thề sẽ chống lại các bản án.\nBiên tập viên 1: Tin Tiểu bang: California đề xuất phạt Waymo 2,5 triệu USD. Nguồn tin gốc: Local News Matters và KQED. KQED và Local News Matters đưa tin cơ quan quản lý đề xuất phạt Waymo 2,5 triệu USD, nêu 387 vi phạm quy định cấm chở trẻ vị thành niên không có người lớn đi cùng. KQED cho biết Waymo sẽ phản đối án phạt này, và án phạt cũng cần sự phê duyệt của các ủy viên CPUC. Waymo nói tám thị trường ngoài California cho phép việc này.\nBiên tập viên 2: Tin Quốc gia: Ông Trump ký đạo luật nông trại năm năm. Nguồn tin gốc: CBS News và The White House. The White House và CBS News đưa tin Tổng thống Trump đã ký ban hành đạo luật nông trại năm 2026. CBS News cho biết đây là đạo luật đầu tiên kể từ năm 2018 sau khi đạo luật trước hết hạn vào năm 2023, tạo mạng lưới an toàn cho nông dân.\nBiên tập viên 1: Tin Quốc gia: Giá dầu diesel tại Mỹ giảm dưới $5. Nguồn tin gốc: CBS News và NPR. CBS News và NPR đưa tin giá dầu diesel tại Mỹ đã giảm xuống dưới $5 mỗi gallon. CBS News cho biết đây là lần đầu tiên kể từ tháng Bảy, với mức trung bình hôm thứ Năm theo AAA là $4.99, giảm từ $5.80 một tháng trước đó.\nBiên tập viên 2: Tin Thế giới: Đánh bom liều chết tại đám tang Pakistan làm 27 người chết. Nguồn tin gốc: PBS NewsHour và AP via NPR. PBS NewsHour và AP via NPR đưa tin một vụ đánh bom liều chết đã làm ít nhất 27 người thiệt mạng tại một đám tang ở tây bắc Pakistan. AP via NPR nêu địa điểm là Qambar Khel, Khyber Pakhtunkhwa; PBS cho biết cảnh sát đổ lỗi cho các nhóm vũ trang và chưa có nhóm nào nhận trách nhiệm.\nBiên tập viên 2: Mọi thông tin trong bản tin KCXU 92.7 FM đều kèm liên kết nguồn gốc và trích dẫn chứng cứ tại kcxu.news. Nghe trực tiếp trên KCXU 92.7 FM, kcxu.fm và kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-vi-podcast-transcript.txt",
       "youtubeUrl": null
     },
     "zh": {
-      "guid": "kcxu-podcastfy-2026-12-24-zh",
+      "guid": "kcxu-podcastfy-2026-12-25-zh",
       "lang": "zh",
       "nativeName": "中文",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM 新闻播客（中文）— 2026年12月24日",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-zh-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-zh-podcast.mp3",
+      "title": "KCXU 92.7 FM 新闻播客（中文）— 2026年12月25日",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-zh-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-zh-podcast.mp3",
       "latestAudioPath": "/podcast/latest-zh.mp3",
       "rssPath": "/zh/podcast.xml",
-      "fileSizeBytes": 1895906,
-      "durationSeconds": 118,
-      "durationLabel": "1:58",
-      "summary": "中文 AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
-      "cuesCount": 5,
+      "fileSizeBytes": 2879782,
+      "durationSeconds": 180,
+      "durationLabel": "3:00",
+      "summary": "中文 AI-narrated Podcastfy briefing (5 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 7,
       "transcript": [
         {
           "index": 1,
           "speaker": "主播 1",
           "startSec": 0,
-          "endSec": 20.23,
+          "endSec": 20.16,
           "timestamp": "0:00",
-          "text": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月24日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。"
+          "text": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月25日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。"
         },
         {
           "index": 2,
           "speaker": "主播 2",
-          "startSec": 20.58,
-          "endSec": 46.79,
+          "startSec": 20.51,
+          "endSec": 49.05,
           "timestamp": "0:20",
-          "text": "主播 2: 湾区与北加新闻：克林特·伊斯特伍德96岁去世。消息来源：KQED 和 AP via NBC Bay Area。KQED和AP via NBC Bay Area报道，克林特·伊斯特伍德于96岁去世。KQED称他在皮埃蒙特度过了童年，曾就读于奥克兰技术高中，其许多影片展现了他的湾区渊源。"
+          "text": "主播 2: 湾区与北加新闻：前奥克兰市长Sheng Thao被判受贿罪成立。消息来源：KQED 和 NBC Bay Area。KQED和NBC Bay Area报道，陪审团裁定前奥克兰市长Sheng Thao受贿、共谋和欺诈罪名成立。KQED称她每项罪名面临最高5至20年监禁，其律师表示非常失望；NBC Bay Area报道称律师誓言对抗定罪裁决。"
         },
         {
           "index": 3,
           "speaker": "主播 1",
-          "startSec": 47.14,
-          "endSec": 76.06,
-          "timestamp": "0:47",
-          "text": "主播 1: 全美新闻：圣诞前夕节日风暴导致航班延误。消息来源：BBC News 和 Al Jazeera。半岛电视台和BBC新闻报道，圣诞前夕的风暴扰乱了美国的出行。半岛电视台称超过10,000个航班延误，逾400个航班取消。BBC新闻报道，美国联邦航空管理局（FAA）敦促乘客在前往机场前查看航班状态。"
+          "startSec": 49.4,
+          "endSec": 83.96,
+          "timestamp": "0:49",
+          "text": "主播 1: 加州新闻：加州提议对Waymo处以250万美元罚款。消息来源：Local News Matters 和 KQED。KQED和Local News Matters报道，监管机构提议对Waymo处以250万美元罚款，指其存在387起违规运送无成人陪同未成年人的行为。KQED称Waymo将对该处罚提出异议，此外该处罚仍需CPUC委员批准。Waymo表示加州以外有八个市场允许这一做法。"
         },
         {
           "index": 4,
           "speaker": "主播 2",
-          "startSec": 76.41,
-          "endSec": 103.46,
-          "timestamp": "1:16",
-          "text": "主播 2: 国际新闻：美中延长贸易休战协议六个月。消息来源：BBC News 和 AP via NPR。BBC新闻和AP经NPR报道，美国和中国同意将贸易休战协议延长六个月。AP经NPR称，休战将持续到2027年7月10日。BBC新闻报道，原休战协议原定于1月10日到期。"
+          "startSec": 84.31,
+          "endSec": 109.17,
+          "timestamp": "1:24",
+          "text": "主播 2: 全美新闻：特朗普签署五年期农业法案。消息来源：CBS News 和 The White House。The White House和CBS News报道，特朗普总统已签署2026年农业法案使之成为法律。CBS News称这是自2018年以来的首部农业法案，接替2023年到期的旧法案，为农民提供安全保障。"
         },
         {
           "index": 5,
+          "speaker": "主播 1",
+          "startSec": 109.52,
+          "endSec": 134.91,
+          "timestamp": "1:49",
+          "text": "主播 1: 全美新闻：美国柴油价格跌破5美元。消息来源：CBS News 和 NPR。CBS News和NPR报道，美国柴油价格跌破每加仑5美元。CBS News称这是自7月以来的首次，据AAA统计，周四平均价格为4.99美元，低于一个月前的5.80美元。"
+        },
+        {
+          "index": 6,
           "speaker": "主播 2",
-          "startSec": 103.81,
-          "endSec": 118.42,
-          "timestamp": "1:43",
+          "startSec": 135.26,
+          "endSec": 164.95,
+          "timestamp": "2:15",
+          "text": "主播 2: 国际新闻：巴基斯坦葬礼自杀式袭击致27人死亡。消息来源：PBS NewsHour 和 AP via NPR。PBS NewsHour和AP via NPR报道，一名自杀式袭击者在巴基斯坦西北部一场葬礼上造成至少27人死亡。AP via NPR指出袭击发生在开伯尔-普什图省的Qambar Khel村；PBS称警方归咎于武装分子，尚无组织宣称负责。"
+        },
+        {
+          "index": 7,
+          "speaker": "主播 2",
+          "startSec": 165.3,
+          "endSec": 179.92,
+          "timestamp": "2:45",
           "text": "主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。"
         }
       ],
-      "transcriptText": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月24日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。\n主播 2: 湾区与北加新闻：克林特·伊斯特伍德96岁去世。消息来源：KQED 和 AP via NBC Bay Area。KQED和AP via NBC Bay Area报道，克林特·伊斯特伍德于96岁去世。KQED称他在皮埃蒙特度过了童年，曾就读于奥克兰技术高中，其许多影片展现了他的湾区渊源。\n主播 1: 全美新闻：圣诞前夕节日风暴导致航班延误。消息来源：BBC News 和 Al Jazeera。半岛电视台和BBC新闻报道，圣诞前夕的风暴扰乱了美国的出行。半岛电视台称超过10,000个航班延误，逾400个航班取消。BBC新闻报道，美国联邦航空管理局（FAA）敦促乘客在前往机场前查看航班状态。\n主播 2: 国际新闻：美中延长贸易休战协议六个月。消息来源：BBC News 和 AP via NPR。BBC新闻和AP经NPR报道，美国和中国同意将贸易休战协议延长六个月。AP经NPR称，休战将持续到2027年7月10日。BBC新闻报道，原休战协议原定于1月10日到期。\n主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-zh-podcast-transcript.txt",
+      "transcriptText": "主播 1: 欢迎收听 KCXU 92.7 FM 2026年12月25日 每日新闻简报。本节目采用人工智能语音播报并由英文原稿机器翻译，所有内容均严格基于独立核实的新闻来源，完整信源链接请访问 kcxu.news。\n主播 2: 湾区与北加新闻：前奥克兰市长Sheng Thao被判受贿罪成立。消息来源：KQED 和 NBC Bay Area。KQED和NBC Bay Area报道，陪审团裁定前奥克兰市长Sheng Thao受贿、共谋和欺诈罪名成立。KQED称她每项罪名面临最高5至20年监禁，其律师表示非常失望；NBC Bay Area报道称律师誓言对抗定罪裁决。\n主播 1: 加州新闻：加州提议对Waymo处以250万美元罚款。消息来源：Local News Matters 和 KQED。KQED和Local News Matters报道，监管机构提议对Waymo处以250万美元罚款，指其存在387起违规运送无成人陪同未成年人的行为。KQED称Waymo将对该处罚提出异议，此外该处罚仍需CPUC委员批准。Waymo表示加州以外有八个市场允许这一做法。\n主播 2: 全美新闻：特朗普签署五年期农业法案。消息来源：CBS News 和 The White House。The White House和CBS News报道，特朗普总统已签署2026年农业法案使之成为法律。CBS News称这是自2018年以来的首部农业法案，接替2023年到期的旧法案，为农民提供安全保障。\n主播 1: 全美新闻：美国柴油价格跌破5美元。消息来源：CBS News 和 NPR。CBS News和NPR报道，美国柴油价格跌破每加仑5美元。CBS News称这是自7月以来的首次，据AAA统计，周四平均价格为4.99美元，低于一个月前的5.80美元。\n主播 2: 国际新闻：巴基斯坦葬礼自杀式袭击致27人死亡。消息来源：PBS NewsHour 和 AP via NPR。PBS NewsHour和AP via NPR报道，一名自杀式袭击者在巴基斯坦西北部一场葬礼上造成至少27人死亡。AP via NPR指出袭击发生在开伯尔-普什图省的Qambar Khel村；PBS称警方归咎于武装分子，尚无组织宣称负责。\n主播 2: 本节目每条核实事实均在 kcxu.news 附有原始报道链接与证据引文。您也可以通过 KCXU 92.7 FM 调频广播以及 kcxu.fm 和 kcxu.live 在线收听。",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-zh-podcast-transcript.txt",
       "youtubeUrl": null
     },
     "tl": {
-      "guid": "kcxu-podcastfy-2026-12-24-tl",
+      "guid": "kcxu-podcastfy-2026-12-25-tl",
       "lang": "tl",
       "nativeName": "Tagalog",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Balita (Tagalog) — Disyembre 24, 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-tl-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-tl-podcast.mp3",
+      "title": "KCXU 92.7 FM Balita (Tagalog) — Disyembre 25, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-tl-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-tl-podcast.mp3",
       "latestAudioPath": "/podcast/latest-tl.mp3",
       "rssPath": "/tl/podcast.xml",
-      "fileSizeBytes": 2048044,
-      "durationSeconds": 128,
-      "durationLabel": "2:08",
-      "summary": "Tagalog AI-narrated Podcastfy briefing (3 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
-      "cuesCount": 5,
+      "fileSizeBytes": 3127632,
+      "durationSeconds": 195,
+      "durationLabel": "3:15",
+      "summary": "Tagalog AI-narrated Podcastfy briefing (5 proven KCXU 92.7 FM stories; machine translation, English is the original). Sources first at kcxu.news.",
+      "cuesCount": 7,
       "transcript": [
         {
           "index": 1,
           "speaker": "Tagapagbalita 1",
           "startSec": 0,
-          "endSec": 20.38,
+          "endSec": 20.35,
           "timestamp": "0:00",
-          "text": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 24, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news."
+          "text": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 25, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Tagapagbalita 2",
-          "startSec": 20.73,
-          "endSec": 45.88,
+          "startSec": 20.7,
+          "endSec": 51.93,
           "timestamp": "0:20",
-          "text": "Tagapagbalita 2: Balitang Rehiyonal: Pumanaw si Clint Eastwood sa edad 96. Mga sanggunian: KQED at AP via NBC Bay Area. Ayon sa KQED at AP via NBC Bay Area, namatay si Clint Eastwood sa edad na 96. Sinabi ng KQED na lumaki siya sa Piedmont at nag-aral sa Oakland Technical High School, at na marami sa kanyang mga pelikula ay nagpakita ng kanyang mga ugat sa Bay Area."
+          "text": "Tagapagbalita 2: Balitang Rehiyonal: Dating alkalde ng Oakland nahatulang nagkasala sa panunuhol. Mga sanggunian: KQED at NBC Bay Area. Iniulat ng KQED at NBC Bay Area na hinatulan ng hurado ang dating alkalde ng Oakland na si Sheng Thao ng panunuhol, pagsasabwatan, at pandaraya. Idinagdag ng KQED na nahaharap siya sa pinakamataas na sentensyang 5 hanggang 20 taon bawat kaso at lubhang nadismaya ang mga abogado; iniulat ng NBC Bay Area na nangako silang lalabanan ang mga hatol."
         },
         {
           "index": 3,
           "speaker": "Tagapagbalita 1",
-          "startSec": 46.23,
-          "endSec": 79.18,
-          "timestamp": "0:46",
-          "text": "Tagapagbalita 1: Balitang Pambansa: Mga bagyo sa panahon ng Pasko nagdulot ng abala sa Bisperas ng Pasko. Mga sanggunian: BBC News at Al Jazeera. Ayon sa Al Jazeera at BBC News, ang mga bagyo ay nagdulot ng abala sa pagbiyahe ngayong Bisperas ng Pasko sa Estados Unidos. Sinabi ng Al Jazeera na mahigit 10,000 na lipad ang naantala at mahigit 400 ang nakansela. Sinabi ng BBC News na hinimok ng FAA ang mga pasahero na suriin ang kanilang lipad bago pumunta sa paliparan."
+          "startSec": 52.28,
+          "endSec": 91.44,
+          "timestamp": "0:52",
+          "text": "Tagapagbalita 1: Balitang Estado: Nagmungkahi ang California ng $2.5M multa sa Waymo. Mga sanggunian: Local News Matters at KQED. Iniulat ng KQED at Local News Matters na nagmungkahi ang mga regulator ng $2.5 milyong multa laban sa Waymo dahil sa umano'y 387 paglabag sa pagbabawal ng pagsakay ng menor de edad nang walang kasamang nakatatanda. Sinabi ng KQED na tututulan ito ng Waymo at hiwalay pang kailangan ang pag-apruba ng mga komisyoner ng CPUC. Sinabi ng Waymo na walong pamilihan sa labas ng California ang nagpapahintulot nito."
         },
         {
           "index": 4,
           "speaker": "Tagapagbalita 2",
-          "startSec": 79.53,
-          "endSec": 111.67,
-          "timestamp": "1:19",
-          "text": "Tagapagbalita 2: Balitang Pandaigdig: Pinalawig ng US at China ang kasunduan sa kalakalan ng anim na buwan. Mga sanggunian: BBC News at AP via NPR. Ayon sa BBC News at AP via NPR, ang Estados Unidos at China ay sumang-ayon na pahabain ang kanilang kasunduan sa kalakalan ng anim na buwan. Sinabi ng AP via NPR na ang kasunduan ay tatagal hanggang Hulyo 10, 2027. Sinabi ng BBC News na ang lumang kasunduan ay nakatakdang mag-expire noong Enero 10."
+          "startSec": 91.79,
+          "endSec": 118.91,
+          "timestamp": "1:31",
+          "text": "Tagapagbalita 2: Balitang Pambansa: Nilagdaan ni Trump ang limang-taong farm bill. Mga sanggunian: CBS News at The White House. Iniulat ng The White House at CBS News na nilagdaan ni Pangulong Trump ang 2026 farm bill bilang batas. Sinabi ng CBS News na ito ang unang batas mula 2018 kasunod ng nag-expire noong 2023, na nagbibigay ng safety net sa mga magsasaka."
         },
         {
           "index": 5,
+          "speaker": "Tagapagbalita 1",
+          "startSec": 119.26,
+          "endSec": 149.65,
+          "timestamp": "1:59",
+          "text": "Tagapagbalita 1: Balitang Pambansa: Bumaba sa $5 ang diesel sa U.S.. Mga sanggunian: CBS News at NPR. Iniulat ng CBS News at NPR na bumaba sa mababa sa $5 kada galon ang presyo ng diesel sa U.S. Sinabi ng CBS News na ito ang unang pagkakataon mula noong Hulyo, na may average na $4.99 noong Huwebes ayon sa AAA, mula sa $5.80 isang buwan ang nakalipas."
+        },
+        {
+          "index": 6,
           "speaker": "Tagapagbalita 2",
-          "startSec": 112.02,
-          "endSec": 127.93,
-          "timestamp": "1:52",
+          "startSec": 150,
+          "endSec": 179.16,
+          "timestamp": "2:30",
+          "text": "Tagapagbalita 2: Balitang Pandaigdig: Pagpapasabog sa libing sa Pakistan ikinamatay ng 27. Mga sanggunian: PBS NewsHour at AP via NPR. Iniulat ng PBS NewsHour at AP via NPR na pumatay ang isang suicide bomber ng hindi bababa sa 27 katao sa isang libing sa hilagang-kanluran ng Pakistan. Pinangalanan ng AP via NPR ang Qambar Khel, Khyber Pakhtunkhwa; sinabi ng PBS na sinisi ng pulisya ang mga militante at walang grupong umako."
+        },
+        {
+          "index": 7,
+          "speaker": "Tagapagbalita 2",
+          "startSec": 179.51,
+          "endSec": 195.42,
+          "timestamp": "2:59",
           "text": "Tagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live."
         }
       ],
-      "transcriptText": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 24, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news.\nTagapagbalita 2: Balitang Rehiyonal: Pumanaw si Clint Eastwood sa edad 96. Mga sanggunian: KQED at AP via NBC Bay Area. Ayon sa KQED at AP via NBC Bay Area, namatay si Clint Eastwood sa edad na 96. Sinabi ng KQED na lumaki siya sa Piedmont at nag-aral sa Oakland Technical High School, at na marami sa kanyang mga pelikula ay nagpakita ng kanyang mga ugat sa Bay Area.\nTagapagbalita 1: Balitang Pambansa: Mga bagyo sa panahon ng Pasko nagdulot ng abala sa Bisperas ng Pasko. Mga sanggunian: BBC News at Al Jazeera. Ayon sa Al Jazeera at BBC News, ang mga bagyo ay nagdulot ng abala sa pagbiyahe ngayong Bisperas ng Pasko sa Estados Unidos. Sinabi ng Al Jazeera na mahigit 10,000 na lipad ang naantala at mahigit 400 ang nakansela. Sinabi ng BBC News na hinimok ng FAA ang mga pasahero na suriin ang kanilang lipad bago pumunta sa paliparan.\nTagapagbalita 2: Balitang Pandaigdig: Pinalawig ng US at China ang kasunduan sa kalakalan ng anim na buwan. Mga sanggunian: BBC News at AP via NPR. Ayon sa BBC News at AP via NPR, ang Estados Unidos at China ay sumang-ayon na pahabain ang kanilang kasunduan sa kalakalan ng anim na buwan. Sinabi ng AP via NPR na ang kasunduan ay tatagal hanggang Hulyo 10, 2027. Sinabi ng BBC News na ang lumang kasunduan ay nakatakdang mag-expire noong Enero 10.\nTagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-tl-podcast-transcript.txt",
+      "transcriptText": "Tagapagbalita 1: Nakikinig ka sa KCXU 92.7 FM Balita para sa Disyembre 25, 2026. Ang pagsasalaysay na ito ay AI-generated at salin ng makina mula sa orihinal na Ingles, batay lamang sa napatunayang ulat mula sa mga independenteng sanggunian sa kcxu.news.\nTagapagbalita 2: Balitang Rehiyonal: Dating alkalde ng Oakland nahatulang nagkasala sa panunuhol. Mga sanggunian: KQED at NBC Bay Area. Iniulat ng KQED at NBC Bay Area na hinatulan ng hurado ang dating alkalde ng Oakland na si Sheng Thao ng panunuhol, pagsasabwatan, at pandaraya. Idinagdag ng KQED na nahaharap siya sa pinakamataas na sentensyang 5 hanggang 20 taon bawat kaso at lubhang nadismaya ang mga abogado; iniulat ng NBC Bay Area na nangako silang lalabanan ang mga hatol.\nTagapagbalita 1: Balitang Estado: Nagmungkahi ang California ng $2.5M multa sa Waymo. Mga sanggunian: Local News Matters at KQED. Iniulat ng KQED at Local News Matters na nagmungkahi ang mga regulator ng $2.5 milyong multa laban sa Waymo dahil sa umano'y 387 paglabag sa pagbabawal ng pagsakay ng menor de edad nang walang kasamang nakatatanda. Sinabi ng KQED na tututulan ito ng Waymo at hiwalay pang kailangan ang pag-apruba ng mga komisyoner ng CPUC. Sinabi ng Waymo na walong pamilihan sa labas ng California ang nagpapahintulot nito.\nTagapagbalita 2: Balitang Pambansa: Nilagdaan ni Trump ang limang-taong farm bill. Mga sanggunian: CBS News at The White House. Iniulat ng The White House at CBS News na nilagdaan ni Pangulong Trump ang 2026 farm bill bilang batas. Sinabi ng CBS News na ito ang unang batas mula 2018 kasunod ng nag-expire noong 2023, na nagbibigay ng safety net sa mga magsasaka.\nTagapagbalita 1: Balitang Pambansa: Bumaba sa $5 ang diesel sa U.S.. Mga sanggunian: CBS News at NPR. Iniulat ng CBS News at NPR na bumaba sa mababa sa $5 kada galon ang presyo ng diesel sa U.S. Sinabi ng CBS News na ito ang unang pagkakataon mula noong Hulyo, na may average na $4.99 noong Huwebes ayon sa AAA, mula sa $5.80 isang buwan ang nakalipas.\nTagapagbalita 2: Balitang Pandaigdig: Pagpapasabog sa libing sa Pakistan ikinamatay ng 27. Mga sanggunian: PBS NewsHour at AP via NPR. Iniulat ng PBS NewsHour at AP via NPR na pumatay ang isang suicide bomber ng hindi bababa sa 27 katao sa isang libing sa hilagang-kanluran ng Pakistan. Pinangalanan ng AP via NPR ang Qambar Khel, Khyber Pakhtunkhwa; sinabi ng PBS na sinisi ng pulisya ang mga militante at walang grupong umako.\nTagapagbalita 2: Bawat detalye sa ulat ng KCXU 92.7 FM ay may direktang link sa orihinal na balita at sipi ng patunay sa kcxu.news. Makinig nang live sa KCXU 92.7 FM, kcxu.fm, at kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-tl-podcast-transcript.txt",
       "youtubeUrl": null
     }
   },
   "categoryEpisodes": {
     "local": null,
     "regional": {
-      "guid": "kcxu-podcastfy-2026-12-24-regional",
-      "date": "2026-12-24",
+      "guid": "kcxu-podcastfy-2026-12-25-regional",
+      "date": "2026-12-25",
       "tier": "Regional",
       "sectionSlug": "regional",
       "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Regional News — December 24, 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-regional-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-regional-podcast.mp3",
+      "title": "KCXU 92.7 FM Regional News — December 25, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-regional-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-regional-podcast.mp3",
       "latestAudioPath": "/podcast/regional-latest.mp3",
       "rssPath": "/podcast/regional.xml",
-      "fileSizeBytes": 956334,
-      "durationSeconds": 60,
-      "durationLabel": "1:00",
-      "summary": "KCXU 92.7 FM Regional Podcastfy briefing: Clint Eastwood dies at 96. Narration is AI-generated strictly from proven sources.",
-      "cuesCount": 4,
-      "transcript": [
-        {
-          "index": 1,
-          "speaker": "Host 1",
-          "startSec": 0,
-          "endSec": 18.5,
-          "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, Regional news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
-        },
-        {
-          "index": 2,
-          "speaker": "Host 2",
-          "startSec": 18.85,
-          "endSec": 30.54,
-          "timestamp": "0:18",
-          "text": "Host 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96."
-        },
-        {
-          "index": 3,
-          "speaker": "Host 1",
-          "startSec": 30.89,
-          "endSec": 42.29,
-          "timestamp": "0:30",
-          "text": "Host 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots."
-        },
-        {
-          "index": 4,
-          "speaker": "Host 2",
-          "startSec": 42.64,
-          "endSec": 59.71,
-          "timestamp": "0:42",
-          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
-        }
-      ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Regional news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Clint Eastwood dies at 96. According to KQED and AP via NBC Bay Area, Clint Eastwood died at age 96.\nHost 1: KQED reports Eastwood spent much of his youth in Piedmont before attending Oakland Technical High School. KQED reports many of Eastwood films showcased his Bay Area roots.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-regional-transcript.txt",
-      "storySlugs": [
-        "regional-clint-eastwood-dies-at-96-29e562"
-      ],
-      "youtubeUrl": null
-    },
-    "state": null,
-    "national": {
-      "guid": "kcxu-podcastfy-2026-12-24-national",
-      "date": "2026-12-24",
-      "tier": "National",
-      "sectionSlug": "national",
-      "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM National News — December 24, 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-national-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-national-podcast.mp3",
-      "latestAudioPath": "/podcast/national-latest.mp3",
-      "rssPath": "/podcast/national.xml",
-      "fileSizeBytes": 1028223,
-      "durationSeconds": 64,
-      "durationLabel": "1:04",
-      "summary": "KCXU 92.7 FM National Podcastfy briefing: Holiday storm snarls Christmas Eve travel across US. Narration is AI-generated strictly from proven sources.",
-      "cuesCount": 4,
-      "transcript": [
-        {
-          "index": 1,
-          "speaker": "Host 1",
-          "startSec": 0,
-          "endSec": 18.55,
-          "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
-        },
-        {
-          "index": 2,
-          "speaker": "Host 2",
-          "startSec": 18.9,
-          "endSec": 33.37,
-          "timestamp": "0:18",
-          "text": "Host 2: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve."
-        },
-        {
-          "index": 3,
-          "speaker": "Host 1",
-          "startSec": 33.72,
-          "endSec": 46.78,
-          "timestamp": "0:33",
-          "text": "Host 1: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport."
-        },
-        {
-          "index": 4,
-          "speaker": "Host 2",
-          "startSec": 47.13,
-          "endSec": 64.19,
-          "timestamp": "0:47",
-          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
-        }
-      ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: National news: Holiday storm snarls Christmas Eve travel across US. According to BBC News and Al Jazeera, Holiday travel across the United States faces storms and flight disruptions on Christmas Eve.\nHost 1: Al Jazeera reports more than 10,000 flights were delayed by Wednesday night, with over 400 cancelled. BBC reports the FAA urged passengers to check their flight status before heading to the airport.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-national-transcript.txt",
-      "storySlugs": [
-        "national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa"
-      ],
-      "youtubeUrl": null
-    },
-    "global": {
-      "guid": "kcxu-podcastfy-2026-12-24-global",
-      "date": "2026-12-24",
-      "tier": "Global",
-      "sectionSlug": "global",
-      "engine": "podcastfy-edge",
-      "title": "KCXU 92.7 FM Global News — December 24, 2026",
-      "pubDateIso": "2026-12-24T15:17:23.323Z",
-      "pubDateRfc2822": "Thu, 24 Dec 2026 15:17:23 GMT",
-      "filename": "kcxu-news-2026-12-24-global-podcast.mp3",
-      "audioPath": "/podcast/kcxu-news-2026-12-24-global-podcast.mp3",
-      "latestAudioPath": "/podcast/global-latest.mp3",
-      "rssPath": "/podcast/global.xml",
-      "fileSizeBytes": 991443,
-      "durationSeconds": 62,
-      "durationLabel": "1:02",
-      "summary": "KCXU 92.7 FM Global Podcastfy briefing: US and China extend trade truce by six months. Narration is AI-generated strictly from proven sources.",
+      "fileSizeBytes": 1130623,
+      "durationSeconds": 71,
+      "durationLabel": "1:11",
+      "summary": "KCXU 92.7 FM Regional Podcastfy briefing: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. Narration is AI-generated strictly from proven sources.",
       "cuesCount": 4,
       "transcript": [
         {
@@ -750,37 +800,231 @@
           "startSec": 0,
           "endSec": 18.48,
           "timestamp": "0:00",
-          "text": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, Regional news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
         },
         {
           "index": 2,
           "speaker": "Host 2",
           "startSec": 18.83,
-          "endSec": 32.44,
+          "endSec": 36.04,
           "timestamp": "0:18",
-          "text": "Host 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months."
+          "text": "Host 2: Regional news: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. According to KQED and NBC Bay Area, A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud."
         },
         {
           "index": 3,
           "speaker": "Host 1",
-          "startSec": 32.79,
-          "endSec": 44.48,
-          "timestamp": "0:32",
-          "text": "Host 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January."
+          "startSec": 36.39,
+          "endSec": 53.19,
+          "timestamp": "0:36",
+          "text": "Host 1: KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count. KQED reports Thao's legal teams said they were very disappointed with the result. NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions."
         },
         {
           "index": 4,
           "speaker": "Host 2",
-          "startSec": 44.83,
-          "endSec": 61.89,
-          "timestamp": "0:44",
+          "startSec": 53.54,
+          "endSec": 70.6,
+          "timestamp": "0:53",
           "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
         }
       ],
-      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 24, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Global news: US and China extend trade truce by six months. According to BBC News and AP via NPR, The US and China agreed to extend their trade truce by six months.\nHost 1: The extended truce lasts until July 10, 2027, according to AP via NPR. BBC reports the existing truce was set to expire on 10 January.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
-      "transcriptPath": "/podcast/kcxu-news-2026-12-24-global-transcript.txt",
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Regional news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Regional news: Jury finds former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud. According to KQED and NBC Bay Area, A federal jury found former Oakland Mayor Sheng Thao guilty of bribery, conspiracy and fraud.\nHost 1: KQED reports Thao faces a maximum sentence of 5 to 20 years in prison for each count. KQED reports Thao's legal teams said they were very disappointed with the result. NBC Bay Area reports Thao's attorneys have all vowed to fight the convictions.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-regional-transcript.txt",
       "storySlugs": [
-        "global-us-and-china-extend-trade-truce-by-six-months-a15ab7"
+        "regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7"
+      ],
+      "youtubeUrl": null
+    },
+    "state": {
+      "guid": "kcxu-podcastfy-2026-12-25-state",
+      "date": "2026-12-25",
+      "tier": "State",
+      "sectionSlug": "state",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM State News — December 25, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-state-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-state-podcast.mp3",
+      "latestAudioPath": "/podcast/state-latest.mp3",
+      "rssPath": "/podcast/state.xml",
+      "fileSizeBytes": 1369696,
+      "durationSeconds": 86,
+      "durationLabel": "1:26",
+      "summary": "KCXU 92.7 FM State Podcastfy briefing: California regulators propose $2.5 million penalty against Waymo. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.26,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, State news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.61,
+          "endSec": 38.29,
+          "timestamp": "0:18",
+          "text": "Host 2: State news: California regulators propose $2.5 million penalty against Waymo. According to Local News Matters and KQED, California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 38.64,
+          "endSec": 68.12,
+          "timestamp": "0:38",
+          "text": "Host 1: KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date. Local News Matters reports Waymo said eight markets outside California allow the practice. KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 2",
+          "startSec": 68.47,
+          "endSec": 85.53,
+          "timestamp": "1:08",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, State news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: State news: California regulators propose $2.5 million penalty against Waymo. According to Local News Matters and KQED, California regulators proposed a $2.5 million penalty against Waymo over alleged transport of unaccompanied minors, and Waymo said it would dispute it.\nHost 1: KQED reports the penalty is subject to approval by the commissioners of the California Public Utilities Commission at a future date. Local News Matters reports Waymo said eight markets outside California allow the practice. KQED reports the proposed order pins Waymo with 387 violations of a rule barring robotaxi companies from transporting minors without an adult, between Aug. 1, 2023 and July 31, 2025.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-state-transcript.txt",
+      "storySlugs": [
+        "state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4"
+      ],
+      "youtubeUrl": null
+    },
+    "national": {
+      "guid": "kcxu-podcastfy-2026-12-25-national",
+      "date": "2026-12-25",
+      "tier": "National",
+      "sectionSlug": "national",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM National News — December 25, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-national-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-national-podcast.mp3",
+      "latestAudioPath": "/podcast/national-latest.mp3",
+      "rssPath": "/podcast/national.xml",
+      "fileSizeBytes": 1431136,
+      "durationSeconds": 89,
+      "durationLabel": "1:29",
+      "summary": "KCXU 92.7 FM National Podcastfy briefing: Trump signs five-year farm bill into law; U.S. diesel falls below $5 a gallon for first time since July. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 6,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.53,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.88,
+          "endSec": 30.54,
+          "timestamp": "0:18",
+          "text": "Host 2: National news: Trump signs five-year farm bill into law. According to CBS News and The White House, President Trump signed the 2026 farm bill into law."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 30.89,
+          "endSec": 46.4,
+          "timestamp": "0:30",
+          "text": "Host 1: CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023. CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 1",
+          "startSec": 46.75,
+          "endSec": 60.71,
+          "timestamp": "0:46",
+          "text": "Host 1: National news: U.S. diesel falls below $5 a gallon for first time since July. According to CBS News and NPR, U.S. diesel prices fell below $5 a gallon for the first time since July."
+        },
+        {
+          "index": 5,
+          "speaker": "Host 2",
+          "startSec": 61.06,
+          "endSec": 71.96,
+          "timestamp": "1:01",
+          "text": "Host 2: CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA."
+        },
+        {
+          "index": 6,
+          "speaker": "Host 2",
+          "startSec": 72.31,
+          "endSec": 89.37,
+          "timestamp": "1:12",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, National news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: National news: Trump signs five-year farm bill into law. According to CBS News and The White House, President Trump signed the 2026 farm bill into law.\nHost 1: CBS News reports it is the first farm bill Congress has passed since 2018, and the last one expired in 2023. CBS News reports the farm bill offers a safety net for farmers and ranchers amid volatile crop prices.\nHost 1: National news: U.S. diesel falls below $5 a gallon for first time since July. According to CBS News and NPR, U.S. diesel prices fell below $5 a gallon for the first time since July.\nHost 2: CBS News reports the average diesel price on Thursday was $4.99, down from $5.80 a month earlier, according to AAA.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-national-transcript.txt",
+      "storySlugs": [
+        "national-trump-signs-five-year-farm-bill-into-law-3366df",
+        "national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5"
+      ],
+      "youtubeUrl": null
+    },
+    "global": {
+      "guid": "kcxu-podcastfy-2026-12-25-global",
+      "date": "2026-12-25",
+      "tier": "Global",
+      "sectionSlug": "global",
+      "engine": "podcastfy-edge",
+      "title": "KCXU 92.7 FM Global News — December 25, 2026",
+      "pubDateIso": "2026-12-25T15:17:15.252Z",
+      "pubDateRfc2822": "Fri, 25 Dec 2026 15:17:15 GMT",
+      "filename": "kcxu-news-2026-12-25-global-podcast.mp3",
+      "audioPath": "/podcast/kcxu-news-2026-12-25-global-podcast.mp3",
+      "latestAudioPath": "/podcast/global-latest.mp3",
+      "rssPath": "/podcast/global.xml",
+      "fileSizeBytes": 1238039,
+      "durationSeconds": 77,
+      "durationLabel": "1:17",
+      "summary": "KCXU 92.7 FM Global Podcastfy briefing: Suicide bomber kills at least 27 at funeral in northwestern Pakistan. Narration is AI-generated strictly from proven sources.",
+      "cuesCount": 4,
+      "transcript": [
+        {
+          "index": 1,
+          "speaker": "Host 1",
+          "startSec": 0,
+          "endSec": 18.38,
+          "timestamp": "0:00",
+          "text": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news."
+        },
+        {
+          "index": 2,
+          "speaker": "Host 2",
+          "startSec": 18.73,
+          "endSec": 35.17,
+          "timestamp": "0:18",
+          "text": "Host 2: Global news: Suicide bomber kills at least 27 at funeral in northwestern Pakistan. According to PBS NewsHour and AP via NPR, A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan."
+        },
+        {
+          "index": 3,
+          "speaker": "Host 1",
+          "startSec": 35.52,
+          "endSec": 59.88,
+          "timestamp": "0:35",
+          "text": "Host 1: NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province. PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility. NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack."
+        },
+        {
+          "index": 4,
+          "speaker": "Host 2",
+          "startSec": 60.23,
+          "endSec": 77.3,
+          "timestamp": "1:00",
+          "text": "Host 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live."
+        }
+      ],
+      "transcriptText": "Host 1: You are listening to KCXU 92.7 FM News, Global news briefing for December 25, 2026. This AI-narrated podcast is generated strictly from verified reporting backed by independent publishers, with every source link posted first at kcxu.news.\nHost 2: Global news: Suicide bomber kills at least 27 at funeral in northwestern Pakistan. According to PBS NewsHour and AP via NPR, A suicide bomber killed at least 27 people at a funeral in northwestern Pakistan.\nHost 1: NPR, citing The Associated Press, reports the bombing took place in Qambar Khel village in Khyber Pakhtunkhwa province. PBS NewsHour reports police blamed militant groups, including the Pakistani Taliban, and that no group has claimed responsibility. NPR, citing The Associated Press, reports the Pakistani Taliban denied involvement and condemned the attack.\nHost 2: Every fact in this KCXU 92.7 FM briefing links directly to its original reporting and proof quotes at kcxu.news. Listen live on KCXU 92.7 FM and digitally at kcxu.fm and kcxu.live.",
+      "transcriptPath": "/podcast/kcxu-news-2026-12-25-global-transcript.txt",
+      "storySlugs": [
+        "global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842"
       ],
       "youtubeUrl": null
     }

@@ -1,192 +1,316 @@
 {
-  "generated_at": "2026-12-24T15:30:58.752Z",
+  "generated_at": "2026-12-25T15:33:56.378Z",
   "engine": "edge-tts (free Microsoft Edge neural voices) + ffmpeg loudnorm (-16 LUFS, 44.1kHz stereo, 128kbps)",
-  "total_files": 18,
+  "total_files": 30,
   "stories": {
-    "regional-clint-eastwood-dies-at-96-29e562": {
+    "regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7": {
       "en": {
-        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-en.mp3",
+        "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-en.mp3",
         "voice": "en-US-JennyNeural",
-        "duration_seconds": 19,
-        "duration_label": "0:19",
-        "file_size_bytes": 308079,
-        "ai_generated": true,
-        "machine_translated": false,
-        "text_hash": "190828e41292acf6"
-      },
-      "es": {
-        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-es.mp3",
-        "voice": "es-US-PalomaNeural",
         "duration_seconds": 24,
         "duration_label": "0:24",
-        "file_size_bytes": 390417,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "806070771d6eff28"
-      },
-      "vi": {
-        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-vi.mp3",
-        "voice": "en-US-AvaMultilingualNeural",
-        "duration_seconds": 23,
-        "duration_label": "0:23",
-        "file_size_bytes": 370773,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "9737b4b6640e3f3f"
-      },
-      "zh": {
-        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-zh.mp3",
-        "voice": "zh-CN-XiaoxiaoNeural",
-        "duration_seconds": 28,
-        "duration_label": "0:28",
-        "file_size_bytes": 448096,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "2ab0471cd970ae0b"
-      },
-      "tl": {
-        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-tl.mp3",
-        "voice": "fil-PH-BlessicaNeural",
-        "duration_seconds": 27,
-        "duration_label": "0:27",
-        "file_size_bytes": 432213,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "a87e91250081ce18"
-      },
-      "plain": {
-        "url": "/audio/stories/regional-clint-eastwood-dies-at-96-29e562-plain.mp3",
-        "voice": "en-US-JennyNeural",
-        "duration_seconds": 27,
-        "duration_label": "0:27",
-        "file_size_bytes": 432213,
+        "file_size_bytes": 391253,
         "ai_generated": true,
         "machine_translated": false,
-        "text_hash": "2b7139a8c64e1b7b"
-      }
-    },
-    "national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa": {
-      "en": {
-        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-en.mp3",
-        "voice": "en-US-JennyNeural",
-        "duration_seconds": 22,
-        "duration_label": "0:22",
-        "file_size_bytes": 359071,
-        "ai_generated": true,
-        "machine_translated": false,
-        "text_hash": "7468ad66c45502a0"
+        "text_hash": "72d01436a76b2c4b"
       },
       "es": {
-        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-es.mp3",
+        "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-es.mp3",
         "voice": "es-US-PalomaNeural",
-        "duration_seconds": 28,
-        "duration_label": "0:28",
-        "file_size_bytes": 454783,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "f67b9e471b6df414"
-      },
-      "vi": {
-        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-vi.mp3",
-        "voice": "en-US-AvaMultilingualNeural",
-        "duration_seconds": 24,
-        "duration_label": "0:24",
-        "file_size_bytes": 389999,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "a17835aa62fede4e"
-      },
-      "zh": {
-        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-zh.mp3",
-        "voice": "zh-CN-XiaoxiaoNeural",
         "duration_seconds": 29,
         "duration_label": "0:29",
-        "file_size_bytes": 463978,
+        "file_size_bytes": 463142,
         "ai_generated": true,
         "machine_translated": true,
-        "text_hash": "159ee0a1b091683b"
+        "text_hash": "edb9f8b82e8b9ce6"
+      },
+      "vi": {
+        "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-vi.mp3",
+        "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 26,
+        "duration_label": "0:26",
+        "file_size_bytes": 416749,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "ff48e769c64ddb51"
+      },
+      "zh": {
+        "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "duration_seconds": 31,
+        "duration_label": "0:31",
+        "file_size_bytes": 495743,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "e032413f587ab060"
       },
       "tl": {
-        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-tl.mp3",
+        "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-tl.mp3",
         "voice": "fil-PH-BlessicaNeural",
         "duration_seconds": 34,
         "duration_label": "0:34",
-        "file_size_bytes": 539211,
+        "file_size_bytes": 544226,
         "ai_generated": true,
         "machine_translated": true,
-        "text_hash": "a0aadf4c3b2ad6c8"
+        "text_hash": "bf1577aaae1e80c9"
       },
       "plain": {
-        "url": "/audio/stories/national-holiday-storm-snarls-christmas-eve-travel-across-us-1d69fa-plain.mp3",
+        "url": "/audio/stories/regional-jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-con-55cef7-plain.mp3",
         "voice": "en-US-JennyNeural",
-        "duration_seconds": 26,
-        "duration_label": "0:26",
-        "file_size_bytes": 410897,
+        "duration_seconds": 32,
+        "duration_label": "0:32",
+        "file_size_bytes": 506192,
         "ai_generated": true,
         "machine_translated": false,
-        "text_hash": "9607aaf2933f2126"
+        "text_hash": "d203037d668673f3"
       }
     },
-    "global-us-and-china-extend-trade-truce-by-six-months-a15ab7": {
+    "state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4": {
       "en": {
-        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-en.mp3",
+        "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-en.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 30,
+        "duration_label": "0:30",
+        "file_size_bytes": 476099,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "24074a71895014d5"
+      },
+      "es": {
+        "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-es.mp3",
+        "voice": "es-US-PalomaNeural",
+        "duration_seconds": 33,
+        "duration_label": "0:33",
+        "file_size_bytes": 523746,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "2cd8e7354ecab727"
+      },
+      "vi": {
+        "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-vi.mp3",
+        "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 31,
+        "duration_label": "0:31",
+        "file_size_bytes": 491146,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "d6fa5f50c1ac6de2"
+      },
+      "zh": {
+        "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "duration_seconds": 35,
+        "duration_label": "0:35",
+        "file_size_bytes": 553839,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "793e850d786679f1"
+      },
+      "tl": {
+        "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-tl.mp3",
+        "voice": "fil-PH-BlessicaNeural",
+        "duration_seconds": 40,
+        "duration_label": "0:40",
+        "file_size_bytes": 639939,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "6349a03720e268ce"
+      },
+      "plain": {
+        "url": "/audio/stories/state-california-regulators-propose-2-5-million-penalty-against-waymo-9af6b4-plain.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 36,
+        "duration_label": "0:36",
+        "file_size_bytes": 573066,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "11d6f0af698914ee"
+      }
+    },
+    "national-trump-signs-five-year-farm-bill-into-law-3366df": {
+      "en": {
+        "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-en.mp3",
         "voice": "en-US-JennyNeural",
         "duration_seconds": 21,
         "duration_label": "0:21",
-        "file_size_bytes": 336501,
+        "file_size_bytes": 341098,
         "ai_generated": true,
         "machine_translated": false,
-        "text_hash": "87a8d21909443682"
+        "text_hash": "147951e7b70db9f2"
       },
       "es": {
-        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-es.mp3",
+        "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-es.mp3",
         "voice": "es-US-PalomaNeural",
-        "duration_seconds": 29,
-        "duration_label": "0:29",
-        "file_size_bytes": 464814,
+        "duration_seconds": 24,
+        "duration_label": "0:24",
+        "file_size_bytes": 391253,
         "ai_generated": true,
         "machine_translated": true,
-        "text_hash": "af3f2d6a339edc84"
+        "text_hash": "1c7ea98c8ce90137"
       },
       "vi": {
-        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-vi.mp3",
+        "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-vi.mp3",
         "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 24,
+        "duration_label": "0:24",
+        "file_size_bytes": 389582,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "0e82fabd5244ead8"
+      },
+      "zh": {
+        "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "duration_seconds": 27,
+        "duration_label": "0:27",
+        "file_size_bytes": 428034,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "7ac92046dd71eddd"
+      },
+      "tl": {
+        "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-tl.mp3",
+        "voice": "fil-PH-BlessicaNeural",
+        "duration_seconds": 29,
+        "duration_label": "0:29",
+        "file_size_bytes": 463142,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "e6f80c4e5bef49ee"
+      },
+      "plain": {
+        "url": "/audio/stories/national-trump-signs-five-year-farm-bill-into-law-3366df-plain.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 28,
+        "duration_label": "0:28",
+        "file_size_bytes": 448514,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "21cdb2dcc506c8c7"
+      }
+    },
+    "national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5": {
+      "en": {
+        "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-en.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 27,
+        "duration_label": "0:27",
+        "file_size_bytes": 426362,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "818e326c364b7dc9"
+      },
+      "es": {
+        "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-es.mp3",
+        "voice": "es-US-PalomaNeural",
+        "duration_seconds": 28,
+        "duration_label": "0:28",
+        "file_size_bytes": 440991,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "183124a3e97facbc"
+      },
+      "vi": {
+        "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-vi.mp3",
+        "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 24,
+        "duration_label": "0:24",
+        "file_size_bytes": 381222,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "5c4e2268c610fbf2"
+      },
+      "zh": {
+        "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
         "duration_seconds": 25,
         "duration_label": "0:25",
         "file_size_bytes": 407554,
         "ai_generated": true,
         "machine_translated": true,
-        "text_hash": "aabe5307792281bd"
-      },
-      "zh": {
-        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-zh.mp3",
-        "voice": "zh-CN-XiaoxiaoNeural",
-        "duration_seconds": 28,
-        "duration_label": "0:28",
-        "file_size_bytes": 445170,
-        "ai_generated": true,
-        "machine_translated": true,
-        "text_hash": "ed2e3b566032ec14"
+        "text_hash": "a27e1076f78d303d"
       },
       "tl": {
-        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-tl.mp3",
+        "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-tl.mp3",
         "voice": "fil-PH-BlessicaNeural",
-        "duration_seconds": 34,
-        "duration_label": "0:34",
-        "file_size_bytes": 547988,
+        "duration_seconds": 31,
+        "duration_label": "0:31",
+        "file_size_bytes": 497833,
         "ai_generated": true,
         "machine_translated": true,
-        "text_hash": "45ddc9a7a0d5b81a"
+        "text_hash": "6b6346f8d411827e"
       },
       "plain": {
-        "url": "/audio/stories/global-us-and-china-extend-trade-truce-by-six-months-a15ab7-plain.mp3",
+        "url": "/audio/stories/national-u-s-diesel-falls-below-5-a-gallon-for-first-time-since-july-b555e5-plain.mp3",
         "voice": "en-US-JennyNeural",
         "duration_seconds": 28,
         "duration_label": "0:28",
-        "file_size_bytes": 453111,
+        "file_size_bytes": 446842,
         "ai_generated": true,
         "machine_translated": false,
-        "text_hash": "730cecee7d5af336"
+        "text_hash": "79c403ad79f1cdfb"
+      }
+    },
+    "global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842": {
+      "en": {
+        "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-en.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 25,
+        "duration_label": "0:25",
+        "file_size_bytes": 407136,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "0c7c0b87c14a9361"
+      },
+      "es": {
+        "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-es.mp3",
+        "voice": "es-US-PalomaNeural",
+        "duration_seconds": 29,
+        "duration_label": "0:29",
+        "file_size_bytes": 465232,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "8cb8dab086602d59"
+      },
+      "vi": {
+        "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-vi.mp3",
+        "voice": "en-US-AvaMultilingualNeural",
+        "duration_seconds": 26,
+        "duration_label": "0:26",
+        "file_size_bytes": 423854,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "7d8b156971c62bc9"
+      },
+      "zh": {
+        "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-zh.mp3",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "duration_seconds": 32,
+        "duration_label": "0:32",
+        "file_size_bytes": 506192,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "7ae1a7fd6f9a3a4f"
+      },
+      "tl": {
+        "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-tl.mp3",
+        "voice": "fil-PH-BlessicaNeural",
+        "duration_seconds": 32,
+        "duration_label": "0:32",
+        "file_size_bytes": 514551,
+        "ai_generated": true,
+        "machine_translated": true,
+        "text_hash": "6c5f7f2dccf33d0d"
+      },
+      "plain": {
+        "url": "/audio/stories/global-suicide-bomber-kills-at-least-27-at-funeral-in-northwestern-paki-59e842-plain.mp3",
+        "voice": "en-US-JennyNeural",
+        "duration_seconds": 34,
+        "duration_label": "0:34",
+        "file_size_bytes": 540465,
+        "ai_generated": true,
+        "machine_translated": false,
+        "text_hash": "b30fe4a5e0851c90"
       }
     }
   }
